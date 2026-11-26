@@ -1,0 +1,9 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_VIE_00001,2026-11-26,Claude WebSearch,manifestation contre la vie chère 17 octobre 2026 Lyon Marseille Toulouse Nantes lycéens,National,17 Oct,,17,10,3,,
+SCH_VIE_00002,2026-11-26,Claude WebSearch,17 octobre 2026 manifestation vie chère Lyon Bordeaux Lille Rennes manifestants préfecture,National,17 Oct,,16,9,4,,stephanelarue.com (AI-generated) and low-reliability aggregators excluded
+SCH_VIE_00003,2026-11-26,Claude WebSearch,17 octobre 2026 mairie incendiée pillages bilan interpellations villes,National,17 Oct,,16,8,3,,"Results about the 2023 riots (Maire-info article 27668, Gazette des communes figures) excluded as outside the window"
+SCH_VIE_00004,2026-11-26,Claude WebSearch,31 octobre 2026 manifestation vie chère acte III villes incidents,National,31 Oct,,17,9,4,,
+SCH_VIE_00005,2026-11-26,Claude WebSearch,5 novembre 2026 manifestation Lyon Bordeaux Toulouse Nantes Rennes lycéens cortège,National,3-7 Nov,,17,8,3,,
+SCH_VIE_00006,2026-11-26,Claude WebSearch,17 octobre 2026 blocages ronds-points dépôts carburant périphérique gilets jaunes,National,Oct,,15,5,2,,Public Sénat 2018 article on fuel depots excluded
+SCH_VIE_00007,2026-11-26,Claude WebSearch,nuit de violences urbaines voitures brûlées Seine-Saint-Denis lycéens octobre 2026,93,Oct,,15,3,0,,2023 Nahel riots results excluded; nights of 17-18 Oct in petite couronne seen only in a low-reliability site
+SCH_VIE_00008,2026-11-26,Claude WebSearch,blocage routes rond-point vie chère octobre 2026,National,Oct,,20,2,0,,Guadeloupe and 2024 results excluded (outside scope)

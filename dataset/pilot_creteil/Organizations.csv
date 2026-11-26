@@ -1,0 +1,12 @@
+Organization_ID,Official_Name,Abbreviation,Organization_Type,Geographical_Scope,Parent_Organization_ID,Website,Notes
+ORG_00001,Union syndicale lycéenne,USL,High school student union,National,,,
+ORG_00002,La France insoumise,LFI,Political party,National,,,
+ORG_00003,"SNES-FSU, section académique de Créteil",SNES-FSU Créteil,Teachers' union,Academy,,,
+ORG_00004,Rectorat de l'académie de Créteil,,Educational authority,Academy,,,
+ORG_00005,Préfecture de police de Paris,PP,Police authority,"Paris and petite couronne (75, 92, 93, 94)",,,
+ORG_00006,Ministère de l'Intérieur,,Government ministry,National,,,
+ORG_00007,Ministère de l'Éducation nationale,,Government ministry,National,,,
+ORG_00008,Région Île-de-France,,Regional authority (owner of lycée buildings),Region,,,
+ORG_00009,Inspection générale de la police nationale,IGPN,Police oversight body,National,,,
+ORG_00010,Ville de Saint-Denis,,Municipal authority,Municipality,,,
+ORG_00011,Ville de Villeneuve-Saint-Georges,,Municipal authority,Municipality,,,

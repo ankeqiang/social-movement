@@ -1,0 +1,4 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_REG_00001,EVT_REG_00001,2026-10-01,,Police,Reported use of tear gas,,,Tear gas used against students.,,,As reported,Reported by one identifiable source,Source SRC_REG_00001
+INT_REG_00002,EVT_REG_00002,2026-10-02,,Police,Forced dispersal,,,Police pushed protesters back from the school.,,,As reported,Reported by one identifiable source,Source SRC_REG_00004
+INT_REG_00003,EVT_REG_00004,2026-10-01,,Police,Police deployment,,,Large police deployment outside the school.,,,As reported,Reported by one identifiable source,Source SRC_REG_00007

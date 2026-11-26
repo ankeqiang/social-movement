@@ -1,0 +1,3 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_AIX_00001,Provence-Alpes-Côte d'Azur,Bouches-du-Rhône,Aix-Marseille,2026-09-17,2026-11-26,1,10,8,Partial,"La Provence not searched; L'Estaque principal locked in office not identified; Aix-en-Provence, Vitrolles, Martigues not searched",
+COV_AIX_00002,Provence-Alpes-Côte d'Azur,"Vaucluse, Alpes-de-Haute-Provence, Hautes-Alpes",Aix-Marseille,2026-09-17,2026-11-26,0,0,0,Not searched,No search,

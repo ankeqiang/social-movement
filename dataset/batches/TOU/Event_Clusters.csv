@@ -1,0 +1,8 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_TOU_00001,MOV_00001,Toulouse: Toulouse,MUN_00438,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_TOU_00002,MOV_00001,Toulouse: Lycée polyvalent Déodat de Séverac,MUN_00438,2026-10-02,2026-10-02,,Provisionally documented,
+CLU_TOU_00003,MOV_00003,Toulouse: Toulouse,MUN_00438,2026-10-24,2026-10-24,,Provisionally documented,
+CLU_TOU_00004,MOV_00001,Toulouse: Lycée général Saint-Sernin,MUN_00438,2026-11-02,2026-11-02,,Provisionally documented,
+CLU_TOU_00005,MOV_00001,Toulouse: Lycée général et technologique Henri de Toulouse-Lautrec,MUN_00438,2026-11-03,2026-11-03,,Provisionally documented,
+CLU_TOU_00006,MOV_00001,Tournefeuille: Tournefeuille,MUN_00439,2026-11-05,2026-11-05,,Provisionally documented,
+CLU_TOU_00007,MOV_00001,Toulouse: Institut d'études politiques de Toulouse,MUN_00438,2026-11-23,2026-11-23,,Provisionally documented,

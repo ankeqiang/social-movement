@@ -1,0 +1,3 @@
+Event_ID,Demand_ID,Demand_Priority
+EVT_TOU_00003,DEM_00008,1
+EVT_TOU_00003,DEM_00012,2

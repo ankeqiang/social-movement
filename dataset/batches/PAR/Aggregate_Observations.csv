@@ -1,0 +1,2 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_PAR_00001,2026-11-03,2026-11-03,National,France,Lycées blocked at 9:30,48,,,"Quarante-huit lycées ... étaient bloqués mardi à 9H30, contre 41 la veille",Ministère de l'Éducation nationale,SRC_PAR_00012,41 on 2 Nov; no disruption in three quarters of departments

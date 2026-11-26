@@ -1,0 +1,17 @@
+Event_ID,Source_ID,Source_Role
+EVT_EXT_00001,SRC_EXT_00001,Supports event record
+EVT_EXT_00001,SRC_EXT_00003,Supports event record
+EVT_EXT_00002,SRC_EXT_00002,Supports event record
+EVT_EXT_00003,SRC_EXT_00005,Supports event record
+EVT_EXT_00004,SRC_EXT_00005,Supports event record
+EVT_EXT_00005,SRC_EXT_00006,Supports event record
+EVT_EXT_00006,SRC_EXT_00007,Supports event record
+EVT_EXT_00007,SRC_EXT_00006,Supports event record
+EVT_EXT_00008,SRC_EXT_00007,Supports event record
+EVT_EXT_00009,SRC_EXT_00008,Supports event record
+EVT_EXT_00010,SRC_EXT_00009,Supports event record
+EVT_EXT_00011,SRC_EXT_00010,Supports event record
+EVT_EXT_00012,SRC_EXT_00010,Supports event record
+EVT_EXT_00013,SRC_EXT_00010,Supports event record
+EVT_EXT_00014,SRC_EXT_00010,Supports event record
+EVT_EXT_00015,SRC_EXT_00010,Supports event record

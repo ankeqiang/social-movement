@@ -1,0 +1,13 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_VIE_00001,2026-10-17,2026-10-17,Municipality,Paris,Arrests and preventive checks (11:00),61,,,61 interpellations et 589 contrôles préventifs avaient été réalisés,Préfecture de police,SRC_VIE_00005,
+AGG_VIE_00002,2026-10-17,2026-10-17,National,France,Demonstrators,550000,,,"Environ 550.000 personnes ont manifesté samedi en France, dont 110.000 à Paris",Ministère de l'Intérieur,SRC_VIE_00006,Organisers: 800 000 (Politis)
+AGG_VIE_00003,2026-10-17,2026-10-17,National,France,Demonstrators (organisers),800000,,,800 000 personnes ont battu le pavé ce 17 octobre,Organisers,SRC_VIE_00015,
+AGG_VIE_00004,2026-10-17,2026-10-17,National,France,Arrests,1200,,,1.200 personnes ont été interpellées,Premier ministre,SRC_VIE_00007,About 400 in the provisional count of the evening
+AGG_VIE_00005,2026-10-17,2026-10-17,National,France,Cities with severe violence (qualitative),,20,,une journée de chaos dans plus d'une vingtaine de villes,AMF / Maire-info,SRC_VIE_00011,Morning roundabout actions described as peaceful
+AGG_VIE_00006,2026-10-24,2026-10-24,National,France,Demonstrators (range),,410000,800000,Entre 410 000 et 800 000 personnes y avaient participé,Ministère / organisers,SRC_VIE_00017,
+AGG_VIE_00007,2026-10-31,2026-10-31,National,France,Arrests,565,,,Quelque 565 personnes ont été interpellées,Ministère de l'Intérieur,SRC_VIE_00019,
+AGG_VIE_00008,2026-10-31,2026-10-31,National,France,Demonstrators (organisers),500000,,,près de 500.000 personnes d'après les organisateurs,Organisers,SRC_VIE_00018,
+AGG_VIE_00009,2026-11-05,2026-11-05,National,France,Public actions and demonstrators,575000,,,"193 actions de voie publique ont été dénombrées, rassemblant 575 000 personnes",Ministère de l'Intérieur,SRC_VIE_00024,
+AGG_VIE_00010,2026-11-05,2026-11-05,Multi-city,"Rennes, Marseille, Nantes, Lyon, Bordeaux, Strasbourg",Groups of several hundred radical activists (qualitative),,,,"des groupes à risque, composés à chaque fois de plusieurs centaines de militants radicaux",Ministère de l'Intérieur,SRC_VIE_00024,
+AGG_VIE_00011,2026-10-01,2026-10-01,National,France,Urban violence beyond schools (qualitative),,,,"des dizaines de voitures brûlées, bus caillassés, mobilier urbain détruit",Maire-info,SRC_VIE_00028,
+AGG_VIE_00012,2026-10-01,2026-10-01,Municipality,Marseille,Public transport interrupted,,,,"la circulation des bus, tramways et métros a été interrompue",RTM / Ville de Marseille,SRC_VIE_00029,

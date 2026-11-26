@@ -1,0 +1,3 @@
+Incident_ID,Event_ID,Incident_Date,Incident_Time,Location_Name,Incident_Type,Incident_Subtype,Incident_Description,Reported_Initiating_Actor_Category,Affected_Actor_Category,Attribution_Status,Disputed_Status,Verification_Status,Notes
+INC_EXT_00001,EVT_EXT_00001,2026-10-01,,,Material damage,Fire (barricade),Burning barricade in front of the school.,Unknown,Public property,As reported,Not disputed in consulted sources,Reported by one identifiable source,Source SRC_EXT_00003
+INC_EXT_00002,EVT_EXT_00008,2026-10-08,,,Material damage,Fire affecting refuse containers,Bins on fire.,Unknown,Public property,As reported,Not disputed in consulted sources,Reported by one identifiable source,Source SRC_EXT_00007

@@ -1,0 +1,3 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_NAN_00001,Pays de la Loire,Loire-Atlantique,Nantes,2026-09-17,2026-11-26,1,12,6,Partial,"Ouest-France not accessible; La Chauvinière, Michelet, La Colinière, Saint-Nazaire not documented",
+COV_NAN_00002,Pays de la Loire,"Maine-et-Loire, Mayenne, Sarthe, Vendée",Nantes,2026-09-17,2026-11-26,0,0,0,Not searched,Clisson private lycée (44) support mentioned without date,

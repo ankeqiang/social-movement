@@ -1,0 +1,7 @@
+Event_ID,Source_ID,Source_Role
+EVT_NAT_00001,SRC_NAT_00009,Supports event record
+EVT_NAT_00002,SRC_NAT_00011,Supports event record
+EVT_NAT_00003,SRC_NAT_00019,Supports event record
+EVT_NAT_00003,SRC_NAT_00021,Supports event record
+EVT_NAT_00004,SRC_NAT_00023,Supports event record
+EVT_NAT_00005,SRC_NAT_00001,Supports event record

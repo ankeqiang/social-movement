@@ -1,0 +1,4 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_LYO_00001,Auvergne-Rhône-Alpes,Rhône,Lyon,2026-09-17,2026-11-26,1,13,22,Partial,"Live pages read only in snippets; undated LyonMag list of ten blocked lycées to date; Bron, Vénissieux, Givors not detailed",
+COV_LYO_00002,Auvergne-Rhône-Alpes,Loire,Lyon,2026-09-17,2026-11-26,0,0,0,Not searched,Saint-Étienne: prefectoral bans suspended by TA Lyon on 7 Oct (NAT); no event coded,
+COV_LYO_00003,Auvergne-Rhône-Alpes,Ain,Lyon,2026-09-17,2026-11-26,0,0,0,Not searched,No search,

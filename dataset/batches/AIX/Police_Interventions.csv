@@ -1,0 +1,4 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_AIX_00001,EVT_AIX_00001,2026-10-01,,Police (CRS),Police deployment,,,Large CRS deployment from early morning against bin fires and clashes.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00001
+INT_AIX_00002,EVT_AIX_00002,2026-10-01,,Police,Forced dispersal,,,Police charged pupils at the station.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00003
+INT_AIX_00003,EVT_AIX_00005,2026-10-15,,Police (CRS),Police deployment,,,Large CRS deployment at the blockaded school.,,Blockade lifted according to principal; continued according to pupils' assembly,As reported,Disputed,Source SRC_AIX_00007

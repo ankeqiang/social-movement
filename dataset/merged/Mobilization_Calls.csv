@@ -1,0 +1,14 @@
+Call_ID,Call_Date,Organization_ID,Speaker,Channel,Target_Date,Content,Quotation,Source_ID
+CAL_CRE_00001,2026-09-25,ORG_00002,"Louis Boyard (LFI deputy, Val-de-Marne)",Social media (X),,Calls for the lycée movement to spread,Le mouvement lycéen doit s'étendre,SRC_CRE_00008
+CAL_CRE_00002,2026-09-26,ORG_00001,Union syndicale lycéenne,Communiqué,2026-09-29,Calls for lycée blockades on Tuesday 29 Sept,nous appelons au blocage des lycées ce mardi 29 septembre,SRC_CRE_00018
+CAL_CRE_00003,2026-09-28,ORG_00002,Jean-Luc Mélenchon,Public statement,,Asks LFI members to place themselves between students and police,s'interposer,SRC_CRE_00017
+CAL_CRE_00004,2026-09-29,ORG_00001,Union syndicale lycéenne,Public statement,2026-10-01,Calls for blockades to continue on Thursday,,SRC_CRE_00012
+CAL_NAT_00001,2026-09-29,ORG_00001,Union syndicale lycéenne,Communiqué,2026-10-01,Calls for blockades to continue on Thursday 1 Oct (acte II),,SRC_NAT_00004
+CAL_NAT_00002,2026-10-02,ORG_00001,Lycée representatives after Élysée meeting,Public statement,2026-10-06,Continue mobilization; march on Tuesday 6 Oct,,SRC_LIL_00004
+CAL_NAT_00003,2026-10-05,ORG_00012,"Union étudiante with USL, UNEF, FAGE, Solidaires",Platform,,Ten emergency measures as basis for talks,10 propositions d'urgence pour la jeunesse,SRC_NAT_00015
+CAL_NAT_00004,2026-10-13,,Youth organisations,Public statement,2026-10-17,Join Saturday demonstrations against the high cost of living,,SRC_NAT_00011
+CAL_NAT_00005,2026-10-21,ORG_00017,Seven trade union confederations,Joint call,2026-11-05,General strike on 5 Nov after failed talks at Matignon,,SRC_NAT_00001
+CAL_NAT_00006,2026-10-31,ORG_00001,USL and Union étudiante,Joint call,2026-11-03,Block establishments on Tuesday and Thursday,,SRC_NAT_00001
+CAL_NAT_00007,2026-10-31,ORG_00015,Les Lycéens !,Call,2026-11-02,Blockades from Monday,,SRC_NAT_00001
+CAL_NAT_00008,2026-11-16,ORG_00028,Coordination nationale lycéenne,Call (relayed by NPA Jeunes révolutionnaires),2026-11-26,New massive day of lycée and student mobilization,une nouvelle journée massive de mobilisation lycéenne et étudiante,SRC_NAT_00029
+CAL_NOV_00001,2026-11-16,ORG_00012,Union étudiante,Social media,Strike and mobilization on 17 November,"Call to strike for grants, wages and studies on 17 November","Mobilisé·es pour nos bourses, nos salaires, nos études et nos vies",SRC_NOV_00008

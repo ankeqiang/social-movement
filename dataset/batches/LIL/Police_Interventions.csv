@@ -1,0 +1,3 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_LIL_00001,EVT_LIL_00001,2026-09-29,,Police,Police deployment,,,Police faced students at the school entrance.,,,As reported,Reported by one identifiable source,Source SRC_LIL_00001
+INT_LIL_00002,EVT_LIL_00006,2026-10-05,,Police (CRS),Reported use of other equipment (stun or dispersal grenade),Restore order after objects thrown,,CRS used grenades; one exploded in a pupil's hand.,,Serious injury of a 15-year-old,As reported,Independently corroborated,Source SRC_LIL_00005

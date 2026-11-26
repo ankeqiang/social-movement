@@ -1,0 +1,5 @@
+Events: 12; announced: 2; incidents: 9; interventions: 7
+Consequences: 12; aggregates: 24; evidence rows: 53; sources: 31
+Events without a direct Evidence row: none
+Sources not used by any Evidence row: none
+Integrity issues: none

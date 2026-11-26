@@ -1,0 +1,4 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_TOU_00001,EVT_TOU_00001,2026-10-01,,Police,Reported use of tear gas,,,Police used tear gas.,,,As reported,Reported by one identifiable source,Source SRC_TOU_00001
+INT_TOU_00002,EVT_TOU_00002,2026-10-02,,Police (CRS),Arrests and detentions,,,CRS detained protesters.,,,As reported,Reported by one identifiable source,Source SRC_TOU_00002
+INT_TOU_00003,EVT_TOU_00005,2026-11-03,,Gendarmerie,Police deployment (bag checks),,,Gendarmes checked pupils' bags at the entrance.,,,As reported,Reported by one identifiable source,Source SRC_TOU_00007

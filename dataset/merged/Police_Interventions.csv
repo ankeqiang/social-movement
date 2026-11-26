@@ -1,0 +1,56 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_CRE_00001,EVT_CRE_00004,2026-09-24,,Police,Post-incident investigation,,Damage during blockade,Forensic police collected evidence on site.,,,Reported by Citoyens.com,Reported by one identifiable source,
+INT_CRE_00002,EVT_CRE_00006,,,Police,Arrests and detentions,Mortar fire,,Several arrests for mortar fire.,,,Student testimony via AFP,Reported by one identifiable source,
+INT_CRE_00003,EVT_CRE_00009,2026-09-29,morning,Police,Arrests and detentions,"Acts committed on an earlier day (per neighbourhood commissioner, as relayed by a deputy)",Gathering of several hundred students described as calm,One arrest in front of the school.,Crowd surge,Police used shields on students and an AFP journalist,"Eric Coquerel (LFI) citing the neighbourhood commissioner, via AFP",Reported by one identifiable source,
+INT_CRE_00004,EVT_CRE_00009,2026-09-29,,Police (CRS),Police deployment,,Blockade,CRS riot police stood guard at the school entrance.,,,Reuters photo caption,Directly documented by one identifiable source,
+INT_CRE_00005,EVT_CRE_00012,,,Police,Reported use of LBD,,Blockade; human chain of parents and staff (per one source),LBD round fired; one person hit in the legs.,,IGPN referral,Media and activist sources disagree,Disputed,
+INT_CRE_00006,EVT_CRE_00012,,,Police,Reported use of tear gas; mounted police,,,Police intervened on horseback and gassed students (parliamentary bill text).,,,Single advocacy source; date ambiguous,Unverified,
+INT_CRE_00007,EVT_CRE_00012,,,Police,Arrests and detentions,,,A teacher was detained and later denounced the police deployment on leaving the station.,,,Single activist source,Unverified,
+INT_AIX_00001,EVT_AIX_00001,2026-10-01,,Police (CRS),Police deployment,,,Large CRS deployment from early morning against bin fires and clashes.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00001
+INT_AIX_00002,EVT_AIX_00002,2026-10-01,,Police,Forced dispersal,,,Police charged pupils at the station.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00003
+INT_AIX_00003,EVT_AIX_00005,2026-10-15,,Police (CRS),Police deployment,,,Large CRS deployment at the blockaded school.,,Blockade lifted according to principal; continued according to pupils' assembly,As reported,Disputed,Source SRC_AIX_00007
+INT_BOR_00001,EVT_BOR_00003,2026-10-01,,Gendarmerie,Forced dispersal,Mortar aimed at gendarmes,,Mobile gendarmes charged a demonstrator aiming a mortar.,,,As reported,Directly documented by one identifiable source,Source SRC_AIX_00002
+INT_BOR_00002,EVT_BOR_00004,2026-10-06,,Police,Reported use of LBD,,,An officer used an LBD 40 during the demonstration.,,,As reported,Reported by one identifiable source,Source SRC_BOR_00007
+INT_EPR_00001,EVT_EPR_00001,2026-10-05,,Police (CRS),Evacuation of occupied building,,,CRS company removed students from the building.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_EPR_00002
+INT_EPR_00002,EVT_EPR_00002,2026-10-06,,Gendarmerie,Police deployment and arrest,,,Gendarmerie closed the entrance; one arrest.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00001
+INT_EPR_00003,EVT_EPR_00009,2026-10-24,,Police (CRS),Police deployment and preventive arrests,,,Heavy deployment; a young man arrested after a bag check at the top of the Canebière.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00008
+INT_EPR_00004,EVT_EPR_00011,2026-10-31,,Police,Blocking of route,,,Police blocked the march around 15:00 before the courthouse.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00015
+INT_EPR_00005,EVT_EPR_00020,2026-11-09,,Police,Evacuation of occupied building,,,Police ended the blockade and occupation.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_EPR_00032
+INT_EPR_00006,EVT_EPR_00024,2026-11-10,,Police,Reported use of tear gas,,,Tear gas in response to mortar fire.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00027
+INT_EPR_00007,EVT_EPR_00027,2026-11-10,,Police,Blocking of route,,,Police blocked the march 300 m from its end.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00026
+INT_EXT_00001,EVT_EXT_00001,2026-10-01,,Police,Reported use of tear gas,,,Police fired tear gas towards students.,,,As reported,Reported by one identifiable source,Source SRC_EXT_00001
+INT_EXT_00002,EVT_EXT_00002,2026-10-01,,Police,Police deployment,,,Police guarded the school entrance.,,,As reported,Reported by one identifiable source,Source SRC_EXT_00002
+INT_EXT_00003,EVT_EXT_00006,2026-10-08,,Police,Forced dispersal and barricade removal,,,"Crowd pushed back, tear gas, barricade dismantled.",,,As reported,Reported by one identifiable source,Source SRC_EXT_00007
+INT_LIL_00001,EVT_LIL_00001,2026-09-29,,Police,Police deployment,,,Police faced students at the school entrance.,,,As reported,Reported by one identifiable source,Source SRC_LIL_00001
+INT_LIL_00002,EVT_LIL_00006,2026-10-05,,Police (CRS),Reported use of other equipment (stun or dispersal grenade),Restore order after objects thrown,,CRS used grenades; one exploded in a pupil's hand.,,Serious injury of a 15-year-old,As reported,Independently corroborated,Source SRC_LIL_00005
+INT_LYO_00001,EVT_LYO_00001,2026-09-28,,Police,Reported use of tear gas,,,Tear gas used; an asthmatic student needed emergency care.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00001
+INT_LYO_00002,EVT_LYO_00007,2026-10-02,,Police (CRS),Police deployment,,,CRS massed outside the school.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00008
+INT_LYO_00003,EVT_LYO_00018,2026-11-05,,Police,Arrests and detentions,,,Riot police arrested demonstrators.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00013
+INT_NOV_00001,EVT_NOV_00001,2026-11-09,,Police,Evacuation of occupied building,,,Police evacuated the occupied presidency at the request of the university.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_NOV_00001
+INT_PAR_00001,EVT_PAR_00001,2026-09-29,,Police,Police deployment,,,A police contingent faced students outside the school.,,,As reported,Reported by one identifiable source,Source SRC_LIL_00001
+INT_REG_00001,EVT_REG_00001,2026-10-01,,Police,Reported use of tear gas,,,Tear gas used against students.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00002
+INT_REG_00002,EVT_REG_00002,2026-10-02,,Police,Forced dispersal,,,Police pushed protesters back from the school.,,,As reported,Reported by one identifiable source,Source SRC_REG_00004
+INT_REG_00003,EVT_REG_00004,2026-10-01,,Police,Police deployment,,,Large police deployment outside the school.,,,As reported,Reported by one identifiable source,Source SRC_CRE_00006
+INT_REN_00001,EVT_REN_00001,2026-09-29,,Police,Police deployment,,,Police faced demonstrators.,,,As reported,Reported by one identifiable source,Source SRC_REN_00001
+INT_REN_00002,EVT_REN_00003,2026-10-01,,Police,Reported use of tear gas,,,Tear gas used.,,,As reported,Reported by one identifiable source,Source SRC_REN_00003
+INT_TOU_00001,EVT_TOU_00001,2026-10-01,,Police,Reported use of tear gas,,,Police used tear gas.,,,As reported,Reported by one identifiable source,Source SRC_TOU_00001
+INT_TOU_00002,EVT_TOU_00002,2026-10-02,,Police (CRS),Arrests and detentions,,,CRS detained protesters.,,,As reported,Reported by one identifiable source,Source SRC_TOU_00002
+INT_TOU_00003,EVT_TOU_00005,2026-11-03,,Gendarmerie,Police deployment (bag checks),,,Gendarmes checked pupils' bags at the entrance.,,,As reported,Reported by one identifiable source,Source SRC_AIX_00010
+INT_VER_00001,EVT_VER_00001,2026-09-28,,Police,Reported use of other equipment (Cougar grenade launcher),,,A police officer fired a grenade launcher into a pupil's face at close range.,,Serious facial injury,As reported,Independently corroborated,Source SRC_VER_00001
+INT_VIE_00001,EVT_VIE_00003,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_NAT_00009
+INT_VIE_00002,EVT_VIE_00001,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_NAT_00009
+INT_VIE_00003,EVT_VIE_00004,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_NAT_00009
+INT_VIE_00004,EVT_VIE_00005,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_NAT_00009
+INT_VIE_00005,EVT_VIE_00006,2026-10-06,,Police,Reported use of tear gas,,,Tear gas against the pre-cortège.,,,As reported,Reported by one identifiable source,Source SRC_NAT_00009
+INT_VIE_00006,EVT_VIE_00015,2026-10-17,,Police,Forced dispersal,,,Police pushed protesters back along the river banks.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00013
+INT_VIE_00007,EVT_VIE_00025,2026-10-31,,Police,Reported use of tear gas,,,Tear gas used.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00021
+INT_WB3_00001,EVT_WB3_00006,2026-10-08,,CRS,Blocking of route,,,A CRS cordon prevented the cortège from reaching place Bouffay.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00007
+INT_WB3_00002,EVT_WB3_00010,2026-10-17,,Police,Reported use of tear gas,,,Tear gas used as the cortège headed towards the station.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00025
+INT_WB3_00003,EVT_WB3_00020,2026-11-05,,Police,Reported use of tear gas,,,Protesters dispersed with tear gas.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00020
+INT_WB3_00004,EVT_WB3_00038,2026-11-02,,Police,Forced dispersal,,,Police cleared the blockades of Grenoble lycées.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00039
+INT_WB3_00005,EVT_WB3_00042,2026-09-29,,Police,Forced dispersal,,,Police evacuated the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00042
+INT_WB3_00006,EVT_WB3_00045,2026-11-02,,Police,Forced dispersal,,,Protesters at lycée Jean-Monnet evacuated.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00044
+INT_WB3_00007,EVT_WB3_00054,2026-11-06,,CRS,Reported use of tear gas,,,CRS used tear gas between the lycée and the campus.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00074
+INT_WB3_00008,EVT_WB3_00066,2026-11-10,,Police,Forced dispersal,,,Police ended the blockades.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00057
+INT_WB3_00009,EVT_WB3_00069,2026-09-30,,Police,Police deployment,,,Police present to prevent the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00059
+INT_WB3_00010,EVT_WB3_00086,2026-10-05,,Police,Police deployment,,,Strong police presence prevented the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00069

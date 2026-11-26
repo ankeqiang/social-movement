@@ -1,0 +1,16 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_EPR_00001,EVT_EPR_00002,,Arrest,Not specified,1,,,une seule interpellation,,,,SRC_EPR_00001,Reported by one identifiable source,
+CON_EPR_00002,EVT_EPR_00010,,Injury,Demonstrators,1,,,un manifestant a perdu deux doigts,,Loss of two fingers,,SRC_EPR_00014,Reported by one identifiable source,
+CON_EPR_00003,EVT_EPR_00010,,Injury,Police and gendarmes,1,,,un CRS blessé a dû être transporté d'urgence au CHU,,Hospitalised,,SRC_EPR_00014,Reported by one identifiable source,
+CON_EPR_00004,EVT_EPR_00012,,Police custody,Persons arrested,8,,,Huit personnes ont été placées en garde à vue,,,Procureur de Nice,SRC_EPR_00016,Reported by one identifiable source,Five minors
+CON_EPR_00005,EVT_EPR_00018,,Police custody,Demonstrators,1,,,un jeune aurait été interpellé par un policier en civil et placé en garde à vue,,,,SRC_EPR_00023,Reported by one identifiable source,Witness accounts
+CON_EPR_00006,EVT_EPR_00019,,Arrest,Not specified,17,,,17 interpellations,,,,SRC_EPR_00025,Reported by one identifiable source,
+CON_EPR_00007,EVT_EPR_00020,,Closure of institution,,,,,"reste fermée mardi dans un contexte de ""grande tension""",,,Présidence de Rennes 2,SRC_EPR_00027,Reported by one identifiable source,
+CON_EPR_00008,EVT_EPR_00021,,Injury,High school students,,,,plusieurs élèves légèrement blessés lundi,,Light,,SRC_EPR_00031,Reported by one identifiable source,
+CON_EPR_00009,EVT_EPR_00021,,Arrest,Minors,1,,,un adolescent de 16 ans a été interpellé,,,,SRC_EPR_00031,Reported by one identifiable source,
+CON_EPR_00010,EVT_EPR_00022,,Judicial investigation,,,,,une enquête pour tentative d'homicide volontaire a été ouverte,,,,SRC_EPR_00026,Reported by one identifiable source,
+CON_EPR_00011,EVT_EPR_00023,,Closure of school,,,,,"qui est resté fermé toute la journée, a indiqué le rectorat",,,Rectorat d'Aix-Marseille,SRC_EPR_00029,Reported by one identifiable source,
+CON_EPR_00012,EVT_EPR_00023,,Judicial investigation,,,,,dégradation par moyen dangereux et mise en danger de la vie d’autrui,,,Parquet d'Aix-en-Provence,SRC_EPR_00029,Reported by one identifiable source,
+CON_EPR_00013,EVT_EPR_00023,,Arrest,Minors,2,,,Deux ados arrêtés après l’incendie d’un lycée à Aix-en-Provence,,,,SRC_EPR_00030,Reported by one identifiable source,25 Nov; Europresse teaser
+CON_EPR_00014,EVT_EPR_00024,,Injury,Young people,2,,,deux jeunes ont été légèrement blessés,,Light,,SRC_EPR_00027,Reported by one identifiable source,
+CON_EPR_00015,EVT_EPR_00024,,Arrest,Not specified,2,,,"Deux personnes ont été interpellées, selon la préfecture",,,,SRC_EPR_00027,Reported by one identifiable source,

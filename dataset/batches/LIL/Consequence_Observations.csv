@@ -1,0 +1,4 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_LIL_00001,EVT_LIL_00002,,Classes suspended,,,,,les cours ont été suspendus,,,,SRC_LIL_00002,Reported by one identifiable source,
+CON_LIL_00002,EVT_LIL_00006,INC_LIL_00001,Injury,High school students,1,,,la main arrachée,,Hand amputated,Procureur de Béthune,SRC_LIL_00005,Independently corroborated,
+CON_LIL_00003,EVT_LIL_00006,INC_LIL_00001,Investigation by police oversight body,,,,,L'enquête de l'IGPN devra notamment établir si le lycéen a ramassé la grenade,,,,SRC_LIL_00009,Reported by one identifiable source,

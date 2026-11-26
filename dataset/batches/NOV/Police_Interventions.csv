@@ -1,0 +1,2 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_NOV_00001,EVT_NOV_00001,2026-11-09,,Police,Evacuation of occupied building,,,Police evacuated the occupied presidency at the request of the university.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_NOV_00001

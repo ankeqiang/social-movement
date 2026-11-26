@@ -1,0 +1,3 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_TOU_00001,Occitanie,Haute-Garonne,Toulouse,2026-09-17,2026-11-26,1,9,7,Partial,La Dépêche not searched; Mirail and Paul-Sabatier universities not found; 7 Oct TA Toulouse suspension in NAT,
+COV_TOU_00002,Occitanie,Other departments of the academy,Toulouse,2026-09-17,2026-11-26,0,0,0,Not searched,No search,

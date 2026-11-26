@@ -1,0 +1,4 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_NAN_00001,EVT_NAN_00003,,Closure of school,,,,,gardera portes closes jusqu'aux vacances de la Toussaint,,,,SRC_NAN_00007,Directly documented by one identifiable source,
+CON_NAN_00002,EVT_NAN_00003,,Police custody,High school students,3,,,3 élèves mineurs en garde à vue,,,,SRC_NAN_00008,Reported by one identifiable source,About one month after the fire; partisan source
+CON_NAN_00003,EVT_NAN_00003,,Reopening,,,,,réouverture des portes du lycée Nelson-Mandela,,,,SRC_NAN_00009,Reported by one identifiable source,Reopened 16 Nov; minister booed

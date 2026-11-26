@@ -1,0 +1,20 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_WB3_00001,EVT_WB3_00001,,Arrest,Pupils,7,,,"Sept lycéens ont été interpellés à leur domicile, tôt ce jeudi 15 octobre",,,,SRC_WB3_00003,Reported by one identifiable source,"Arrests at home two weeks after the fire, during the investigation into the arson"
+CON_WB3_00002,EVT_WB3_00001,,Administrative sanctions,Pupils,4,,,"quatre élèves mis en cause, attendant d'être jugés, en ont été exclus définitivement",,,,SRC_WB3_00001,Reported by one identifiable source,Permanent exclusion decided before trial; parents have gone to court
+CON_WB3_00003,EVT_WB3_00003,,Arrest,Young people,1,,,Une interpellation d'un jeune a eu lieu,,,,SRC_WB3_00004,Reported by one identifiable source,
+CON_WB3_00004,EVT_WB3_00006,,Arrest,Mostly minors,13,,,"treize personnes ont été interpellées à Nantes, en marge des blocages, dont deux personnes majeures",,,,SRC_WB3_00007,Reported by one identifiable source,
+CON_WB3_00005,EVT_WB3_00009,,Arrest,Not specified,2,,,"Deux personnes interpellées, deux policiers blessés",,,,SRC_WB3_00024,Reported by one identifiable source,
+CON_WB3_00006,EVT_WB3_00009,,Injury,Police officers,2,,,deux policiers blessés,,,,SRC_WB3_00024,Reported by one identifiable source,
+CON_WB3_00007,EVT_WB3_00012,,Arrest,Not specified,7,,,sept interpellations,,,,SRC_WB3_00012,Reported by one identifiable source,
+CON_WB3_00008,EVT_WB3_00012,,Injury,Police officers and school staff,5,,,au moins deux policiers et trois personnels blessés,,,,SRC_WB3_00012,Reported by one identifiable source,Includes the head of the lycée
+CON_WB3_00009,EVT_WB3_00014,,Police custody,"One adult, three minors",4,,,"Quatre jeunes, un majeur et trois mineurs seraient en garde à vue",,,,SRC_WB3_00014,Reported by one identifiable source,
+CON_WB3_00010,EVT_WB3_00033,,Disruption of public transport,,,,,La circulation des trams et bus est totalement interrompue à Grenoble,,,,SRC_WB3_00034,Reported by one identifiable source,M Tag staff representatives feared violence from clashes between lycéens and police
+CON_WB3_00011,EVT_WB3_00038,,Arrest,Not specified,10,,,"Selon la police, 10 individus ont été interpellés",,,,SRC_WB3_00039,Reported by one identifiable source,
+CON_WB3_00012,EVT_WB3_00039,,Police custody,Minor,1,,,appréhendé par la police et placé en garde à vue,,,,SRC_WB3_00040,Reported by one identifiable source,
+CON_WB3_00013,EVT_WB3_00040,,Police custody,Lycéens,3,,,soutenir trois lycéens placés en garde à vue,,,,SRC_WB3_00041,Reported by one identifiable source,
+CON_WB3_00014,EVT_WB3_00056,,Arrest,Not specified,15,,,quinze interpellations,,,,SRC_WB3_00051,Reported by one identifiable source,
+CON_WB3_00015,EVT_WB3_00058,,Arrest,Not specified,13,,,des incidents et 13 interpellations,,,,SRC_WB3_00053,Reported by one identifiable source,
+CON_WB3_00016,EVT_WB3_00064,,Police custody,Not specified,25,,,25 personnes placées en garde à vue à Metz,,,,SRC_WB3_00055,Reported by one identifiable source,
+CON_WB3_00017,EVT_WB3_00069,,Arrest,Not specified,3,,,Trois personnes ont été interpellées au terme de la mobilisation,,,,SRC_WB3_00059,Reported by one identifiable source,
+CON_WB3_00018,EVT_WB3_00071,,Closure of institution,Université de Bourgogne,,,,L'Université de Bourgogne a dû fermer ses sites,,,,SRC_WB3_00061,Reported by one identifiable source,
+CON_WB3_00019,EVT_WB3_00074,,Arrest,Not specified,12,,,Douze interpellations à Limoges vendredi,,,,SRC_WB3_00065,Reported by one identifiable source,

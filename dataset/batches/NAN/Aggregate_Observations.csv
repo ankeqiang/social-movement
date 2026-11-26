@@ -1,0 +1,2 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_NAN_00001,2026-10-01,2026-10-01,Municipality,Nantes,Establishments set on fire,3,,,"À Nantes, trois établissements ont été incendiés",Préfecture de Loire-Atlantique,SRC_NAN_00006,

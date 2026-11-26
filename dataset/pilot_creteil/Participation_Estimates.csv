@@ -1,0 +1,5 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_CRE_00001,EVT_CRE_00004,Other participants,,,,approximate,une quinzaine,"Student (Lokman, 16) via Citoyens.com",SRC_CRE_00001,,Reported by one identifiable source,"Outside youths, per the student."
+EST_CRE_00002,EVT_CRE_00005,High school students,,,,qualitative,une foule d'élèves,Student (Shaïna) via AFP,SRC_CRE_00008,,Reported by one identifiable source,
+EST_CRE_00003,EVT_CRE_00008,High school students,,,,qualitative,plusieurs centaines d'élèves,Journalists (AFP),SRC_CRE_00010,,Reported by one identifiable source,
+EST_CRE_00004,EVT_CRE_00009,High school students,,,,qualitative,plusieurs centaines d'élèves,Journalists (AFP),SRC_CRE_00012,,Reported by one identifiable source,

@@ -1,0 +1,5 @@
+Response_ID,Response_Date,Organization_ID,Speaker,Related_Event_ID,Content,Quotation,Source_ID
+RSP_VIE_00001,2026-10-18,ORG_00029,"Guillaume Guérin, mayor of Limoges",EVT_VIE_00018,Denounced the violence of the previous day,dénonce les violences de la veille,SRC_VIE_00012
+RSP_VIE_00002,2026-10-31,ORG_00022,Conseil d'État,,Upheld the ban on the Bastille to Nation route in Paris,a interdit le parcours Bastille/Nation à Paris,SRC_VIE_00020
+RSP_VIE_00003,2026-10-30,ORG_00018,Préfet du Rhône,,Authorised the 31 October march on a route outside the city centre,la préfecture a donné son feu vert à un défilé hors de l'hyper-centre,SRC_VIE_00016
+RSP_VIE_00004,2026-11-05,ORG_00018,Préfet de la Haute-Garonne,,Route set by the prefect and validated by the administrative court; unions initially refused it,le cortège arrêté par le préfet et validé par le tribunal administratif,SRC_VIE_00024

@@ -1,0 +1,4 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_REN_00001,2026-10-02,2026-10-02,Municipality,Rennes,Arrests,14,,,quatorze interpellations à Rennes,Not specified (Unidivers),SRC_REN_00003,21 firefighter call-outs in Ille-et-Vilaine
+AGG_REN_00002,2026-09-28,2026-10-03,Jurisdiction,Parquet de Rennes,Police custody (cumulative),29,,,"29 gardes à vue depuis le début du mouvement, dont quatre concernant des majeurs",Parquet de Rennes,SRC_REN_00003,
+AGG_REN_00003,2026-10-05,2026-10-05,Municipality,Rennes,Lycées closed (distance teaching),17,,,Dix-sept lycées de Rennes doivent rester fermés ce lundi,Not specified (Unidivers),SRC_REN_00003,

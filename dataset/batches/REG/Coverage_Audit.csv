@@ -1,0 +1,10 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_REG_00001,,"67, 68",Strasbourg,2026-09-17,2026-11-26,1,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00002,,"06, 83",Nice,2026-09-17,2026-11-26,1,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00003,,"14, 27, 50, 61, 76",Normandie,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00004,,"54, 55, 57, 88",Nancy-Metz,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00005,,"25, 39, 70, 90",Besançon,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00006,,"18, 28, 36, 37, 41, 45",Orléans-Tours,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00007,,"08, 10, 51, 52",Reims,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00008,,"11, 30, 34, 48, 66",Montpellier,2026-09-17,2026-11-26,0,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,
+COV_REG_00009,,"07, 26, 38, 73, 74",Grenoble,2026-09-17,2026-11-26,1,0,0,Insufficient,Only national-dispatch mentions; academy not yet searched in depth,

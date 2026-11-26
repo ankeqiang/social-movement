@@ -1,0 +1,10 @@
+Sequence_ID,Event_ID,Incident_ID,Intervention_ID,Sequence_Order,Date,Time,Time_Precision,Actor_Category,Action_Type,Action_Description,Affected_Actor_Category,Immediate_Response,Immediate_Consequence,Verification_Status,Notes
+SEQ_CRE_00001,EVT_CRE_00009,,,1,2026-09-29,morning,relative,High school students,Gathering,Several hundred students gather outside the school.,,,,Independently corroborated,
+SEQ_CRE_00002,EVT_CRE_00009,,INT_CRE_00004,2,2026-09-29,,unknown,Police (CRS),Deployment,CRS stand guard at the entrance.,High school students,,,Directly documented by one identifiable source,
+SEQ_CRE_00003,EVT_CRE_00009,,INT_CRE_00003,3,2026-09-29,,relative,Police,Arrest,Arrest of one person for acts of an earlier day.,Unknown,Crowd surge,,Reported by one identifiable source,
+SEQ_CRE_00004,EVT_CRE_00009,,,4,2026-09-29,,relative,High school students,Crowd surge,The crowd surges after the arrest.,Police,,,Reported by one identifiable source,
+SEQ_CRE_00005,EVT_CRE_00009,INC_CRE_00007,,5,2026-09-29,,relative,Police,Use of force (shields),Police strike students and an AFP journalist with shields.,High school students; journalist,,,Directly documented by one identifiable source,
+SEQ_CRE_00006,EVT_CRE_00009,INC_CRE_00006,,6,2026-09-29,,unknown,Unknown,Damage,School gates give way (position in sequence unknown).,Educational institution,,,Reported by one identifiable source,
+SEQ_CRE_00007,EVT_CRE_00004,,,1,2026-09-24,morning,relative,High school students,Blockade,Blockade begins peacefully (student account).,,,,Reported by one identifiable source,
+SEQ_CRE_00008,EVT_CRE_00004,INC_CRE_00001,,2,2026-09-24,,relative,Unidentified individuals,"Damage, mortars, fire",About fifteen outside youths join; damage and mortar fire follow (student account).,Educational institution,,,Reported by one identifiable source,
+SEQ_CRE_00009,EVT_CRE_00004,,INT_CRE_00001,3,2026-09-24,,relative,Police,Evidence collection,Forensic police collect evidence.,,,,Reported by one identifiable source,

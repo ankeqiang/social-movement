@@ -1,0 +1,4 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_NAT_00001,EVT_NAT_00003,,Fatalities,Other demonstrators,2,,,"Morts: 2 manifestants (Paris, 17 octobre)",,,,SRC_NAT_00002,Disputed,Encyclopaedia infobox; one death elsewhere attributed to cardiac arrest.
+CON_NAT_00002,EVT_NAT_00003,,Fatalities,Other demonstrators,1,,,Un manifestant mort boulevard Magenta,,,,SRC_NAT_00018,Disputed,
+CON_NAT_00003,EVT_NAT_00003,,Arrests,Unknown,855,,,855 interpellés à Paris,,,,SRC_NAT_00018,Unverified,Low-reliability outlet; check PP communiqué.

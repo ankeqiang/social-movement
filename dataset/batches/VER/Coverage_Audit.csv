@@ -1,0 +1,5 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_VER_00001,Île-de-France,Yvelines,Versailles,2026-09-17,2026-11-26,1,8,7,Partial,Good local source (Infos Yvelines) for late Sept to 8 Oct; later weeks not searched,
+COV_VER_00002,Île-de-France,Val-d'Oise,Versailles,2026-09-17,2026-11-26,1,4,2,Partial,"Only the Saint-Ouen-l'Aumône case and Argenteuil; Cergy, Sarcelles, Garges not searched",
+COV_VER_00003,Île-de-France,Essonne,Versailles,2026-09-17,2026-11-26,0,2,1,Insufficient,Only Savigny-sur-Orge; Le Parisien 91 not searched,
+COV_VER_00004,Île-de-France,Hauts-de-Seine,Versailles,2026-09-17,2026-11-26,0,2,1,Insufficient,Only Nanterre university; Levallois Léonard-de-Vinci closure (from 5 Oct) seen in an encyclopaedia lead only,

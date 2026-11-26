@@ -1,0 +1,4 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_REN_00001,MOV_00001,Rennes: Lycée Bréquigny,MUN_00528,2026-09-29,2026-11-03,,Provisionally documented,
+CLU_REN_00002,MOV_00001,Rennes: Lycée Jean Macé,MUN_00528,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_REN_00003,MOV_00001,Brest: Lycée polyvalent La Croix Rouge La Salle,MUN_00359,2026-10-01,2026-10-08,,Provisionally documented,

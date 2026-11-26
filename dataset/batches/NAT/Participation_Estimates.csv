@@ -1,0 +1,5 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_NAT_00001,EVT_NAT_00001,Total participants,56000,,,exact or approximate,56.000 à Paris,Ministère de l'Intérieur,SRC_NAT_00009,,Reported by one identifiable source,
+EST_NAT_00002,EVT_NAT_00004,Total participants,65000,,,exact or approximate,65 000 à Paris,Ministère de l'Intérieur,SRC_NAT_00023,,Reported by one identifiable source,
+EST_NAT_00003,EVT_NAT_00004,Total participants,350000,,,exact or approximate,350 000 à Paris,CGT,SRC_NAT_00023,,Reported by one identifiable source,
+EST_NAT_00004,EVT_NAT_00005,Total participants,,,,qualitative,Entre 6 000 et 10 000,Not specified (VoxPublic summary),SRC_NAT_00001,,Reported by one identifiable source,

@@ -1,0 +1,3 @@
+Relationship_ID,Earlier_Event_ID,Later_Event_ID,Relationship_Type,Proposed_Mechanism,Evidence_Category,Supporting_Evidence,Contradictory_Evidence,Alternative_Explanation,Verification_Status,Notes
+REL_REN_00001,EVT_REN_00001,EVT_REN_00003,Continuation,Repeated blockade,E1,Same school,,,Provisionally documented,
+REL_REN_00002,EVT_REN_00004,EVT_REN_00005,Continuation,Repeated attempt,E2,AFP: 'comme la veille',,,Provisionally documented,

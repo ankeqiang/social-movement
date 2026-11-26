@@ -1,0 +1,8 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_VIE_00001,EVT_VIE_00003,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00001
+INT_VIE_00002,EVT_VIE_00001,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00001
+INT_VIE_00003,EVT_VIE_00004,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00001
+INT_VIE_00004,EVT_VIE_00005,2026-10-06,,Police,Reported use of tear gas,,,Tear gas in response to projectiles.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00001
+INT_VIE_00005,EVT_VIE_00006,2026-10-06,,Police,Reported use of tear gas,,,Tear gas against the pre-cortège.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00001
+INT_VIE_00006,EVT_VIE_00015,2026-10-17,,Police,Forced dispersal,,,Police pushed protesters back along the river banks.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00013
+INT_VIE_00007,EVT_VIE_00025,2026-10-31,,Police,Reported use of tear gas,,,Tear gas used.,,,As reported,Reported by one identifiable source,Source SRC_VIE_00021

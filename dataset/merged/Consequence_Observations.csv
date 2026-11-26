@@ -1,0 +1,78 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_CRE_00001,EVT_CRE_00009,INC_CRE_00006,Reported financial cost,Région Île-de-France,,,,environ 100.000 euros,EUR,,Région Île-de-France (Valérie Pécresse),SRC_CRE_00013,Reported by one identifiable source,Bill announced to the mayor; scope of damage not itemised.
+CON_CRE_00002,EVT_CRE_00012,INC_CRE_00009,Injury,Parent representative,1,,,une représentante des parents d'élèves reçoit une balle de LBD,persons,Legs,Contre Attaque,SRC_CRE_00019,Disputed,Dated 28 Sept by this source.
+CON_CRE_00003,EVT_CRE_00012,INC_CRE_00009,Injury,High school students,1,,,un élève ... a reçu un tir de LBD dans les jambes,persons,Legs,ICI Île-de-France,SRC_CRE_00020,Disputed,Dated 'mardi' (29 Sept) by this source; 1 Oct in a later ICI article.
+CON_CRE_00004,EVT_CRE_00012,INC_CRE_00009,Investigation by police oversight body,,1,,,trois enquêtes ... Sevran,investigations,,Ministre de l'Intérieur,SRC_CRE_00016,Directly documented by one identifiable source,Announced 30 Sept.
+CON_CRE_00005,EVT_CRE_00009,INC_CRE_00008,Complaint filed,Journalists,,,,,complaints,,BFMTV via AFP,SRC_CRE_00012,Reported by one identifiable source,Exact French wording not retrieved; reading tool reported that BFMTV filed a complaint.
+CON_CRE_00006,EVT_CRE_00006,INC_CRE_00004,Arrests,Unknown,,,,plusieurs interpellations,persons,,Student via AFP,SRC_CRE_00008,Reported by one identifiable source,
+CON_CRE_00007,EVT_CRE_00009,,Arrests,Unknown,1,,,une interpellation,persons,,Eric Coquerel via AFP,SRC_CRE_00012,Reported by one identifiable source,
+CON_CRE_00008,EVT_CRE_00012,,Arrests,Teachers and educational staff,1,,,le professeur ... à sa sortie du commissariat,persons,,Contre Attaque,SRC_CRE_00019,Unverified,
+CON_CRE_00009,EVT_CRE_00003,,Demands met; return to classes,High school students,,,,ils obtiennent satisfaction et reprennent les cours,,,franceinfo,SRC_CRE_00029,Reported by one identifiable source,Minister later said the staffing problem had been 'réglé' (Maire info).
+CON_CRE_00010,EVT_CRE_00010,,Classes maintained during blockade,,,,,les cours étaient officiellement maintenus,,,AFP,SRC_CRE_00015,Directly documented by one identifiable source,
+CON_CRE_00011,EVT_CRE_00007,,Classes maintained during blockade,,,,,des cours ont été maintenus,,,AFP,SRC_CRE_00015,Directly documented by one identifiable source,
+CON_CRE_00012,,,Municipal restriction,,,,,,,,Ville de Villeneuve-Saint-Georges,SRC_CRE_00001,Reported by one identifiable source,Linked to ANN_CRE_00002 (no event). One-year ban on leafleting in the town; exact wording not retrieved.
+CON_BOR_00001,EVT_BOR_00007,,Arrests,Unknown,15,,,15 interpellations,,,,SRC_BOR_00009,Reported by one identifiable source,
+CON_EPR_00001,EVT_EPR_00002,,Arrest,Not specified,1,,,une seule interpellation,,,,SRC_EPR_00001,Reported by one identifiable source,
+CON_EPR_00002,EVT_EPR_00010,,Injury,Demonstrators,1,,,un manifestant a perdu deux doigts,,Loss of two fingers,,SRC_EPR_00014,Reported by one identifiable source,
+CON_EPR_00003,EVT_EPR_00010,,Injury,Police and gendarmes,1,,,un CRS blessé a dû être transporté d'urgence au CHU,,Hospitalised,,SRC_EPR_00014,Reported by one identifiable source,
+CON_EPR_00004,EVT_EPR_00012,,Police custody,Persons arrested,8,,,Huit personnes ont été placées en garde à vue,,,Procureur de Nice,SRC_EPR_00016,Reported by one identifiable source,Five minors
+CON_EPR_00005,EVT_EPR_00018,,Police custody,Demonstrators,1,,,un jeune aurait été interpellé par un policier en civil et placé en garde à vue,,,,SRC_EPR_00023,Reported by one identifiable source,Witness accounts
+CON_EPR_00006,EVT_EPR_00019,,Arrest,Not specified,17,,,17 interpellations,,,,SRC_EPR_00025,Reported by one identifiable source,
+CON_EPR_00007,EVT_EPR_00020,,Closure of institution,,,,,"reste fermée mardi dans un contexte de ""grande tension""",,,Présidence de Rennes 2,SRC_EPR_00027,Reported by one identifiable source,
+CON_EPR_00008,EVT_EPR_00021,,Injury,High school students,,,,plusieurs élèves légèrement blessés lundi,,Light,,SRC_EPR_00031,Reported by one identifiable source,
+CON_EPR_00009,EVT_EPR_00021,,Arrest,Minors,1,,,un adolescent de 16 ans a été interpellé,,,,SRC_EPR_00031,Reported by one identifiable source,
+CON_EPR_00010,EVT_EPR_00022,,Judicial investigation,,,,,une enquête pour tentative d'homicide volontaire a été ouverte,,,,SRC_EPR_00026,Reported by one identifiable source,
+CON_EPR_00011,EVT_EPR_00023,,Closure of school,,,,,"qui est resté fermé toute la journée, a indiqué le rectorat",,,Rectorat d'Aix-Marseille,SRC_EPR_00029,Reported by one identifiable source,
+CON_EPR_00012,EVT_EPR_00023,,Judicial investigation,,,,,dégradation par moyen dangereux et mise en danger de la vie d’autrui,,,Parquet d'Aix-en-Provence,SRC_EPR_00029,Reported by one identifiable source,
+CON_EPR_00013,EVT_EPR_00023,,Arrest,Minors,2,,,Deux ados arrêtés après l’incendie d’un lycée à Aix-en-Provence,,,,SRC_EPR_00030,Reported by one identifiable source,25 Nov; Europresse teaser
+CON_EPR_00014,EVT_EPR_00024,,Injury,Young people,2,,,deux jeunes ont été légèrement blessés,,Light,,SRC_EPR_00027,Reported by one identifiable source,
+CON_EPR_00015,EVT_EPR_00024,,Arrest,Not specified,2,,,"Deux personnes ont été interpellées, selon la préfecture",,,,SRC_EPR_00027,Reported by one identifiable source,
+CON_EXT_00001,EVT_EXT_00005,,Threat of disciplinary sanction,,,,,en les menaçant de sanctions,,,Head of establishment,SRC_EXT_00006,Reported by one identifiable source,
+CON_EXT_00002,EVT_EXT_00009,,Cancellation of classes,,,,,l'annulation des cours,,,Head of establishment,SRC_CRE_00015,Reported by one identifiable source,
+CON_LIL_00001,EVT_LIL_00002,,Classes suspended,,,,,les cours ont été suspendus,,,,SRC_CRE_00012,Reported by one identifiable source,
+CON_LIL_00002,EVT_LIL_00006,INC_LIL_00001,Injury,High school students,1,,,la main arrachée,,Hand amputated,Procureur de Béthune,SRC_LIL_00005,Independently corroborated,
+CON_LIL_00003,EVT_LIL_00006,INC_LIL_00001,Investigation by police oversight body,,,,,L'enquête de l'IGPN devra notamment établir si le lycéen a ramassé la grenade,,,,SRC_LIL_00009,Reported by one identifiable source,
+CON_LYO_00001,EVT_LYO_00001,,Injury,High school students,1,,,fortement incommodée par les gaz lacrymogènes,,"Gas inhalation, treated by emergency services",,SRC_LYO_00001,Reported by one identifiable source,
+CON_LYO_00002,EVT_LYO_00009,,Suspension of classes,,,,,les cours étaient annulés ce lundi,,,,SRC_LYO_00010,Reported by one identifiable source,
+CON_LYO_00003,EVT_LYO_00013,,Distance teaching,,,,,Le lycée Ampère passe en distanciel,,,,SRC_LYO_00012,Reported by one identifiable source,Applies to 3 Nov
+CON_NAN_00001,EVT_NAN_00003,,Closure of school,,,,,gardera portes closes jusqu'aux vacances de la Toussaint,,,,SRC_NAN_00007,Directly documented by one identifiable source,
+CON_NAN_00002,EVT_NAN_00003,,Police custody,High school students,3,,,3 élèves mineurs en garde à vue,,,,SRC_NAN_00008,Reported by one identifiable source,About one month after the fire; partisan source
+CON_NAN_00003,EVT_NAN_00003,,Reopening,,,,,réouverture des portes du lycée Nelson-Mandela,,,,SRC_NAN_00009,Reported by one identifiable source,Reopened 16 Nov; minister booed
+CON_NAT_00001,EVT_NAT_00003,,Fatalities,Other demonstrators,2,,,"Morts: 2 manifestants (Paris, 17 octobre)",,,,SRC_NAT_00002,Disputed,Encyclopaedia infobox; one death elsewhere attributed to cardiac arrest.
+CON_NAT_00002,EVT_NAT_00003,,Fatalities,Other demonstrators,1,,,Un manifestant mort boulevard Magenta,,,,SRC_NAT_00018,Disputed,
+CON_NAT_00003,EVT_NAT_00003,,Arrests,Unknown,855,,,855 interpellés à Paris,,,,SRC_NAT_00018,Unverified,Low-reliability outlet; check PP communiqué.
+CON_NOV_00001,EVT_NOV_00004,,Judicial investigation,,,,,ouvrir une enquête pour « violences en réunion »,,,Parquet de Lille,SRC_NOV_00003,Reported by one identifiable source,
+CON_PAR_00001,EVT_PAR_00009,,Closure of school,,,,,fermé pour la journée,,,,SRC_PAR_00008,Reported by one identifiable source,
+CON_REG_00001,EVT_REG_00001,,Disruption of public transport,,,,,trams were halted,,,Préfet du Bas-Rhin,SRC_REG_00002,Reported by one identifiable source,
+CON_REG_00002,EVT_REG_00003,,Injury,"Persons injured, category unknown",1,,,perd la vision d'un œil après un tir de grenade lacrymogène,,Loss of sight in one eye,,SRC_NAT_00021,Reported by one identifiable source,
+CON_REG_00003,EVT_REG_00003,,Investigation by police oversight body,,,,,l'IGPN saisie,,,,SRC_NAT_00021,Reported by one identifiable source,
+CON_REG_00004,EVT_REG_00008,,Injury,High school students,1,,,gravement blessé à l'œil,,Eye injury (later reported as loss of the eye),,SRC_CRE_00006,Reported by one identifiable source,
+CON_REG_00005,EVT_REG_00008,,Judicial proceedings,Police,1,,,Policier mis en examen après le tir de LBD qui a éborgné un lycéen à Tours,,,,SRC_REG_00012,Reported by one identifiable source,Low-reliability outlet; confirm with prosecutor of Tours
+CON_REG_00006,EVT_REG_00009,,Injury,"Persons injured, category unknown",1,,,une jeune fille a été blessée ... par un projectile venant de la foule,,,Police,SRC_AIX_00002,Reported by one identifiable source,
+CON_TOU_00001,EVT_TOU_00007,,End of blockade,,,,,Sciences Po Toulouse rouvre mardi,,,,SRC_REG_00010,Reported by one identifiable source,
+CON_VER_00001,EVT_VER_00001,,Injury,High school students,1,,,double fracture de la mâchoire et de nombreuses dents cassées,,"Double jaw fracture, teeth lost",Lawyer Elsa Marcel,SRC_VER_00001,Reported by one identifiable source,
+CON_VER_00002,EVT_VER_00001,,Investigation by independent authority,,,,,Le Défenseur des droits s'est saisi de l'affaire le 1er octobre,,,,SRC_VER_00001,Reported by one identifiable source,
+CON_VER_00003,EVT_VER_00001,,Judicial proceedings,Police,1,,,a été mis en examen mardi pour violences,,,,SRC_VER_00003,Reported by one identifiable source,Prosecutor: conditions of self-defence not met for lack of proportionality
+CON_VER_00004,EVT_VER_00001,,Administrative sanctions,Police,1,,,Suspendu de ses fonctions et privé de son arme,,,,SRC_VER_00004,Reported by one identifiable source,
+CON_VIE_00001,EVT_VIE_00019,,Injury,"Persons injured, category unknown",1,,,a eu la main arrachée,,Hand torn off,,SRC_VIE_00011,Reported by one identifiable source,Aged 17
+CON_VIE_00002,EVT_VIE_00023,,Injury,Police and gendarmes,5,,,cinq membres des forces de l'ordre (quatre policiers et un gendarme) ont été blessés à Paris,,,,SRC_VIE_00019,Reported by one identifiable source,
+CON_WB2_00001,EVT_WB2_00003,,Arrest,Not specified,94,,,94 interpellations avaient été réalisées samedi soir,,,,SRC_WB2_00001,Reported by one identifiable source,
+CON_WB3_00001,EVT_WB3_00001,,Arrest,Pupils,7,,,"Sept lycéens ont été interpellés à leur domicile, tôt ce jeudi 15 octobre",,,,SRC_WB3_00003,Reported by one identifiable source,"Arrests at home two weeks after the fire, during the investigation into the arson"
+CON_WB3_00002,EVT_WB3_00001,,Administrative sanctions,Pupils,4,,,"quatre élèves mis en cause, attendant d'être jugés, en ont été exclus définitivement",,,,SRC_WB3_00001,Reported by one identifiable source,Permanent exclusion decided before trial; parents have gone to court
+CON_WB3_00003,EVT_WB3_00003,,Arrest,Young people,1,,,Une interpellation d'un jeune a eu lieu,,,,SRC_WB3_00004,Reported by one identifiable source,
+CON_WB3_00004,EVT_WB3_00006,,Arrest,Mostly minors,13,,,"treize personnes ont été interpellées à Nantes, en marge des blocages, dont deux personnes majeures",,,,SRC_WB3_00007,Reported by one identifiable source,
+CON_WB3_00005,EVT_WB3_00009,,Arrest,Not specified,2,,,"Deux personnes interpellées, deux policiers blessés",,,,SRC_WB3_00024,Reported by one identifiable source,
+CON_WB3_00006,EVT_WB3_00009,,Injury,Police officers,2,,,deux policiers blessés,,,,SRC_WB3_00024,Reported by one identifiable source,
+CON_WB3_00007,EVT_WB3_00012,,Arrest,Not specified,7,,,sept interpellations,,,,SRC_WB3_00012,Reported by one identifiable source,
+CON_WB3_00008,EVT_WB3_00012,,Injury,Police officers and school staff,5,,,au moins deux policiers et trois personnels blessés,,,,SRC_WB3_00012,Reported by one identifiable source,Includes the head of the lycée
+CON_WB3_00009,EVT_WB3_00014,,Police custody,"One adult, three minors",4,,,"Quatre jeunes, un majeur et trois mineurs seraient en garde à vue",,,,SRC_WB3_00014,Reported by one identifiable source,
+CON_WB3_00010,EVT_WB3_00033,,Disruption of public transport,,,,,La circulation des trams et bus est totalement interrompue à Grenoble,,,,SRC_WB3_00034,Reported by one identifiable source,M Tag staff representatives feared violence from clashes between lycéens and police
+CON_WB3_00011,EVT_WB3_00038,,Arrest,Not specified,10,,,"Selon la police, 10 individus ont été interpellés",,,,SRC_WB3_00039,Reported by one identifiable source,
+CON_WB3_00012,EVT_WB3_00039,,Police custody,Minor,1,,,appréhendé par la police et placé en garde à vue,,,,SRC_WB3_00040,Reported by one identifiable source,
+CON_WB3_00013,EVT_WB3_00040,,Police custody,Lycéens,3,,,soutenir trois lycéens placés en garde à vue,,,,SRC_WB3_00041,Reported by one identifiable source,
+CON_WB3_00014,EVT_WB3_00056,,Arrest,Not specified,15,,,quinze interpellations,,,,SRC_WB3_00051,Reported by one identifiable source,
+CON_WB3_00015,EVT_WB3_00058,,Arrest,Not specified,13,,,des incidents et 13 interpellations,,,,SRC_WB3_00053,Reported by one identifiable source,
+CON_WB3_00016,EVT_WB3_00064,,Police custody,Not specified,25,,,25 personnes placées en garde à vue à Metz,,,,SRC_WB3_00055,Reported by one identifiable source,
+CON_WB3_00017,EVT_WB3_00069,,Arrest,Not specified,3,,,Trois personnes ont été interpellées au terme de la mobilisation,,,,SRC_WB3_00059,Reported by one identifiable source,
+CON_WB3_00018,EVT_WB3_00071,,Closure of institution,Université de Bourgogne,,,,L'Université de Bourgogne a dû fermer ses sites,,,,SRC_WB3_00061,Reported by one identifiable source,
+CON_WB3_00019,EVT_WB3_00074,,Arrest,Not specified,12,,,Douze interpellations à Limoges vendredi,,,,SRC_WB3_00065,Reported by one identifiable source,

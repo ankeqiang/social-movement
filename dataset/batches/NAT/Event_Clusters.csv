@@ -1,0 +1,4 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_NAT_00001,MOV_00001,Paris: Paris,MUN_01272,2026-10-06,2026-11-10,,Provisionally documented,
+CLU_NAT_00002,MOV_00003,Paris: Place de la République and route,MUN_01272,2026-10-17,2026-10-17,,Provisionally documented,
+CLU_NAT_00003,MOV_00004,Paris: Paris,MUN_01272,2026-11-05,2026-11-05,,Provisionally documented,

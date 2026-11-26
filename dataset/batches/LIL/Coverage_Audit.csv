@@ -1,0 +1,3 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_LIL_00001,Hauts-de-France,Nord,Lille,2026-09-17,2026-11-26,2,7,6,Partial,"Only Lille city covered; Roubaix, Tourcoing, Douai, Denain, Valenciennes, Dunkerque not found; curfews of 19 Oct in Lille, Douai, Denain, Wattignies relate to vie chère riots; November not searched",
+COV_LIL_00002,Hauts-de-France,Pas-de-Calais,Lille,2026-09-17,2026-11-26,2,5,2,Partial,"Lens case well covered; Arras, Calais, Boulogne, Béthune not searched; Auchel school unidentified",

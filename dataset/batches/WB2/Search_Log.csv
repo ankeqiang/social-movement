@@ -1,0 +1,7 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_WB2_00001,2026-11-26,Claude WebSearch,17 octobre 2026 manifestation Montpellier Nîmes Toulouse Rennes Grenoble pillages bilan,National,17 Oct,,17,8,9,,stephanelarue.com (AI) and jeanmarcmorandini.com excluded; 2025 'Bloquons tout' results excluded
+SCH_WB2_00002,2026-11-26,Claude WebSearch,manifestation 14 novembre 2026 vie chère acte V villes,National,14 Nov,,14,6,8,,
+SCH_WB2_00003,2026-11-26,Claude WebSearch,17 novembre 2026 grève fonction publique manifestation lycéens Lyon Bordeaux Nantes,National,17 Nov,,19,6,7,,WSWS figures for 29 Sept and a 2018 Public Sénat article excluded
+SCH_WB2_00004,2026-11-26,Claude WebSearch,Grenoble lycée blocus Mounier Champollion octobre 2026 lycéens manifestation,38,Oct,,20,1,0,,Still no school-level Grenoble report
+SCH_WB2_00005,2026-11-26,Claude WebSearch,Rouen Caen Le Havre lycées blocus octobre 2026 interpellations,"76, 14",Oct,,19,3,0,,2025 Le Havre result excluded
+SCH_WB2_00006,2026-11-26,Claude WebSearch,Nancy Metz lycée blocus octobre 2026 incendie lycéens,"54, 57",Oct,,15,1,0,,"Metz collège Rabelais fire (2 Oct) out of scope (collège, link not established); April 2026 Nancy blockade before window"

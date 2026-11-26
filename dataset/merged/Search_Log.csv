@@ -1,0 +1,72 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_CRE_00001,2026-11-25,Claude WebSearch,mobilisation lycéenne 17 septembre 2026,National,17 Sept,,18,12,0,,Preliminary national chronology (earlier session step)
+SCH_CRE_00002,2026-11-25,Claude WebSearch,blocus lycées police septembre 2026 vie chère,National,Sept-Nov,,15,10,0,,
+SCH_CRE_00003,2026-11-25,Claude WebSearch,lycée Saint-Exupéry Créteil blocus septembre 2026 professeurs absents,Créteil,17-30 Sept,Saint-Exupéry,9,5,3,,Extended search
+SCH_CRE_00004,2026-11-25,Claude WebSearch,Seine-Saint-Denis lycées bloqués septembre 2026,93,17-30 Sept,,19,9,2,,
+SCH_CRE_00005,2026-11-25,Claude WebSearch,Val-de-Marne blocus lycée police interpellations septembre 2026,94,17-30 Sept,,20,8,1,,
+SCH_CRE_00006,2026-11-25,Claude WebSearch,Seine-et-Marne blocus lycée Meaux Melun septembre 2026,77,17-30 Sept,,18,2,0,,No 77 lycée named
+SCH_CRE_00007,2026-11-25,Claude WebSearch,Sevran lycée blocus lycéen blessé IGPN septembre 2026,93,28 Sept-1 Oct,Blaise-Cendrars,18,6,1,,
+SCH_CRE_00008,2026-11-25,Claude WebSearch,lycée Paul-Éluard Saint-Denis blocus interpellation 29 septembre 2026,93,28-30 Sept,Paul-Éluard,17,10,3,,
+SCH_CRE_00009,2026-11-25,Claude WebSearch,Saint-Exupéry Créteil grève élèves 18 septembre 21 septembre blocus rectorat postes,94,17-21 Sept,Saint-Exupéry,19,9,0,,"Confirms 2025 false positives (18 Sept 2025 strike, Lyon Saint-Exupéry)"
+SCH_CRE_00010,2026-11-25,Claude WebSearch,actu.fr blocus lycée Seine-et-Marne 29 septembre 2026,77,29 Sept,,18,3,0,,actu.fr original blocked; Ozoir-la-Ferrière slug as lead
+SCH_CRE_00011,2026-11-25,Claude WebSearch,Sevran lycée blocus lycéen blessé policier septembre 2026 Blaise-Cendrars,93,17-30 Sept,Blaise-Cendrars,7,5,0,,Extended search
+SCH_CRE_00012,2026-11-25,Claude WebSearch,Mélenchon lycée Créteil 28 septembre 2026 blocus,94,28 Sept,,15,4,0,,Unnamed Créteil lycée visited: lead
+SCH_CRE_00013,2026-11-25,Claude WebSearch,Montreuil Bobigny Aubervilliers lycée blocus septembre 2026 poubelles police,93,Sept,,17,3,0,,Aubervilliers results dated 1 Oct (outside window)
+SCH_CRE_00014,2026-11-25,Claude WebSearch,Paris 8 Saint-Denis université blocage étudiants septembre 2026 lycéens,93,Sept,Université Paris 8,17,3,0,,First Paris 8 blockade found: 6 Oct
+SCH_CRE_00015,2026-11-25,Claude WebSearch,la-marne actu.fr lycée bloqué Chelles Meaux Pontault septembre 2026,77,Sept,,9,1,0,,Extended search; no event
+SCH_CRE_00016,2026-11-25,Claude WebSearch,lycéenne blessée acide chlorhydrique blocus 28 septembre 2026 lycée,Île-de-France,28 Sept,,16,2,0,,Location of acid incident not found
+SCH_CRE_00017,2026-11-25,Claude WebSearch,Val-de-Marne lycées bloqués 29 septembre 2026 Vitry Ivry Champigny Créteil,94,29 Sept,,19,5,1,,
+SCH_CRE_00018,2026-11-25,Claude WebSearch,leparisien blocus lycée Seine-et-Marne Torcy Noisiel Lognes septembre 2026,77,Sept,,18,0,0,,No Le Parisien result returned
+SCH_CRE_00019,2026-11-25,Claude WebSearch,"""Blaise-Cendrars"" Sevran police cheval lycéens gazés",93,Sept,Blaise-Cendrars,18,0,0,,Only pre-2026 results
+SCH_AIX_00001,2026-11-26,Claude WebSearch,Marseille lycée Saint-Charles Montgrand Thiers blocus octobre 2026 incendie,13,Oct-Nov,,16,9,8,,10 Sept 2025 Montgrand barricade results excluded
+SCH_BOR_00001,2026-11-26,Claude WebSearch,Bordeaux Mérignac lycée Gustave-Eiffel Magendie blocus octobre 2026 LBD,33,Sept-Oct,,19,9,8,,
+SCH_EPR_00001,2026-11-26,Claude WebSearch,"EP_0001 (Europresse): Aix-en-Provence AND broader-movement terms AND action terms; exports a (50), b (43), c (204, full range)",13,Sept-Nov,,207,75,39,,"Europresse; 122 teasers and 85 full texts after merging; off-topic hits (Daillet trial, lifestyle, Medef) ignored; national roundups used for national figures"
+SCH_EXT_00001,2026-11-26,Claude WebSearch,lycée Aubervilliers Saint-Denis blocus octobre 2026 police,93,Oct,,16,6,4,,
+SCH_EXT_00002,2026-11-26,Claude WebSearch,blocus lycée Clermont-Ferrand Dijon Poitiers Limoges octobre 2026,"63, 21, 86, 87",Oct,,18,2,5,,Only national mentions; Dijon and Limoges nothing for 2026
+SCH_EXT_00003,2026-11-26,Claude WebSearch,mobilisation lycéenne 26 novembre 2026 appel blocage,National,Nov,,18,4,1,,No call for 26 Nov found
+SCH_EXT_00004,2026-11-26,Claude WebSearch,blocus lycée Montpellier Amiens Caen octobre 2026,"34, 80, 14",Oct,,19,3,1,,Montpellier Clemenceau and Joffre mentioned only for testimonies; Amiens nothing
+SCH_LIL_00001,2026-11-26,Claude WebSearch,Lens lycée Auguste-Béhal 5 octobre 2026 main arrachée grenade circonstances,62,5-6 Oct,,17,12,2,,
+SCH_LIL_00002,2026-11-26,Claude WebSearch,Lille lycées bloqués octobre 2026 Faidherbe Baggio Montebello police,59,Sept-Oct,,18,10,5,,
+SCH_LIL_00003,2026-11-26,Claude WebSearch,Nord Pas-de-Calais blocus lycée Roubaix Tourcoing Douai Denain octobre 2026 interpellations,59-62,Oct,,18,4,1,,
+SCH_LYO_00001,2026-11-26,Claude WebSearch,Lyon lycée Ampère Cuzin Villeurbanne blocus octobre 2026 préfecture Rhône interpellations,69,Sept-Nov,,17,15,20,,"One LyonMag live page (Condorcet, Lumière, Jean Perrin, Brossolette...) undated: kept as lead"
+SCH_NAN_00001,2026-11-26,Claude WebSearch,Nantes lycée Nelson-Mandela incendie hall 1er octobre 2026 Guist'hau blocus,44,Sept-Nov,,19,12,6,,AI-generated site excluded
+SCH_NAT_00001,2026-11-26,Claude WebSearch,mouvement lycéen chronologie octobre novembre 2026,National,Sept-Nov,,10,9,0,,
+SCH_NAT_00002,2026-11-26,Claude WebSearch,blocus lycées novembre 2026 mobilisation,National,Nov,,19,10,0,,
+SCH_NAT_00003,2026-11-26,Claude WebSearch,manifestation contre la vie chère lycéens étudiants 2026,National,Oct-Nov,,17,10,1,,
+SCH_NAT_00004,2026-11-26,Claude WebSearch,universités bloquées Union étudiante octobre 2026,National,Oct,,17,9,0,,
+SCH_NAT_00005,2026-11-26,Claude WebSearch,lycéens blocus 24 novembre 2026,National,Nov,,9,3,0,,Extended search
+SCH_NAT_00006,2026-11-26,Claude WebSearch,17 octobre 2026 manifestation vie chère morts Paris lycéens,Paris,17 Oct,,12,7,1,,
+SCH_NAT_00007,2026-11-26,Claude WebSearch,acte V 13 octobre 2026 lycées bloqués interpellations ministère bilan,National,Oct,,17,10,0,,
+SCH_NAT_00008,2026-11-26,Claude WebSearch,6 octobre 2026 manifestation lycéenne bilan blessés interpellations Lens main arrachée,National,Oct,,18,12,0,,
+SCH_NAT_00009,2026-11-26,Claude WebSearch,17 octobre 2026 deux morts Paris manifestation République,Paris,17 Oct,,16,9,0,,
+SCH_NAT_00010,2026-11-26,Claude WebSearch,5 novembre 2026 grève générale lycéens étudiants manifestants ministère Intérieur,National,Nov,,17,9,1,,
+SCH_NAT_00011,2026-11-26,Claude WebSearch,IGPN 18 enquêtes mouvement lycéen œil blessé main arrachée mâchoire,National,Oct,,18,9,0,,
+SCH_NAT_00012,2026-11-26,Claude WebSearch,26 octobre 2026 annonces lycéens Parcoursup remplacé 28 élèves seconde réaction USL,National,Oct,,17,8,0,,
+SCH_NOV_00001,2026-11-26,Claude WebSearch,lycée bloqué 17 novembre 2026,National,Nov,,18,5,0,,
+SCH_NOV_00002,2026-11-26,Claude WebSearch,blocage université novembre 2026 assemblée générale levée blocus,National,Nov,,17,4,2,,Lyon 2 and Caen campus 1 results undated or from earlier movements; excluded
+SCH_NOV_00003,2026-11-26,Claude WebSearch,mouvement lycéen 24 novembre 2026,National,Nov,,19,4,0,,Aix-en-Provence fire around 10 Nov seen in a truncated snippet; Jehan-de-Chelles violence undated; both to retrieve
+SCH_PAR_00001,2026-11-26,Claude WebSearch,Paris lycée Hélène-Boucher Voltaire Henri IV Lamartine blocus octobre 2026 incendie,75,Sept-Nov,,17,9,10,,Results also include 10 Sept 2025 'Bloquons tout' lists: excluded
+SCH_REG_00001,2026-11-26,Claude WebSearch,Strasbourg lycée Kléber blocus gaz lacrymogène drones préfet Bas-Rhin octobre 2026,67,Oct,,14,6,2,,May 2026 Gaza blockade at Fustel-de-Coulanges excluded (before window)
+SCH_REG_00002,2026-11-26,Claude WebSearch,Nice lycée Calmette Masséna blocus octobre 2026 police,06,Oct,,19,4,1,,
+SCH_REG_00003,2026-11-26,Claude WebSearch,Grenoble lycée Mounier Champollion blocus octobre 2026 université Grenoble Alpes,38,Oct,,20,0,0,,No 2026 event found; results from 2025 or earlier
+SCH_REN_00001,2026-11-26,Claude WebSearch,Rennes lycée Bréquigny blocus Rennes 2 occupation octobre 2026,35,Sept-Nov,,19,6,7,,10 Sept 2025 'Bloquons tout' Rennes results excluded; Rennes 2 occupation with barricades seen only in an encyclopaedia caption
+SCH_TOU_00001,2026-11-26,Claude WebSearch,Toulouse lycées bloqués octobre 2026 Saint-Sernin Toulouse-Lautrec Mirail interpellations,31,Oct-Nov,,19,7,7,,
+SCH_VER_00001,2026-11-26,Claude WebSearch,Saint-Ouen-l'Aumône Château d'Épluches lycéen blessé grenade 28 septembre policier suspendu,95,28 Sept-Oct,,15,7,1,,AI-generated site stephanelarue.com excluded
+SCH_VER_00002,2026-11-26,Claude WebSearch,Yvelines Essonne Hauts-de-Seine lycées bloqués octobre 2026 Mantes Poissy Nanterre,78-91-92,Sept-Oct,,15,11,8,,
+SCH_VIE_00001,2026-11-26,Claude WebSearch,manifestation contre la vie chère 17 octobre 2026 Lyon Marseille Toulouse Nantes lycéens,National,17 Oct,,17,10,3,,
+SCH_VIE_00002,2026-11-26,Claude WebSearch,17 octobre 2026 manifestation vie chère Lyon Bordeaux Lille Rennes manifestants préfecture,National,17 Oct,,16,9,4,,stephanelarue.com (AI-generated) and low-reliability aggregators excluded
+SCH_VIE_00003,2026-11-26,Claude WebSearch,17 octobre 2026 mairie incendiée pillages bilan interpellations villes,National,17 Oct,,16,8,3,,"Results about the 2023 riots (Maire-info article 27668, Gazette des communes figures) excluded as outside the window"
+SCH_VIE_00004,2026-11-26,Claude WebSearch,31 octobre 2026 manifestation vie chère acte III villes incidents,National,31 Oct,,17,9,4,,
+SCH_VIE_00005,2026-11-26,Claude WebSearch,5 novembre 2026 manifestation Lyon Bordeaux Toulouse Nantes Rennes lycéens cortège,National,3-7 Nov,,17,8,3,,
+SCH_VIE_00006,2026-11-26,Claude WebSearch,17 octobre 2026 blocages ronds-points dépôts carburant périphérique gilets jaunes,National,Oct,,15,5,2,,Public Sénat 2018 article on fuel depots excluded
+SCH_VIE_00007,2026-11-26,Claude WebSearch,nuit de violences urbaines voitures brûlées Seine-Saint-Denis lycéens octobre 2026,93,Oct,,15,3,0,,2023 Nahel riots results excluded; nights of 17-18 Oct in petite couronne seen only in a low-reliability site
+SCH_VIE_00008,2026-11-26,Claude WebSearch,blocage routes rond-point vie chère octobre 2026,National,Oct,,20,2,0,,Guadeloupe and 2024 results excluded (outside scope)
+SCH_WB2_00001,2026-11-26,Claude WebSearch,17 octobre 2026 manifestation Montpellier Nîmes Toulouse Rennes Grenoble pillages bilan,National,17 Oct,,17,8,9,,stephanelarue.com (AI) and jeanmarcmorandini.com excluded; 2025 'Bloquons tout' results excluded
+SCH_WB2_00002,2026-11-26,Claude WebSearch,manifestation 14 novembre 2026 vie chère acte V villes,National,14 Nov,,14,6,8,,
+SCH_WB2_00003,2026-11-26,Claude WebSearch,17 novembre 2026 grève fonction publique manifestation lycéens Lyon Bordeaux Nantes,National,17 Nov,,19,6,7,,WSWS figures for 29 Sept and a 2018 Public Sénat article excluded
+SCH_WB2_00004,2026-11-26,Claude WebSearch,Grenoble lycée blocus Mounier Champollion octobre 2026 lycéens manifestation,38,Oct,,20,1,0,,Still no school-level Grenoble report
+SCH_WB2_00005,2026-11-26,Claude WebSearch,Rouen Caen Le Havre lycées blocus octobre 2026 interpellations,"76, 14",Oct,,19,3,0,,2025 Le Havre result excluded
+SCH_WB2_00006,2026-11-26,Claude WebSearch,Nancy Metz lycée blocus octobre 2026 incendie lycéens,"54, 57",Oct,,15,1,0,,"Metz collège Rabelais fire (2 Oct) out of scope (collège, link not established); April 2026 Nancy blockade before window"
+SCH_WB3_00001,2026-11-26,Claude WebSearch,"site:ouest-france.fr blocus lycées by town (Nantes, Saint-Nazaire, Brest, Quimper, Rennes, Caen, Le Mans, Angers)",Ouest-France group websites,2026-09-17/2026-11-26,,60,40,33,,"Includes Presse Océan, Le Maine Libre and Le Courrier de l'Ouest copy hosted on ouest-france.fr"
+SCH_WB3_00002,2026-11-26,Claude WebSearch,site:france3-regions.franceinfo.fr blocus lycées by region,France 3 Régions,2026-09-17/2026-11-26,,90,60,45,,"Grenoble, Montpellier, Perpignan, Nîmes, Strasbourg, Metz, Nancy, Dijon, Besançon, Tours, Limoges, Poitiers, Amiens, Nice, Corse, Toulouse, Lille"
+SCH_WB3_00003,2026-11-26,Claude WebSearch,"site-restricted search on nicematin.com, ledauphine.com, leprogres.fr, sudouest.fr, ladepeche.fr, midilibre.fr, lavoixdunord.fr, estrepublicain.fr and others",Regional dailies outside the Ouest-France group,2026-09-17/2026-11-26,,0,0,0,,Domain restriction refused by the search service for these titles; to be covered through Europresse result lists

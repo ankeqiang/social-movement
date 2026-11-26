@@ -1,0 +1,13 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_CRE_00001,EVT_CRE_00009,INC_CRE_00006,Reported financial cost,Région Île-de-France,,,,environ 100.000 euros,EUR,,Région Île-de-France (Valérie Pécresse),SRC_CRE_00013,Reported by one identifiable source,Bill announced to the mayor; scope of damage not itemised.
+CON_CRE_00002,EVT_CRE_00012,INC_CRE_00009,Injury,Parent representative,1,,,une représentante des parents d'élèves reçoit une balle de LBD,persons,Legs,Contre Attaque,SRC_CRE_00019,Disputed,Dated 28 Sept by this source.
+CON_CRE_00003,EVT_CRE_00012,INC_CRE_00009,Injury,High school students,1,,,un élève ... a reçu un tir de LBD dans les jambes,persons,Legs,ICI Île-de-France,SRC_CRE_00020,Disputed,Dated 'mardi' (29 Sept) by this source; 1 Oct in a later ICI article.
+CON_CRE_00004,EVT_CRE_00012,INC_CRE_00009,Investigation by police oversight body,,1,,,trois enquêtes ... Sevran,investigations,,Ministre de l'Intérieur,SRC_CRE_00016,Directly documented by one identifiable source,Announced 30 Sept.
+CON_CRE_00005,EVT_CRE_00009,INC_CRE_00008,Complaint filed,Journalists,,,,,complaints,,BFMTV via AFP,SRC_CRE_00012,Reported by one identifiable source,Exact French wording not retrieved; reading tool reported that BFMTV filed a complaint.
+CON_CRE_00006,EVT_CRE_00006,INC_CRE_00004,Arrests,Unknown,,,,plusieurs interpellations,persons,,Student via AFP,SRC_CRE_00008,Reported by one identifiable source,
+CON_CRE_00007,EVT_CRE_00009,,Arrests,Unknown,1,,,une interpellation,persons,,Eric Coquerel via AFP,SRC_CRE_00012,Reported by one identifiable source,
+CON_CRE_00008,EVT_CRE_00012,,Arrests,Teachers and educational staff,1,,,le professeur ... à sa sortie du commissariat,persons,,Contre Attaque,SRC_CRE_00019,Unverified,
+CON_CRE_00009,EVT_CRE_00003,,Demands met; return to classes,High school students,,,,ils obtiennent satisfaction et reprennent les cours,,,franceinfo,SRC_CRE_00029,Reported by one identifiable source,Minister later said the staffing problem had been 'réglé' (Maire info).
+CON_CRE_00010,EVT_CRE_00010,,Classes maintained during blockade,,,,,les cours étaient officiellement maintenus,,,AFP,SRC_CRE_00015,Directly documented by one identifiable source,
+CON_CRE_00011,EVT_CRE_00007,,Classes maintained during blockade,,,,,des cours ont été maintenus,,,AFP,SRC_CRE_00015,Directly documented by one identifiable source,
+CON_CRE_00012,,,Municipal restriction,,,,,,,,Ville de Villeneuve-Saint-Georges,SRC_CRE_00001,Reported by one identifiable source,Linked to ANN_CRE_00002 (no event). One-year ban on leafleting in the town; exact wording not retrieved.

@@ -1,0 +1,2 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_VER_00001,EVT_VER_00001,2026-09-28,,Police,Reported use of other equipment (Cougar grenade launcher),,,A police officer fired a grenade launcher into a pupil's face at close range.,,Serious facial injury,As reported,Independently corroborated,Source SRC_VER_00001

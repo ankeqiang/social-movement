@@ -1,0 +1,16 @@
+Response_ID,Response_Date,Organization_ID,Speaker,Related_Event_ID,Content,Quotation,Source_ID
+RSP_NAT_00001,2026-09-30,ORG_00007,Édouard Geffray,,Announces a consultation platform for lycéens,,SRC_NAT_00001
+RSP_NAT_00002,2026-10-01,ORG_00019,Sébastien Lecornu,,Convenes a crisis cell at the Interior ministry,,SRC_NAT_00006
+RSP_NAT_00003,2026-10-01,ORG_00006,Ministère de l'Intérieur,,All prefects ban gatherings near lycées closed on Friday,Tous les préfets ont pris jeudi soir des arrêtés d'interdiction de manifester,SRC_NAT_00004
+RSP_NAT_00004,2026-10-02,ORG_00006,Ministère de l'Intérieur,,Same instruction given in every department,"Dans tous les départements, la même consigne a été donnée",SRC_NAT_00031
+RSP_NAT_00005,2026-10-01,ORG_00018,"Prefects of Loire, Bas-Rhin, Yvelines, Vosges",,Bans on gatherings near lycées; drone surveillance authorised in Bas-Rhin,,SRC_NAT_00001
+RSP_NAT_00006,2026-10-05,ORG_00022,"Administrative courts of Strasbourg, Nancy, Toulouse, Lyon",,Suspend several prefectoral bans (5 to 7 Oct),,SRC_NAT_00001
+RSP_NAT_00007,2026-10-07,ORG_00006,Laurent Nuñez,,Suspends stun grenades for the lycée movement after the Lens injury,,SRC_NAT_00013
+RSP_NAT_00008,2026-10-16,ORG_00006,Laurent Nuñez,,All intermediate weapons may be used again in case of serious urban violence,,SRC_NAT_00001
+RSP_NAT_00009,2026-10-19,ORG_00019,Sébastien Lecornu,,"Partial curfews in Lille, Douai, Denain, Wattignies and parts of Paris; 200 investigators on looting",,SRC_NAT_00001
+RSP_NAT_00010,2026-10-23,ORG_00020,Emmanuel Macron,,Receives lycée representatives; acknowledges need for a deep overhaul of Parcoursup,,SRC_NAT_00001
+RSP_NAT_00011,2026-10-26,ORG_00019,"Lecornu, Geffray, Baptiste",,"Parcoursup replaced in 2028; 28 pupils max in seconde; 15,000 places in higher education",28 élèves maximum par classe de seconde à partir de la rentrée 2027,SRC_NAT_00026
+RSP_NAT_00012,2026-10-26,ORG_00001,"USL, UE, UNEF, FAGE",,Announcements judged insufficient; calls to continue,,SRC_NAT_00027
+RSP_NAT_00013,2026-10-28,,Sénat,,Adopts the 'casseurs-payeurs' bill (229 to 105),,SRC_NAT_00001
+RSP_NAT_00014,2026-11-09,ORG_00019,Government,,"SMIC +1.6% from 1 Dec, fuel bonus extended (social conference)",,SRC_NAT_00001
+RSP_NAT_00015,2026-11-20,,Sénat,,Final adoption of presumption of self-defence for police ('permis de tuer' bill),,SRC_NAT_00001

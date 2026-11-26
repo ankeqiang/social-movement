@@ -1,0 +1,4 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_BOR_00001,2026-09-30,2026-09-30,Department,Gironde,Arrests,10,,,Dix jeunes ont été interpellés en Gironde,Sud Ouest (relayed),SRC_BOR_00002,
+AGG_BOR_00002,2026-09-28,2026-10-05,Academy,Bordeaux,Peak number of lycéens at gatherings,6000,,,environ 6 000 lycéens avaient participé aux rassemblements,Académie de Bordeaux (relayed),SRC_BOR_00006,"Bordeaux, Lormont, Mérignac, Bègles, Libourne, Langon; 10 metro lycées closed on 5 Oct"
+AGG_BOR_00003,2026-10-12,2026-10-12,Department,Gironde,Lycées closed,13,,,13 lycées étaient fermés,Not specified (AFP),SRC_BOR_00009,

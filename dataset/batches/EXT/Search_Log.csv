@@ -1,0 +1,5 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_EXT_00001,2026-11-26,Claude WebSearch,lycée Aubervilliers Saint-Denis blocus octobre 2026 police,93,Oct,,16,6,4,,
+SCH_EXT_00002,2026-11-26,Claude WebSearch,blocus lycée Clermont-Ferrand Dijon Poitiers Limoges octobre 2026,"63, 21, 86, 87",Oct,,18,2,5,,Only national mentions; Dijon and Limoges nothing for 2026
+SCH_EXT_00003,2026-11-26,Claude WebSearch,mobilisation lycéenne 26 novembre 2026 appel blocage,National,Nov,,18,4,1,,No call for 26 Nov found
+SCH_EXT_00004,2026-11-26,Claude WebSearch,blocus lycée Montpellier Amiens Caen octobre 2026,"34, 80, 14",Oct,,19,3,1,,Montpellier Clemenceau and Joffre mentioned only for testimonies; Amiens nothing

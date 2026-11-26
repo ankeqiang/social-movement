@@ -1,0 +1,22 @@
+# Licensed press material (Europresse / CEDROM): never published
+europresse/exports/
+europresse/articles_text/
+europresse/lists/
+europresse/articles.csv
+europresse/result_list.csv
+europresse/result_list_report.txt
+europresse/parse_report.txt
+europresse/que1.json
+QUE*.docx
+*.pdf
+
+# Open-data source files (large; downloaded separately, see README)
+fr-en-annuaire-education.*
+fr-esr-principaux-etablissements-enseignement-superieur.*
+
+# Office lock files, system and Python clutter
+~$*
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

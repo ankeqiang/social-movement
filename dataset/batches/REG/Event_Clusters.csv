@@ -1,0 +1,10 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_REG_00001,MOV_00001,Tours: Tours,MUN_00552,2026-09-30,2026-09-30,,Provisionally documented,
+CLU_REG_00002,MOV_00001,Strasbourg: Lycée Kléber,MUN_01124,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_REG_00003,MOV_00001,Nice: Lycée Albert Calmette,MUN_00069,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_REG_00004,MOV_00001,Sotteville-lès-Rouen: Lycée Marcel Sembat,MUN_01323,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_REG_00005,MOV_00001,Besançon: Faculté des lettres,MUN_00304,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_REG_00006,MOV_00001,Perpignan: Perpignan,MUN_01102,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_REG_00007,MOV_00001,Strasbourg: Strasbourg,MUN_01124,2026-10-02,2026-10-02,,Provisionally documented,
+CLU_REG_00008,MOV_00001,Nancy: Lycée des métiers des industries graphiques et des services aux organisations Paul-Louis Cyfflé,MUN_00816,2026-10-05,2026-10-05,,Provisionally documented,
+CLU_REG_00009,MOV_00003,Mulhouse: Mulhouse,MUN_01137,2026-10-17,2026-10-17,,Provisionally documented,

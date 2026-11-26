@@ -1,0 +1,2 @@
+Relationship_ID,Earlier_Event_ID,Later_Event_ID,Relationship_Type,Proposed_Mechanism,Evidence_Category,Supporting_Evidence,Contradictory_Evidence,Alternative_Explanation,Verification_Status,Notes
+REL_PAR_00001,EVT_PAR_00003,EVT_PAR_00004,Continuation,Repeated daily blockade,E1,"Same school, consecutive days",,,Provisionally documented,

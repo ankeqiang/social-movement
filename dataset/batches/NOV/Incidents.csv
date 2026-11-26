@@ -1,0 +1,2 @@
+Incident_ID,Event_ID,Incident_Date,Incident_Time,Location_Name,Incident_Type,Incident_Subtype,Incident_Description,Reported_Initiating_Actor_Category,Affected_Actor_Category,Attribution_Status,Disputed_Status,Verification_Status,Notes
+INC_NOV_00001,EVT_NOV_00003,2026-10-13,,,Physical violence and confrontations,Assault by counter-demonstrators,Student punched by a far-right activist.,Counter-demonstrators (La Cocarde),University students,As reported,Not disputed in consulted sources,Reported by one identifiable source,Source SRC_NOV_00003

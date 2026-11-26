@@ -1,0 +1,14 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_WB3_00001,2026-10-01,2026-10-01,Department,Loire-Atlantique,Establishments damaged,9,,,Neuf établissements ont été dégradés,Préfecture de Loire-Atlantique,SRC_WB3_00004,
+AGG_WB3_00002,2026-10-01,2026-10-01,Municipality,Nantes,Police custody,24,,,"Bilan à Nantes : 36 gardes à vue depuis le début de la semaine, 24 aujourd'hui",Police,SRC_WB3_00004,36 since the start of the week; only two of those detained on 1 October were adults
+AGG_WB3_00003,2026-10-31,2026-10-31,Department,Loire-Atlantique (Nantes and Saint-Nazaire),Arrests,52,,,"À Nantes et Saint-Nazaire, 52 interpellations à 22 h 30 ce samedi",Préfecture de Loire-Atlantique,SRC_WB3_00009,"Acte III Saturday, 31 October"
+AGG_WB3_00004,2026-09-28,2026-11-15,Municipality,Rennes,Damage to public lycées (euros),511000,,,"À Rennes, cela représente 511 000 €",Conseil régional de Bretagne,SRC_WB3_00021,Since the start of the movement; Bréquigny the most damaged; repeated fires at Coëtlogon
+AGG_WB3_00005,2026-10-08,2026-10-08,Region,Basse-Normandie,Demonstrators,,3000,4000,Entre 3 000 et 4 000 personnes mobilisées en Basse-Normandie ce matin,Ouest-France,SRC_WB3_00031,
+AGG_WB3_00006,2026-10-02,2026-10-02,Department,Isère,Lycées closed (distance teaching),29,,,La situation de ces 29 établissements ne permet pas d'assurer l'accueil des élèves,Préfecture de l'Isère,SRC_WB3_00035,
+AGG_WB3_00007,2026-10-01,2026-10-01,Department,Hérault,Lycées blocked (partly or fully),13,,,13 établissements ont été partiellement ou complètement bloqués,France 3,SRC_WB3_00043,"Seven in Montpellier: Jean Monnet, Jean Mermoz, Jules Guesde, Joffre, Clemenceau, Pierre-Mendès France, Léonard de Vinci"
+AGG_WB3_00008,2026-10-01,2026-10-01,Municipality,Perpignan,Lycées blocked; arrests,14,,,quatre lycées bloqués et 14 interpellations,France 3,SRC_WB3_00046,Earlier coded source gives six lycées blocked on 1 October
+AGG_WB3_00009,2026-10-02,2026-10-02,Department,Côte-d'Or,Police custody,20,,,20 personnes en garde à vue en Côte-d'Or,France 3,SRC_WB3_00060,
+AGG_WB3_00010,2026-10-01,2026-10-01,Department,Charente-Maritime,Arrests,15,,,"en Charente-Maritime, 15 personnes ont été interpellées",France 3,SRC_WB3_00066,
+AGG_WB3_00011,2026-10-01,2026-10-01,Department,Vienne,Police custody,6,,,"six personnes, dont un majeur, ont été placées en garde à vue",Procureure de Poitiers,SRC_WB3_00066,
+AGG_WB3_00012,2026-10-06,2026-10-06,Department,Alpes-Maritimes,Lycées closed,28,,,En plus des 28 lycées qui doivent rester fermés,France 3,SRC_WB3_00069,
+AGG_WB3_00013,2026-10-01,2026-10-01,Department,Alpes-Maritimes,Establishments with blockade actions,24,,,24 établissements ont été concernés par des actions de blocage,Rectorat de Nice,SRC_WB3_00070,Strongest tension in Nice and Antibes; 59 gardes à vue over the period in the title

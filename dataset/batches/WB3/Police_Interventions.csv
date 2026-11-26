@@ -1,0 +1,11 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_WB3_00001,EVT_WB3_00006,2026-10-08,,CRS,Blocking of route,,,A CRS cordon prevented the cortège from reaching place Bouffay.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00007
+INT_WB3_00002,EVT_WB3_00010,2026-10-17,,Police,Reported use of tear gas,,,Tear gas used as the cortège headed towards the station.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00025
+INT_WB3_00003,EVT_WB3_00020,2026-11-05,,Police,Reported use of tear gas,,,Protesters dispersed with tear gas.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00020
+INT_WB3_00004,EVT_WB3_00038,2026-11-02,,Police,Forced dispersal,,,Police cleared the blockades of Grenoble lycées.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00039
+INT_WB3_00005,EVT_WB3_00042,2026-09-29,,Police,Forced dispersal,,,Police evacuated the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00042
+INT_WB3_00006,EVT_WB3_00045,2026-11-02,,Police,Forced dispersal,,,Protesters at lycée Jean-Monnet evacuated.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00044
+INT_WB3_00007,EVT_WB3_00054,2026-11-06,,CRS,Reported use of tear gas,,,CRS used tear gas between the lycée and the campus.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00074
+INT_WB3_00008,EVT_WB3_00066,2026-11-10,,Police,Forced dispersal,,,Police ended the blockades.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00057
+INT_WB3_00009,EVT_WB3_00069,2026-09-30,,Police,Police deployment,,,Police present to prevent the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00059
+INT_WB3_00010,EVT_WB3_00086,2026-10-05,,Police,Police deployment,,,Strong police presence prevented the blockade.,,,As reported,Reported by one identifiable source,Source SRC_WB3_00069

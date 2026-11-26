@@ -1,0 +1,150 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_CRE_00001,2026-09-21,2026-09-25,Academy (93 and 94),Créteil,Lycées with blockade actions,,,,une dizaine de lycées,Rectorat de Créteil,SRC_CRE_00001,Since start of week
+AGG_CRE_00002,2026-09-25,2026-09-25,Academy,Créteil,Lycées newly blockaded that day,,,,une grosse dizaine,Rectorat de Créteil,SRC_CRE_00008,
+AGG_CRE_00003,2026-09-25,2026-09-25,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Arrests,31,,,31 interpellations,Préfecture de police,SRC_CRE_00008,Bilan at 17:00. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00004,2026-09-28,2026-09-28,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Lycées temporarily blocked,28,,,28 lycées,Préfecture de police,SRC_CRE_00010,
+AGG_CRE_00005,2026-09-28,2026-09-28,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Police officers injured,9,,,Neuf policiers,Préfecture de police (as reported by AFP),SRC_CRE_00010,Same paragraph also reports one principal and one female student injured; locations not given
+AGG_CRE_00006,2026-09-28,2026-09-28,Academy,Créteil,Trend statement,,,,la mobilisation semble s'intensifier,Académie de Créteil,SRC_CRE_00011,"Notably 94 and 93, also 77"
+AGG_CRE_00007,2026-09-28,2026-09-28,National,France,Arrests,164,,,164 interpellations,Ministère de l'Intérieur,SRC_CRE_00018,
+AGG_CRE_00008,2026-09-28,2026-09-28,National,France,Establishments affected,180,,,180 établissements,Ministère de l'Intérieur,SRC_CRE_00018,
+AGG_CRE_00009,2026-09-28,2026-09-28,National,France,Persons injured: police and gendarmes,12,,,12 membres des forces de l'ordre,Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00010,2026-09-28,2026-09-28,National,France,Persons injured: teaching staff,8,,,8 personnels enseignants (dont 3 chefs d'établissement),Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00011,2026-09-28,2026-09-28,National,France,Persons injured: high school students,,,,une douzaine de lycéens,Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00012,2026-09-29,2026-09-29,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Actions,58,,,58 actions,Préfecture de police,SRC_CRE_00012,Few blockades. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00013,2026-09-29,2026-09-29,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Arrests,70,,,70 interpellations,Préfecture de police,SRC_CRE_00012,Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00014,2026-09-29,2026-09-29,Region,Île-de-France,Establishments disrupted,75,,,75 établissements,Région Île-de-France,SRC_CRE_00012,"20 with clashes, violence or damage; 20 injured. Original_Expression reconstructed from the reading tool's summary; check wording."
+AGG_CRE_00015,2026-09-29,2026-09-29,National,France,Arrests,440,,,440 interpellations,Ministère de l'Intérieur,SRC_CRE_00012,Two-thirds placed in police custody. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00016,2026-09-29,2026-09-29,National,France,Establishments affected,416,,,416,Ministère de l'Éducation nationale,SRC_CRE_00012,"338 still affected, 45 blocked, 31 injured. Original_Expression reconstructed from the reading tool's summary; check wording."
+AGG_CRE_00017,2026-09-29,2026-09-29,National,France,Establishments blocked,400,,,400 établissements bloqués,Union syndicale lycéenne,SRC_CRE_00013,Claim; definitional difference with ministry figure
+AGG_CRE_00018,2026-09-29,2026-09-29,Department,Seine-et-Marne,Qualitative,,,,a dégénéré devant plusieurs lycées,Journalists (actu.fr),SRC_CRE_00030,Clashes with police; no lycée named in text read
+AGG_CRE_00019,2026-09-30,2026-09-30,National,France,Arrests,625,,,625 interpellations,Ministère de l'Intérieur,SRC_CRE_00016,
+AGG_CRE_00020,2026-09-30,2026-09-30,National,France,Persons injured: police and gendarmes,83,,,83,Ministère de l'Intérieur,SRC_CRE_00016,
+AGG_CRE_00021,2026-09-17,2026-09-30,National,France,Persons injured: students and staff (cumulative),119,,,119 élèves et personnels,Ministère de l'Éducation nationale,SRC_CRE_00016,Of whom 34 staff
+AGG_CRE_00022,2026-09-30,2026-09-30,Region,Île-de-France,Lycées disrupted,75,,,75 lycées perturbés,Région Île-de-France,SRC_CRE_00016,"36 with violence, clashes or damage"
+AGG_CRE_00023,2026-09-01,2026-09-25,Region,Île-de-France,Interventions of regional security brigades,120,,,120 fois,Région Île-de-France,SRC_CRE_00001,71 in same period of previous year
+AGG_CRE_00024,2026-09-17,2026-09-29,Region,Île-de-France,Material damage cost (cumulative),,,1000000,près d'un million d'euros,Région Île-de-France,SRC_CRE_00012,Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_AIX_00001,2026-10-01,2026-10-01,Municipality,Marseille,Lycées fully blocked,18,,,dix-huit lycées sont intégralement bloqués,Not specified (LCP),SRC_AIX_00004,RTM public transport interrupted
+AGG_BOR_00001,2026-09-30,2026-09-30,Department,Gironde,Arrests,10,,,Dix jeunes ont été interpellés en Gironde,Sud Ouest (relayed),SRC_BOR_00002,
+AGG_BOR_00002,2026-09-28,2026-10-05,Academy,Bordeaux,Peak number of lycéens at gatherings,6000,,,environ 6 000 lycéens avaient participé aux rassemblements,Académie de Bordeaux (relayed),SRC_BOR_00006,"Bordeaux, Lormont, Mérignac, Bègles, Libourne, Langon; 10 metro lycées closed on 5 Oct"
+AGG_BOR_00003,2026-10-12,2026-10-12,Department,Gironde,Lycées closed,13,,,13 lycées étaient fermés,Not specified (AFP),SRC_BOR_00009,
+AGG_EPR_00001,2026-10-05,2026-10-05,National,France,Establishments with actions or disruptions,589,,,589 établissements «ont fait ou font l’objet d’actions ou de perturbations»,Ministère de l'Éducation nationale,SRC_EPR_00002,
+AGG_EPR_00002,2026-10-05,2026-10-05,National,France,University sites blocked (claim),32,,,l’Union étudiante a recensé 32 sites universitaires bloqués ce lundi,Union étudiante,SRC_EPR_00002,
+AGG_EPR_00003,2026-10-05,2026-10-05,National,France,Arrests; police and gendarmes injured,984,,,quelque 984 interpellations ce lundi,Ministère de l'Intérieur,SRC_EPR_00002,65 members of the security forces injured the same day
+AGG_EPR_00004,2026-10-05,2026-10-05,National,France,Universities blocked on the eve of 6 Oct (claim),18,,,18 universités étaient bloquées – sur un total de 30 sites différents,Union étudiante,SRC_EPR_00003,
+AGG_EPR_00005,2026-10-06,2026-10-06,Department,Bouches-du-Rhône,Demonstrators and arrests,7000,,,"7000 manifestants à Marseille et dans les Bouches-du-Rhône, 8 interpellations",Not specified (actu.fr),SRC_EPR_00006,Europresse teaser; 8 arrests
+AGG_EPR_00006,2026-10-06,2026-10-06,National,France,Lycées disrupted; demonstrators in Paris,891,,,56 000 manifestants à Paris et 891 lycées perturbés,Gouvernement,SRC_EPR_00004,266 000 demonstrators nationally; 488 arrests and 43 police and gendarmes injured
+AGG_EPR_00007,2026-10-06,2026-10-06,National,France,Arrests,488,,,488 interpellations ont eu lieu mardi,Ministère de l'Intérieur,SRC_EPR_00004,
+AGG_EPR_00008,2026-10-08,2026-10-08,National,France,Demonstrators (range),,72000,130000,entre 72 000 et 130 000 jeudi 8 octobre,Police and unions,SRC_EPR_00005,
+AGG_EPR_00009,2026-09-28,2026-10-12,National,France,"Arrests (cumulative), share of minors",6500,,,6 500 interpellations (dont 86 % de mineurs),Not specified (AFP-relayed article),SRC_EPR_00005,IGPN seized 24 times for aggravated violence documented on video
+AGG_EPR_00010,2026-10-17,2026-10-17,Municipality,Marseille,Shops damaged; police injured,600,,,"quelque 600 magasins ont été dégradés, si ce n'est ravagés et une centaine de policiers blessés",Not specified (Le Point),SRC_EPR_00008,
+AGG_EPR_00011,2026-10-17,2026-10-19,National,France,Arrests; police and gendarmes injured,2400,,,2 400 personnes ont été interpellées quand près d’un millier de forces de l’ordre ont été blessées,Not specified (Le Parisien),SRC_EPR_00009,Weekend of 17-18 Oct; further looting in Paris on Sunday evening
+AGG_EPR_00012,2026-11-09,2026-11-09,Municipality,Bègles,Head teacher injured,1,,,un proviseur a été blessé à la tête à Bègles,Ministre de l'Éducation nationale,SRC_EPR_00031,
+AGG_EPR_00013,2026-09-17,2026-11-10,National,France,Persons injured: education staff (cumulative),240,,,Soit 240 personnels de l’Éducation nationale depuis septembre,Ministre de l'Éducation nationale,SRC_EPR_00031,
+AGG_EPR_00014,2026-11-10,2026-11-10,Department,Rhône,Lycées closed (distance teaching),13,,,"13 lycées et l'université Lyon 2 restent fermés, avec des cours en distanciel",Not specified (AFP),SRC_EPR_00027,Gatherings outside seven establishments early in the morning
+AGG_EXT_00001,2026-09-28,2026-09-28,National,France,Arrests near lycées,164,,,164 interpellations aux abords des lycées,Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_EXT_00002,2026-09-17,2026-10-03,National,France,Establishments burnt or ransacked (cumulative),24,,,24 établissements scolaires ont été « incendiés ou saccagés »,Ministère de l'Éducation nationale,SRC_EXT_00013,
+AGG_EXT_00003,2026-11-03,2026-11-03,National,France,Disruptions (morning),,,,15 % des établissements supérieurs et environ 1 % des lycées,Not specified (Euronews),SRC_EXT_00012,Compare USL claim of 500 lycées the same day
+AGG_LIL_00001,2026-09-29,2026-09-29,Department,Nord,Lycées disrupted; arrests (mid-morning),12,,,quatre interpellations depuis ce matin et 12 lycées concernés,Préfecture du Nord,SRC_CRE_00012,
+AGG_LIL_00002,2026-10-01,2026-10-01,Department,Nord,Arrests,112,,,112 interpellations dans le département,Préfecture du Nord,SRC_LIL_00003,"32 firefighter call-outs, mainly street fires"
+AGG_LYO_00001,2026-09-28,2026-09-28,Metropolis,Métropole de Lyon,Lycées with attempted blockades,4,,,Quatre lycées de la métropole de Lyon,Journalists (LyonMag),SRC_LYO_00001,
+AGG_LYO_00002,2026-09-29,2026-09-29,Department,Rhône,Arrests,44,,,Les forces de l'ordre ont procédé à 44 interpellations,Préfecture du Rhône,SRC_LYO_00002,
+AGG_LYO_00003,2026-09-30,2026-09-30,Metropolis,Lyon,Arrests (mid-day),14,,,la police a procédé à 14 interpellations,Police via AFP,SRC_CRE_00015,
+AGG_LYO_00004,2026-10-01,2026-10-01,Department,Rhône,Establishments affected; arrests; injured,41,,,"41 établissements touchés, 38 interpellations et 15 blessés",Préfecture du Rhône,SRC_LYO_00006,
+AGG_LYO_00005,2026-10-02,2026-10-02,Department,Rhône,Establishments closed,44,,,44 établissement fermés ce vendredi,Préfecture / Lyon Capitale,SRC_LYO_00008,
+AGG_LYO_00006,2026-10-12,2026-10-12,Department,Rhône,Establishments impacted; arrests,27,,,27 établissements impactés ... 13 interpellations,Préfecture du Rhône,SRC_LYO_00010,"19 lycées, 6 universities, 2 collèges"
+AGG_LYO_00007,2026-11-03,2026-11-03,Department,Rhône,Lycées with gatherings (9:30),23,,,des attroupements étaient recensés devant 23 lycées,Préfecture du Rhône,SRC_LYO_00012,15 the day before; six arrests
+AGG_NAN_00001,2026-10-01,2026-10-01,Municipality,Nantes,Establishments set on fire,3,,,"À Nantes, trois établissements ont été incendiés",Préfecture de Loire-Atlantique,SRC_AIX_00004,
+AGG_NAT_00001,2026-10-01,2026-10-01,National,France,Establishments affected,1027,,,1 027 établissements ... dont 222 blocages,Ministère de l'Intérieur,SRC_NAT_00003,222 blockades
+AGG_NAT_00002,2026-10-01,2026-10-01,National,France,Arrests,1949,,,1 949 personnes ont été interpellées,Ministère de l'Intérieur,SRC_NAT_00003,
+AGG_NAT_00003,2026-10-01,2026-10-01,National,France,Persons injured: police and gendarmes,305,,,305 policiers et gendarmes blessés,Ministère de l'Intérieur,SRC_NAT_00003,
+AGG_NAT_00004,2026-10-01,2026-10-01,Region,Île-de-France,Lycées disrupted,,200,,plus de 200 lycées étaient perturbés,Région Île-de-France,SRC_NAT_00003,"About fifty with violence, clashes or damage"
+AGG_NAT_00005,2026-10-01,2026-10-01,National,France,Lycée actions (morning),340,,,340 actions ... 169 blocages,Police reports,SRC_NAT_00006,
+AGG_NAT_00006,2026-10-01,2026-10-01,National,France,Universities blockaded,29,,,29 universités étaient concernées par un blocus,Union étudiante,SRC_LIL_00004,
+AGG_NAT_00007,2026-10-01,2026-10-01,National,France,Lycées blockaded (claim),,640,,plus de 640 lycées bloqués,Union étudiante,SRC_NAT_00008,
+AGG_NAT_00008,2026-09-17,2026-10-01,National,France,Persons injured: education staff (cumulative),235,,,235 personnes de l'Éducation nationale ont été blessées,Ministère de l'Éducation nationale,SRC_NAT_00003,
+AGG_NAT_00009,2026-10-02,2026-10-02,National,France,Lycées closed as safety measure,400,,,près de 400 des 3 700 lycées,Ministère de l'Éducation nationale,SRC_NAT_00032,
+AGG_NAT_00010,2026-10-01,2026-10-01,National,France,Lycées with severe damage (cumulative),,100,,plus d'une centaine de lycées ont connu des dégradations sévères,Ministère de l'Éducation nationale,SRC_CRE_00005,
+AGG_NAT_00011,2026-09-28,2026-10-02,National,France,Arrests (cumulative),5000,,,près de 5 000 personnes depuis lundi,Ministère de l'Intérieur,SRC_NAT_00030,
+AGG_NAT_00012,2026-09-17,2026-10-05,National,France,Persons injured: students (cumulative),215,,,215 élèves ont été blessés,Matignon,SRC_NAT_00012,
+AGG_NAT_00013,2026-09-17,2026-10-05,National,France,Persons injured: police and gendarmes (cumulative),715,,,715 policiers ou gendarmes,Ministère de l'Intérieur,SRC_NAT_00012,
+AGG_NAT_00014,2026-09-17,2026-10-05,National,France,IGPN investigations (cumulative),10,,,Dix enquêtes de l'IGPN,Ministère de l'Intérieur,SRC_NAT_00012,
+AGG_NAT_00015,2026-09-17,2026-10-07,National,France,IGPN investigations (cumulative),18,,,l'IGPN avait été saisie de 18 enquêtes,Ministre de l'Intérieur,SRC_NAT_00013,
+AGG_NAT_00016,2026-09-17,,National,France,IGPN investigations (cumulative),36,,,36 enquêtes ... dont quatre pour des « blessures mutilantes »,Ministre de l'Intérieur,SRC_LIL_00009,Date of statement not retrieved
+AGG_NAT_00017,2026-10-06,2026-10-06,National,France,Demonstrators,256000,,,Quelque 256.000 manifestants,Ministère de l'Intérieur,SRC_NAT_00009,
+AGG_NAT_00018,2026-10-06,2026-10-06,National,France,Demonstrators (range across sources),,266000,450000,entre 266.000 et 450.000 personnes selon les sources,Ministère / organisations,SRC_NAN_00012,"Lower bound differs from the 256,000 reported the same day"
+AGG_NAT_00019,2026-10-13,2026-10-13,National,France,Demonstrators (range across sources),,161500,480000,entre 161.500 et 480.000 manifestants,Ministère / organisations,SRC_NAN_00012,
+AGG_NAT_00020,2026-10-13,2026-10-13,National,France,Lycées closed,214,,,"214 fermetures d'établissements scolaires, contre ""800 mardi"" 6 octobre",Ministère de l'Éducation nationale,SRC_NAT_00011,"800 closures on 6 Oct, peak"
+AGG_NAT_00021,2026-10-13,2026-10-13,National,France,Higher-education establishments disrupted,,,,environ 35% des établissements,Gouvernement,SRC_NAN_00012,Union étudiante claimed 90% blocked or closed
+AGG_NAT_00022,2026-10-13,2026-10-13,National,France,Universities blocked or closed (claim),,,,"90% des universités étaient ""bloquées"" ou ""fermées""",Union étudiante,SRC_NAT_00016,
+AGG_NAT_00023,2026-10-26,2026-10-26,National,France,Higher-education establishments disrupted,,25,40,entre 25 et 40% d'établissements perturbés,Ministre de l'Enseignement supérieur,SRC_NAT_00017,
+AGG_NAT_00024,2026-10-17,2026-10-17,National,France,Demonstrators (range across sources),,550000,800000,entre 550 000 et 800 000 personnes selon la police et les organisateurs,Police / organisateurs,SRC_NAT_00020,
+AGG_NAT_00025,2026-10-31,2026-10-31,National,France,Demonstrators,320000,,,"320 000 personnes, dont 70 000 à Paris",Ministère de l'Intérieur,SRC_NAT_00022,
+AGG_NAT_00026,2026-11-03,2026-11-03,National,France,Lycées blockaded (claim),,500,,plus de 500 lycées et 50 campus ont été bloqués,Union syndicale lycéenne,SRC_NAT_00024,
+AGG_NAT_00027,2026-11-03,2026-11-03,National,France,Lycées blockaded (claim contesting official figures),500,,,500 établissements bloqués,Union syndicale lycéenne,SRC_AIX_00010,Official figures not in snippet
+AGG_NAT_00028,2026-11-05,2026-11-05,National,France,Demonstrators,575000,,,"575 000, dont 65 000 à Paris",Ministère de l'Intérieur,SRC_NAT_00023,CGT: 1.6 million
+AGG_NAT_00029,2026-11-05,2026-11-05,National,France,"Strike rate, second-degree staff",13.53,,,"Moyenne pondérée 2nd degré :13,53 %",Ministère de l'Éducation nationale,SRC_NAT_00028,
+AGG_NAT_00030,2026-11-07,2026-11-07,National,France,Demonstrators (range),,146000,250000,entre 146 000 et 250 000 manifestant·es,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00031,2026-11-10,2026-11-10,National,France,Lycées blocked; higher education,49,,,49 lycées et au moins 25 % des établissements du supérieur,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00032,2026-11-14,2026-11-14,National,France,Demonstrators (range),,106000,200000,entre 106 000 et 200 000 personnes,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00033,2026-11-21,2026-11-21,National,France,Demonstrators (range),,80000,150000,entre 80 000 et 150 000 personnes,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00034,2026-11-15,2026-11-25,National,France,Official count of blockaded lycées,,,,Aucun décompte officiel des lycées bloqués,Government (as reported),SRC_NAT_00029,Government speaks of a very limited number of establishments
+AGG_NOV_00001,2026-11-02,2026-11-02,National,France,Lycées blocked (claim),150,,,150 établissements bloqués lundi,Union syndicale lycéenne,SRC_AIX_00009,
+AGG_NOV_00002,2026-11-02,2026-11-03,National,France,Lycées blocked at 9:30,48,,,"étaient bloqués mardi à 9H30, contre 41 la veille",Ministère de l'Éducation nationale,SRC_AIX_00010,41 on 2 Nov; no disruption in three quarters of departments
+AGG_NOV_00003,2026-11-05,2026-11-05,National,France,"Lycées blocked, partly blocked or on distance learning (claim)",,,1000,près de 1000 lycées concernés pour la journée de mobilisation du 5 novembre,SNES-FSU,SRC_NOV_00005,
+AGG_NOV_00004,2026-11-10,2026-11-13,Department,Seine-Saint-Denis,Lycées on distance teaching,,,,près de la moitié des lycées du 93 passent en distanciel,SNES-FSU,SRC_NOV_00004,
+AGG_PAR_00001,2026-11-03,2026-11-03,National,France,Lycées blocked at 9:30,48,,,"Quarante-huit lycées ... étaient bloqués mardi à 9H30, contre 41 la veille",Ministère de l'Éducation nationale,SRC_AIX_00010,41 on 2 Nov; no disruption in three quarters of departments
+AGG_REG_00001,2026-09-28,2026-09-28,Department,Alpes-Maritimes,Lycées disrupted,10,,,dix lycées ont vu leur fonctionnement perturbé,Préfecture des Alpes-Maritimes,SRC_CRE_00010,"Mainly Nice, Grasse, Cagnes-sur-Mer, Menton; 'généralement dans le calme'"
+AGG_REG_00002,2026-10-01,2026-10-01,Multi-region,"Normandie, Clermont-Ferrand, Pas-de-Calais",Head teachers assaulted (qualitative),,,,Plusieurs proviseurs ont été agressés ou molestés,Journalists (AFP),SRC_AIX_00002,
+AGG_REG_00003,2026-10-01,2026-10-01,Department,Marne,Police officers lightly injured,13,,,"Dans la Marne, 13 policiers nationaux ont été légèrement blessés",Préfecture de la Marne,SRC_AIX_00002,
+AGG_REG_00004,2026-10-01,2026-10-01,Municipality,Perpignan,Lycées blocked,6,,,six lycées ont été bloqués,Journalists (AFP),SRC_AIX_00002,
+AGG_REN_00001,2026-10-02,2026-10-02,Municipality,Rennes,Arrests,14,,,quatorze interpellations à Rennes,Not specified (Unidivers),SRC_REN_00003,21 firefighter call-outs in Ille-et-Vilaine
+AGG_REN_00002,2026-09-28,2026-10-03,Jurisdiction,Parquet de Rennes,Police custody (cumulative),29,,,"29 gardes à vue depuis le début du mouvement, dont quatre concernant des majeurs",Parquet de Rennes,SRC_REN_00003,
+AGG_REN_00003,2026-10-05,2026-10-05,Municipality,Rennes,Lycées closed (distance teaching),17,,,Dix-sept lycées de Rennes doivent rester fermés ce lundi,Not specified (Unidivers),SRC_REN_00003,
+AGG_TOU_00001,2026-11-02,2026-11-02,Municipality,Toulouse,Establishments blocked,,7,,"au moins sept établissements étaient bloqués, a constaté l'AFP",Journalists (AFP),SRC_TOU_00006,
+AGG_VER_00001,2026-09-25,2026-09-25,Department,Essonne,Lycées disrupted,3,,,trois lycées de l'Essonne (sur 62 du département),Rectorat de Versailles,SRC_CRE_00008,
+AGG_VER_00002,2026-09-25,2026-09-25,Department,Hauts-de-Seine,Lycées mobilized,5,,,cinq des Hauts-de-Seine (sur 65),Rectorat de Versailles,SRC_CRE_00008,
+AGG_VER_00003,2026-09-29,2026-09-29,Department,Yvelines,Lycées blocked; arrests,9,,,Neuf lycées des Yvelines ont été bloqués,Infos Yvelines,SRC_VER_00006,3 arrests
+AGG_VER_00004,2026-10-01,2026-10-01,Department,Yvelines,Lycées blocked (10:30),,,,une trentaine d'établissements étaient bloqués sur les 93,Journalists (Infos Yvelines),SRC_VER_00008,Incidents in about ten communes
+AGG_VER_00005,2026-09-22,2026-10-01,Department,Yvelines,Arrests (cumulative),82,,,82 interpellations ont été recensées,Préfecture des Yvelines,SRC_VER_00009,
+AGG_VER_00006,2026-10-01,2026-10-01,Department,Yvelines,Students injured by demonstrators' projectiles,2,,,Deux lycéens ont été blessés par des projectiles lancés par des manifestants,Préfecture des Yvelines,SRC_VER_00010,Several police lightly injured
+AGG_VER_00007,2026-10-02,2026-10-02,Department,Yvelines,Arrests,45,,,interpellant 45 personnes,Préfecture des Yvelines,SRC_VER_00011,
+AGG_VER_00008,2026-10-05,2026-10-05,Department,Yvelines,Lycées blocked,35,,,35 des 93 établissements du département étaient bloqués,Préfet des Yvelines,SRC_VER_00012,About twenty with disorder
+AGG_VIE_00001,2026-10-17,2026-10-17,Municipality,Paris,Arrests and preventive checks (11:00),61,,,61 interpellations et 589 contrôles préventifs avaient été réalisés,Préfecture de police,SRC_VIE_00005,
+AGG_VIE_00002,2026-10-17,2026-10-17,National,France,Demonstrators,550000,,,"Environ 550.000 personnes ont manifesté samedi en France, dont 110.000 à Paris",Ministère de l'Intérieur,SRC_VIE_00006,Organisers: 800 000 (Politis)
+AGG_VIE_00003,2026-10-17,2026-10-17,National,France,Demonstrators (organisers),800000,,,800 000 personnes ont battu le pavé ce 17 octobre,Organisers,SRC_VIE_00015,
+AGG_VIE_00004,2026-10-17,2026-10-17,National,France,Arrests,1200,,,1.200 personnes ont été interpellées,Premier ministre,SRC_AIX_00011,About 400 in the provisional count of the evening
+AGG_VIE_00005,2026-10-17,2026-10-17,National,France,Cities with severe violence (qualitative),,20,,une journée de chaos dans plus d'une vingtaine de villes,AMF / Maire-info,SRC_VIE_00011,Morning roundabout actions described as peaceful
+AGG_VIE_00006,2026-10-24,2026-10-24,National,France,Demonstrators (range),,410000,800000,Entre 410 000 et 800 000 personnes y avaient participé,Ministère / organisers,SRC_VIE_00017,
+AGG_VIE_00007,2026-10-31,2026-10-31,National,France,Arrests,565,,,Quelque 565 personnes ont été interpellées,Ministère de l'Intérieur,SRC_VIE_00019,
+AGG_VIE_00008,2026-10-31,2026-10-31,National,France,Demonstrators (organisers),500000,,,près de 500.000 personnes d'après les organisateurs,Organisers,SRC_VIE_00018,
+AGG_VIE_00009,2026-11-05,2026-11-05,National,France,Public actions and demonstrators,575000,,,"193 actions de voie publique ont été dénombrées, rassemblant 575 000 personnes",Ministère de l'Intérieur,SRC_VIE_00024,
+AGG_VIE_00010,2026-11-05,2026-11-05,Multi-city,"Rennes, Marseille, Nantes, Lyon, Bordeaux, Strasbourg",Groups of several hundred radical activists (qualitative),,,,"des groupes à risque, composés à chaque fois de plusieurs centaines de militants radicaux",Ministère de l'Intérieur,SRC_VIE_00024,
+AGG_VIE_00011,2026-10-01,2026-10-01,National,France,Urban violence beyond schools (qualitative),,,,"des dizaines de voitures brûlées, bus caillassés, mobilier urbain détruit",Maire-info,SRC_CRE_00005,
+AGG_VIE_00012,2026-10-01,2026-10-01,Municipality,Marseille,Public transport interrupted,,,,"la circulation des bus, tramways et métros a été interrompue",RTM / Ville de Marseille,SRC_NAT_00006,
+AGG_WB2_00001,2026-09-29,2026-09-29,National,France,Arrests,440,,,440 interpellations le 29 septembre,Ministère de l'Intérieur (relayed by Amnesty),SRC_CRE_00006,
+AGG_WB2_00002,2026-09-30,2026-09-30,National,France,Arrests,625,,,625 interpellations le 30 septembre,Ministère de l'Intérieur (relayed by Amnesty),SRC_CRE_00006,
+AGG_WB2_00003,2026-10-01,2026-10-01,National,France,Actions outside lycées,900,,,900 actions ont été dénombrées devant des lycées,Authorities,SRC_BOR_00005,"All departments affected; nearly 2,000 arrests"
+AGG_WB2_00004,2026-10-02,2026-10-02,National,France,Establishments disrupted,,500,,plus de 500 établissements ont fait l'objet de perturbations,Not specified (L'Etudiant),SRC_WB2_00020,
+AGG_WB2_00005,2026-10-01,2026-10-01,Municipality,Le Havre,Lycées closed,,,,Fermeture totale de l'ensemble des lycées de la ville du Havre,Municipality (reported),SRC_WB2_00016,Low-reliability aggregator; confirm with Paris-Normandie or the Rectorat de Normandie
+AGG_WB2_00006,2026-10-12,2026-10-12,Municipality,Grenoble,Lycées with preparatory classes blocked (qualitative),,,,quasiment la totalité à Grenoble,Student testimony (L'Etudiant),SRC_WB2_00015,Comparison: very few in Versailles. Grenoble lycées not yet coded individually
+AGG_WB2_00007,2026-10-17,2026-10-17,Municipality,Toulouse,Demonstrators,32000,,,32 000 à Toulouse,Ministère de l'Intérieur,SRC_VIE_00011,
+AGG_WB2_00008,2026-10-17,2026-10-17,Municipality,Lyon,Demonstrators,20000,,,20 000 à Lyon et à Nantes,Ministère de l'Intérieur,SRC_VIE_00011,
+AGG_WB2_00009,2026-10-17,2026-10-17,Municipality,Nantes,Demonstrators,20000,,,20 000 à Lyon et à Nantes,Ministère de l'Intérieur,SRC_VIE_00011,
+AGG_WB2_00010,2026-10-17,2026-10-17,Municipality,Bordeaux,Demonstrators,7000,,,7 000 à Bordeaux,Ministère de l'Intérieur,SRC_VIE_00011,
+AGG_WB2_00011,2026-10-17,2026-10-17,National,France,"Arrests (provisional, evening)",400,,,"Environ 400 personnes ont été interpellées, selon un bilan provisoire",Not specified,SRC_WB2_00005,"Later count: 1,200 (Prime Minister)"
+AGG_WB2_00012,2026-11-14,2026-11-14,National,France,Demonstrators,106000,,,"106 000 personnes ont défilé dans le pays, dont 24 000 à Paris",Ministère de l'Intérieur,SRC_WB2_00007,200 000 according to the youth intersyndicale (Noovo/AFP)
+AGG_WB2_00013,2026-11-14,2026-11-14,National,France,Demonstrators (youth intersyndicale),200000,,,De 106 000 à 200 000 personnes ont défilé dans le pays,Intersyndicale jeune,SRC_WB2_00008,
+AGG_WB2_00014,2026-11-17,2026-11-17,National,France,"Strike rate, state civil service",2.59,,,"un taux de grévistes de 2,59 % dans la fonction publique d'État",Ministère de l'Action et des Comptes publics,SRC_WB2_00013,About 10% on 5 November
+AGG_WB3_00001,2026-10-01,2026-10-01,Department,Loire-Atlantique,Establishments damaged,9,,,Neuf établissements ont été dégradés,Préfecture de Loire-Atlantique,SRC_WB3_00004,
+AGG_WB3_00002,2026-10-01,2026-10-01,Municipality,Nantes,Police custody,24,,,"Bilan à Nantes : 36 gardes à vue depuis le début de la semaine, 24 aujourd'hui",Police,SRC_WB3_00004,36 since the start of the week; only two of those detained on 1 October were adults
+AGG_WB3_00003,2026-10-31,2026-10-31,Department,Loire-Atlantique (Nantes and Saint-Nazaire),Arrests,52,,,"À Nantes et Saint-Nazaire, 52 interpellations à 22 h 30 ce samedi",Préfecture de Loire-Atlantique,SRC_WB3_00009,"Acte III Saturday, 31 October"
+AGG_WB3_00004,2026-09-28,2026-11-15,Municipality,Rennes,Damage to public lycées (euros),511000,,,"À Rennes, cela représente 511 000 €",Conseil régional de Bretagne,SRC_WB3_00021,Since the start of the movement; Bréquigny the most damaged; repeated fires at Coëtlogon
+AGG_WB3_00005,2026-10-08,2026-10-08,Region,Basse-Normandie,Demonstrators,,3000,4000,Entre 3 000 et 4 000 personnes mobilisées en Basse-Normandie ce matin,Ouest-France,SRC_WB3_00031,
+AGG_WB3_00006,2026-10-02,2026-10-02,Department,Isère,Lycées closed (distance teaching),29,,,La situation de ces 29 établissements ne permet pas d'assurer l'accueil des élèves,Préfecture de l'Isère,SRC_WB3_00035,
+AGG_WB3_00007,2026-10-01,2026-10-01,Department,Hérault,Lycées blocked (partly or fully),13,,,13 établissements ont été partiellement ou complètement bloqués,France 3,SRC_WB3_00043,"Seven in Montpellier: Jean Monnet, Jean Mermoz, Jules Guesde, Joffre, Clemenceau, Pierre-Mendès France, Léonard de Vinci"
+AGG_WB3_00008,2026-10-01,2026-10-01,Municipality,Perpignan,Lycées blocked; arrests,14,,,quatre lycées bloqués et 14 interpellations,France 3,SRC_WB3_00046,Earlier coded source gives six lycées blocked on 1 October
+AGG_WB3_00009,2026-10-02,2026-10-02,Department,Côte-d'Or,Police custody,20,,,20 personnes en garde à vue en Côte-d'Or,France 3,SRC_WB3_00060,
+AGG_WB3_00010,2026-10-01,2026-10-01,Department,Charente-Maritime,Arrests,15,,,"en Charente-Maritime, 15 personnes ont été interpellées",France 3,SRC_WB3_00066,
+AGG_WB3_00011,2026-10-01,2026-10-01,Department,Vienne,Police custody,6,,,"six personnes, dont un majeur, ont été placées en garde à vue",Procureure de Poitiers,SRC_WB3_00066,
+AGG_WB3_00012,2026-10-06,2026-10-06,Department,Alpes-Maritimes,Lycées closed,28,,,En plus des 28 lycées qui doivent rester fermés,France 3,SRC_WB3_00069,
+AGG_WB3_00013,2026-10-01,2026-10-01,Department,Alpes-Maritimes,Establishments with blockade actions,24,,,24 établissements ont été concernés par des actions de blocage,Rectorat de Nice,SRC_WB3_00070,Strongest tension in Nice and Antibes; 59 gardes à vue over the period in the title

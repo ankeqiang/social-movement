@@ -1,0 +1,13 @@
+Event_ID,Institution_ID,Institution_Role
+EVT_CRE_00001,INS_05201,Site of action
+EVT_CRE_00002,INS_05201,Site of action
+EVT_CRE_00003,INS_05201,Site of action
+EVT_CRE_00004,INS_05063,Site of action
+EVT_CRE_00005,INS_05149,Site of action
+EVT_CRE_00006,INS_05232,Site of action
+EVT_CRE_00007,INS_05232,Site of action
+EVT_CRE_00008,INS_05062,Site of action
+EVT_CRE_00009,INS_05062,Site of action
+EVT_CRE_00010,INS_05062,Site of action
+EVT_CRE_00011,INS_05062,Participants' institution (inferred from same-day blockade; to verify)
+EVT_CRE_00012,INS_05140,Site of action

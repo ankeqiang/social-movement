@@ -1,0 +1,4 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_NOV_00001,2026-11-26,Claude WebSearch,lycée bloqué 17 novembre 2026,National,Nov,,18,5,0,,
+SCH_NOV_00002,2026-11-26,Claude WebSearch,blocage université novembre 2026 assemblée générale levée blocus,National,Nov,,17,4,2,,Lyon 2 and Caen campus 1 results undated or from earlier movements; excluded
+SCH_NOV_00003,2026-11-26,Claude WebSearch,mouvement lycéen 24 novembre 2026,National,Nov,,19,4,0,,Aix-en-Provence fire around 10 Nov seen in a truncated snippet; Jehan-de-Chelles violence undated; both to retrieve

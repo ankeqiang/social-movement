@@ -1,0 +1,4 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_LYO_00001,EVT_LYO_00001,,Injury,High school students,1,,,fortement incommodée par les gaz lacrymogènes,,"Gas inhalation, treated by emergency services",,SRC_LYO_00001,Reported by one identifiable source,
+CON_LYO_00002,EVT_LYO_00009,,Suspension of classes,,,,,les cours étaient annulés ce lundi,,,,SRC_LYO_00010,Reported by one identifiable source,
+CON_LYO_00003,EVT_LYO_00013,,Distance teaching,,,,,Le lycée Ampère passe en distanciel,,,,SRC_LYO_00012,Reported by one identifiable source,Applies to 3 Nov

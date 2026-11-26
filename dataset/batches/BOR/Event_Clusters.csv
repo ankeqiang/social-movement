@@ -1,0 +1,6 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_BOR_00001,MOV_00001,Bordeaux: Lycée François Magendie,MUN_00460,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_BOR_00002,MOV_00001,Bordeaux: Lycée polyvalent Gustave Eiffel,MUN_00460,2026-09-30,2026-09-30,,Provisionally documented,
+CLU_BOR_00003,MOV_00001,Bordeaux: Bordeaux,MUN_00460,2026-10-01,2026-10-08,,Provisionally documented,
+CLU_BOR_00004,MOV_00001,Lormont: Lycée polyvalent les Iris,MUN_00473,2026-10-08,2026-10-08,,Provisionally documented,
+CLU_BOR_00005,MOV_00001,Mérignac: Mérignac,MUN_00474,2026-10-12,2026-10-12,,Provisionally documented,

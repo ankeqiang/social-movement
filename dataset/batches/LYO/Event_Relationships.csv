@@ -1,0 +1,3 @@
+Relationship_ID,Earlier_Event_ID,Later_Event_ID,Relationship_Type,Proposed_Mechanism,Evidence_Category,Supporting_Evidence,Contradictory_Evidence,Alternative_Explanation,Verification_Status,Notes
+REL_LYO_00001,EVT_LYO_00002,EVT_LYO_00006,Continuation,Repeated mobilization at the same school,E1,Same school,,,Provisionally documented,
+REL_LYO_00002,EVT_LYO_00006,EVT_LYO_00013,Continuation,Resumption after holidays,E1,Same school,,National calls to resume on 2-3 Nov,Provisionally documented,

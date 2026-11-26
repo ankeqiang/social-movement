@@ -1,0 +1,9 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_WB2_00001,EVT_WB2_00001,Total participants,32000,,,exact or approximate,32 000,Ministère de l'Intérieur,SRC_WB2_00002,,Reported by one identifiable source,
+EST_WB2_00002,EVT_WB2_00002,Total participants,20000,,,exact or approximate,20 000,Ministère de l'Intérieur,SRC_WB2_00002,,Reported by one identifiable source,
+EST_WB2_00003,EVT_WB2_00009,Total participants,24000,,,exact or approximate,24 000 à Paris,Ministère de l'Intérieur,SRC_WB2_00006,,Reported by one identifiable source,
+EST_WB2_00004,EVT_WB2_00010,Total participants,4000,,,exact or approximate,"de Caen (4.000 personnes, selon les autorités)",Authorities,SRC_WB2_00006,,Reported by one identifiable source,
+EST_WB2_00005,EVT_WB2_00011,Total participants,2900,,,exact or approximate,à Rennes (2.900),Authorities,SRC_WB2_00006,,Reported by one identifiable source,
+EST_WB2_00006,EVT_WB2_00012,Total participants,2400,,,exact or approximate,en passant par Angers (2.400),Authorities,SRC_WB2_00006,,Reported by one identifiable source,
+EST_WB2_00007,EVT_WB2_00013,Total participants,2000,,,exact or approximate,"la manifestation de Strasbourg a rassemblé, selon la préfecture, quelque 2.000 personnes",Préfecture du Bas-Rhin,SRC_WB2_00006,,Reported by one identifiable source,
+EST_WB2_00008,EVT_WB2_00014,Total participants,2000,,,exact or approximate,"quelque 2.000 personnes, autant à Besançon",Préfecture du Doubs,SRC_WB2_00006,,Reported by one identifiable source,

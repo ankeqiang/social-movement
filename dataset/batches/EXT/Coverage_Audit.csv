@@ -1,0 +1,8 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_EXT_00001,Île-de-France,Seine-Saint-Denis (after 30 Sept),Créteil,2026-09-17,2026-11-26,1,3,4,Partial,"Gutenberg, Paris 8 and 15 Oct events not yet retrieved",
+COV_EXT_00002,Bourgogne-Franche-Comté,Saône-et-Loire,Dijon,2026-09-17,2026-11-26,1,1,1,Insufficient,Rural mobilization in Cluny (about fifty people) and Louhans reported by L'Etudiant on 12 Nov without dates; not coded as events,
+COV_EXT_00003,Nouvelle-Aquitaine,Vienne,Poitiers,2026-09-17,2026-11-26,1,1,1,Insufficient,University blockade claim only,
+COV_EXT_00004,Auvergne-Rhône-Alpes,Puy-de-Dôme,Clermont-Ferrand,2026-09-17,2026-11-26,1,2,1,Insufficient,"University claim; head teacher assaulted 1 Oct (AFP, no school named)",
+COV_EXT_00005,Hauts-de-France,"Somme, Aisne, Oise",Amiens,2026-09-17,2026-11-26,1,0,0,Insufficient,No 2026 result,
+COV_EXT_00006,Nouvelle-Aquitaine,"Haute-Vienne, Corrèze, Creuse",Limoges,2026-09-17,2026-11-26,1,0,0,Insufficient,No 2026 result,
+COV_EXT_00007,Corse,"2A, 2B",Corse,2026-09-17,2026-11-26,0,0,0,Not searched,No search,

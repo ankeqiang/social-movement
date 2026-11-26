@@ -1,0 +1,3 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_LIL_00001,2026-09-29,2026-09-29,Department,Nord,Lycées disrupted; arrests (mid-morning),12,,,quatre interpellations depuis ce matin et 12 lycées concernés,Préfecture du Nord,SRC_LIL_00002,
+AGG_LIL_00002,2026-10-01,2026-10-01,Department,Nord,Arrests,112,,,112 interpellations dans le département,Préfecture du Nord,SRC_LIL_00003,"32 firefighter call-outs, mainly street fires"

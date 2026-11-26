@@ -1,0 +1,5 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_NAN_00001,MOV_00001,Nantes: Lycée Gabriel Guist'hau,MUN_00693,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_NAN_00002,MOV_00001,Nantes: Nantes,MUN_00693,2026-09-29,2026-10-13,,Provisionally documented,
+CLU_NAN_00003,MOV_00001,Nantes: Lycée Nelson Mandela,MUN_00693,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_NAN_00004,,Nantes: Nantes,MUN_00693,2026-10-09,2026-10-09,,Provisionally documented,

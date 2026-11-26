@@ -1,0 +1,2 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_TOU_00001,EVT_TOU_00007,,End of blockade,,,,,Sciences Po Toulouse rouvre mardi,,,,SRC_TOU_00009,Reported by one identifiable source,

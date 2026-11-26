@@ -1,0 +1,7 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_CRE_00001,MOV_00001,Créteil: lycée Saint-Exupéry (origin),MUN_01673,2026-09-17,,,Provisionally documented,
+CLU_CRE_00002,MOV_00001,Saint-Ouen-sur-Seine: lycée Auguste-Blanqui,MUN_01655,2026-09-24,2026-09-24,,Provisionally documented,
+CLU_CRE_00003,MOV_00001,Le Blanc-Mesnil: lycée Jean-Moulin,MUN_01633,2026-09-25,2026-09-25,,Provisionally documented,
+CLU_CRE_00004,MOV_00001,Limeil-Brévannes: lycée Guillaume-Budé,MUN_01680,2026-09-21,2026-09-30,,Provisionally documented,
+CLU_CRE_00005,MOV_00001,Saint-Denis: lycée Paul-Éluard,MUN_01654,2026-09-28,2026-09-30,,Provisionally documented,
+CLU_CRE_00006,MOV_00001,Sevran: lycée Blaise-Cendrars,MUN_01656,2026-09-28,2026-09-29,,Provisionally documented,

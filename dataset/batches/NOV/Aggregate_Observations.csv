@@ -1,0 +1,5 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_NOV_00001,2026-11-02,2026-11-02,National,France,Lycées blocked (claim),150,,,150 établissements bloqués lundi,Union syndicale lycéenne,SRC_NOV_00007,
+AGG_NOV_00002,2026-11-02,2026-11-03,National,France,Lycées blocked at 9:30,48,,,"étaient bloqués mardi à 9H30, contre 41 la veille",Ministère de l'Éducation nationale,SRC_NOV_00006,41 on 2 Nov; no disruption in three quarters of departments
+AGG_NOV_00003,2026-11-05,2026-11-05,National,France,"Lycées blocked, partly blocked or on distance learning (claim)",,,1000,près de 1000 lycées concernés pour la journée de mobilisation du 5 novembre,SNES-FSU,SRC_NOV_00005,
+AGG_NOV_00004,2026-11-10,2026-11-13,Department,Seine-Saint-Denis,Lycées on distance teaching,,,,près de la moitié des lycées du 93 passent en distanciel,SNES-FSU,SRC_NOV_00004,

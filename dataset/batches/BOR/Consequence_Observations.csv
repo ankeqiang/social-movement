@@ -1,0 +1,2 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_BOR_00001,EVT_BOR_00007,,Arrests,Unknown,15,,,15 interpellations,,,,SRC_BOR_00009,Reported by one identifiable source,

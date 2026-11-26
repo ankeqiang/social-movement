@@ -1,0 +1,8 @@
+Event_ID,Organization_ID,Organization_Role
+EVT_NAT_00001,ORG_00001,Calling organisation
+EVT_NAT_00001,ORG_00012,Calling organisation
+EVT_NAT_00002,ORG_00012,Calling organisation
+EVT_NAT_00003,ORG_00027,Participating movement
+EVT_NAT_00003,ORG_00016,Participating organisation
+EVT_NAT_00004,ORG_00017,Calling coalition
+EVT_NAT_00004,ORG_00001,Joined call

@@ -1,0 +1,2 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_REN_00001,EVT_REN_00005,High school students,,,,qualitative,une trentaine d'élèves,Journalists (AFP),SRC_REN_00005,,Reported by one identifiable source,

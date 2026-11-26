@@ -1,0 +1,17 @@
+Event_ID,Source_ID,Source_Role
+EVT_CRE_00001,SRC_CRE_00002,Supports event record
+EVT_CRE_00001,SRC_CRE_00003,Supports event record
+EVT_CRE_00001,SRC_CRE_00004,Supports event record
+EVT_CRE_00002,SRC_CRE_00005,Supports event record
+EVT_CRE_00003,SRC_CRE_00006,Supports event record
+EVT_CRE_00003,SRC_CRE_00007,Supports event record
+EVT_CRE_00004,SRC_CRE_00001,Supports event record
+EVT_CRE_00005,SRC_CRE_00009,Supports event record
+EVT_CRE_00006,SRC_CRE_00009,Supports event record
+EVT_CRE_00007,SRC_CRE_00015,Supports event record
+EVT_CRE_00008,SRC_CRE_00010,Supports event record
+EVT_CRE_00009,SRC_CRE_00013,Supports event record
+EVT_CRE_00010,SRC_CRE_00015,Supports event record
+EVT_CRE_00010,SRC_CRE_00025,Supports event record
+EVT_CRE_00011,SRC_CRE_00026,Supports event record
+EVT_CRE_00012,SRC_CRE_00019,Supports event record

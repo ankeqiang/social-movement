@@ -1,0 +1,2 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_AIX_00001,2026-10-01,2026-10-01,Municipality,Marseille,Lycées fully blocked,18,,,dix-huit lycées sont intégralement bloqués,Not specified (LCP),SRC_AIX_00004,RTM public transport interrupted

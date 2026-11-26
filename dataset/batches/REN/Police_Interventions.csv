@@ -1,0 +1,3 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_REN_00001,EVT_REN_00001,2026-09-29,,Police,Police deployment,,,Police faced demonstrators.,,,As reported,Reported by one identifiable source,Source SRC_REN_00001
+INT_REN_00002,EVT_REN_00003,2026-10-01,,Police,Reported use of tear gas,,,Tear gas used.,,,As reported,Reported by one identifiable source,Source SRC_REN_00003

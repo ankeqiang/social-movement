@@ -1,0 +1,3 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_BOR_00001,EVT_BOR_00001,High school students,,,,qualitative,plusieurs centaines de lycéens,Journalists (AFP),SRC_BOR_00001,,Reported by one identifiable source,
+EST_BOR_00002,EVT_BOR_00002,High school students,,,,qualitative,Plusieurs centaines de lycéens,Journalists,SRC_BOR_00002,,Reported by one identifiable source,

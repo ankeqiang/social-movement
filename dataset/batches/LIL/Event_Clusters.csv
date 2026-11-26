@@ -1,0 +1,8 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_LIL_00001,MOV_00001,Lille: Lycée Faidherbe,MUN_00931,2026-09-28,2026-09-28,,Provisionally documented,
+CLU_LIL_00002,MOV_00001,Lille: Lycée César Baggio,MUN_00931,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_LIL_00003,MOV_00001,Lille: Lycée international Montebello,MUN_00931,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_LIL_00004,MOV_00001,Lille: Campus Moulins,MUN_00931,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_LIL_00005,MOV_00001,Auchel: Lycée professionnel Fernand Degrugillier,MUN_00999,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_LIL_00006,MOV_00001,Lens: Lycée professionnel Auguste Béhal,MUN_01017,2026-10-05,2026-10-05,,Provisionally documented,
+CLU_LIL_00007,MOV_00001,Lens: Lens,MUN_01017,2026-10-06,2026-10-06,,Provisionally documented,

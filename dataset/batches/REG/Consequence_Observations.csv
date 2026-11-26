@@ -1,0 +1,7 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_REG_00001,EVT_REG_00001,,Disruption of public transport,,,,,trams were halted,,,Préfet du Bas-Rhin,SRC_REG_00002,Reported by one identifiable source,
+CON_REG_00002,EVT_REG_00003,,Injury,"Persons injured, category unknown",1,,,perd la vision d'un œil après un tir de grenade lacrymogène,,Loss of sight in one eye,,SRC_REG_00005,Reported by one identifiable source,
+CON_REG_00003,EVT_REG_00003,,Investigation by police oversight body,,,,,l'IGPN saisie,,,,SRC_REG_00005,Reported by one identifiable source,
+CON_REG_00004,EVT_REG_00008,,Injury,High school students,1,,,gravement blessé à l'œil,,Eye injury (later reported as loss of the eye),,SRC_REG_00007,Reported by one identifiable source,
+CON_REG_00005,EVT_REG_00008,,Judicial proceedings,Police,1,,,Policier mis en examen après le tir de LBD qui a éborgné un lycéen à Tours,,,,SRC_REG_00012,Reported by one identifiable source,Low-reliability outlet; confirm with prosecutor of Tours
+CON_REG_00006,EVT_REG_00009,,Injury,"Persons injured, category unknown",1,,,une jeune fille a été blessée ... par un projectile venant de la foule,,,Police,SRC_REG_00001,Reported by one identifiable source,

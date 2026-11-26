@@ -1,0 +1,2 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_EPR_00001,Provence-Alpes-Côte d'Azur,"Bouches-du-Rhône (Aix, Marseille, Salon) and Vaucluse",Aix-Marseille,2026-09-17,2026-11-26,1,75,39,Partial,Europresse query EP_0001 only; Marseille school-level queries (EP_0004 to EP_0006) not yet run,

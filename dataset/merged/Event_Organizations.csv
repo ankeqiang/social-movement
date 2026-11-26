@@ -1,0 +1,25 @@
+Event_ID,Organization_ID,Organization_Role
+EVT_CRE_00003,ORG_00002,Political support visit (deputy Louis Boyard; date not reported)
+EVT_CRE_00008,ORG_00010,Mayor present at site
+EVT_CRE_00009,ORG_00010,Mayor present at site
+EVT_CRE_00009,ORG_00002,Political figures commenting (deputy Eric Coquerel quoted)
+EVT_CRE_00009,ORG_00001,Calling organisation for 29 Sept blockades
+EVT_CRE_00012,ORG_00003,Published staff communiqué on police violence
+EVT_CRE_00012,ORG_00009,Investigation opened (Sevran case)
+EVT_CRE_00004,ORG_00004,Confirmed the blockade
+EVT_LIL_00002,ORG_00001,National president present
+EVT_LIL_00004,ORG_00012,Calling organisation
+EVT_LIL_00005,ORG_00012,Calling organisation
+EVT_NAT_00001,ORG_00001,Calling organisation
+EVT_NAT_00001,ORG_00012,Calling organisation
+EVT_NAT_00002,ORG_00012,Calling organisation
+EVT_NAT_00003,ORG_00027,Participating movement
+EVT_NAT_00003,ORG_00016,Participating organisation
+EVT_NAT_00004,ORG_00017,Calling coalition
+EVT_NAT_00004,ORG_00001,Joined call
+EVT_VER_00002,ORG_00002,Political support visit (Paul Vannier)
+EVT_VER_00010,ORG_00012,Calling organisation
+EVT_VER_00011,ORG_00012,Calling organisation
+EVT_VER_00012,ORG_00012,Calling organisation
+EVT_WB2_00018,ORG_00016,Participating organisation
+EVT_WB2_00018,ORG_00013,Participating organisation

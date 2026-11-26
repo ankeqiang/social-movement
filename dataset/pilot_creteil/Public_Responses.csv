@@ -1,0 +1,7 @@
+Response_ID,Response_Date,Organization_ID,Speaker,Related_Event_ID,Content,Quotation,Source_ID
+RSP_CRE_00001,2026-09-25,ORG_00004,Rectorat de Créteil,,"Describes a pupils' movement, not a political one, spread by social media","il ne s'agit pas d'un mouvement politique, mais d'un mouvement d'élèves",SRC_CRE_00001
+RSP_CRE_00002,2026-09-28,ORG_00010,Mairie de Saint-Denis,EVT_CRE_00008,Calls the students' demands legitimate,légitimes,SRC_CRE_00010
+RSP_CRE_00003,2026-09-29,ORG_00010,"Bally Bagayoko, mayor of Saint-Denis",EVT_CRE_00009,"Says violence can at some point be legitimate, while better avoided",peut être légitime,SRC_CRE_00012
+RSP_CRE_00004,2026-09-29,ORG_00008,"Valérie Pécresse, Région Île-de-France",EVT_CRE_00009,"Accuses the mayor of encouraging rioters; will bill him about 100,000 euros",encouragé les casseurs,SRC_CRE_00013
+RSP_CRE_00005,2026-09-30,ORG_00003,Teachers of lycée Blaise-Cendrars (via SNES-FSU Créteil),EVT_CRE_00012,Communiqué on police violence,,SRC_CRE_00022
+RSP_CRE_00006,2026-09-28,ORG_00007,"Édouard Geffray, minister of education",,Asks rectors to convene lycée life councils by end of week,,SRC_CRE_00010

@@ -1,0 +1,9 @@
+Call_ID,Call_Date,Organization_ID,Speaker,Channel,Target_Date,Content,Quotation,Source_ID
+CAL_NAT_00001,2026-09-29,ORG_00001,Union syndicale lycéenne,Communiqué,2026-10-01,Calls for blockades to continue on Thursday 1 Oct (acte II),,SRC_NAT_00004
+CAL_NAT_00002,2026-10-02,ORG_00001,Lycée representatives after Élysée meeting,Public statement,2026-10-06,Continue mobilization; march on Tuesday 6 Oct,,SRC_NAT_00007
+CAL_NAT_00003,2026-10-05,ORG_00012,"Union étudiante with USL, UNEF, FAGE, Solidaires",Platform,,Ten emergency measures as basis for talks,10 propositions d'urgence pour la jeunesse,SRC_NAT_00015
+CAL_NAT_00004,2026-10-13,,Youth organisations,Public statement,2026-10-17,Join Saturday demonstrations against the high cost of living,,SRC_NAT_00011
+CAL_NAT_00005,2026-10-21,ORG_00017,Seven trade union confederations,Joint call,2026-11-05,General strike on 5 Nov after failed talks at Matignon,,SRC_NAT_00001
+CAL_NAT_00006,2026-10-31,ORG_00001,USL and Union étudiante,Joint call,2026-11-03,Block establishments on Tuesday and Thursday,,SRC_NAT_00001
+CAL_NAT_00007,2026-10-31,ORG_00015,Les Lycéens !,Call,2026-11-02,Blockades from Monday,,SRC_NAT_00001
+CAL_NAT_00008,2026-11-16,ORG_00028,Coordination nationale lycéenne,Call (relayed by NPA Jeunes révolutionnaires),2026-11-26,New massive day of lycée and student mobilization,une nouvelle journée massive de mobilisation lycéenne et étudiante,SRC_NAT_00029

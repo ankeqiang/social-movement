@@ -1,0 +1,46 @@
+Build 2026-11-26
+Events 308; incidents 78; interventions 55; consequences 77; aggregates 149; sources 304 (after merging 58 duplicate URLs); evidence 508
+
+Events by academy:
+  Paris: 32
+  Aix-Marseille: 30
+  Lyon: 28
+  Rennes: 26
+  Nantes: 23
+  Créteil: 20
+  Lille: 20
+  Toulouse: 16
+  Strasbourg: 15
+  Montpellier: 14
+  Bordeaux: 13
+  Normandie: 13
+  Versailles: 10
+  Nancy-Metz: 9
+  Grenoble: 9
+  Limoges: 6
+  Nice: 5
+  Besançon: 5
+  Dijon: 3
+  Amiens: 3
+  Corse: 3
+  Clermont-Ferrand: 2
+  Poitiers: 2
+  Orléans-Tours: 1
+
+Events by week (Monday):
+  2026-09-14: 2
+  2026-09-21: 4
+  2026-09-28: 103
+  2026-10-05: 43
+  2026-10-12: 58
+  2026-10-19: 8
+  2026-10-26: 6
+  2026-11-02: 46
+  2026-11-09: 24
+  2026-11-16: 13
+  2026-11-23: 1
+
+Possible duplicate events (same institution, date and type):
+  ['EVT_LIL_00004', 'EVT_LIL_00005']
+
+Problems (0):

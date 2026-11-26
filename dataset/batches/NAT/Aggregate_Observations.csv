@@ -1,0 +1,35 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_NAT_00001,2026-10-01,2026-10-01,National,France,Establishments affected,1027,,,1 027 établissements ... dont 222 blocages,Ministère de l'Intérieur,SRC_NAT_00003,222 blockades
+AGG_NAT_00002,2026-10-01,2026-10-01,National,France,Arrests,1949,,,1 949 personnes ont été interpellées,Ministère de l'Intérieur,SRC_NAT_00003,
+AGG_NAT_00003,2026-10-01,2026-10-01,National,France,Persons injured: police and gendarmes,305,,,305 policiers et gendarmes blessés,Ministère de l'Intérieur,SRC_NAT_00003,
+AGG_NAT_00004,2026-10-01,2026-10-01,Region,Île-de-France,Lycées disrupted,,200,,plus de 200 lycées étaient perturbés,Région Île-de-France,SRC_NAT_00003,"About fifty with violence, clashes or damage"
+AGG_NAT_00005,2026-10-01,2026-10-01,National,France,Lycée actions (morning),340,,,340 actions ... 169 blocages,Police reports,SRC_NAT_00006,
+AGG_NAT_00006,2026-10-01,2026-10-01,National,France,Universities blockaded,29,,,29 universités étaient concernées par un blocus,Union étudiante,SRC_NAT_00007,
+AGG_NAT_00007,2026-10-01,2026-10-01,National,France,Lycées blockaded (claim),,640,,plus de 640 lycées bloqués,Union étudiante,SRC_NAT_00008,
+AGG_NAT_00008,2026-09-17,2026-10-01,National,France,Persons injured: education staff (cumulative),235,,,235 personnes de l'Éducation nationale ont été blessées,Ministère de l'Éducation nationale,SRC_NAT_00003,
+AGG_NAT_00009,2026-10-02,2026-10-02,National,France,Lycées closed as safety measure,400,,,près de 400 des 3 700 lycées,Ministère de l'Éducation nationale,SRC_NAT_00032,
+AGG_NAT_00010,2026-10-01,2026-10-01,National,France,Lycées with severe damage (cumulative),,100,,plus d'une centaine de lycées ont connu des dégradations sévères,Ministère de l'Éducation nationale,SRC_NAT_00005,
+AGG_NAT_00011,2026-09-28,2026-10-02,National,France,Arrests (cumulative),5000,,,près de 5 000 personnes depuis lundi,Ministère de l'Intérieur,SRC_NAT_00030,
+AGG_NAT_00012,2026-09-17,2026-10-05,National,France,Persons injured: students (cumulative),215,,,215 élèves ont été blessés,Matignon,SRC_NAT_00012,
+AGG_NAT_00013,2026-09-17,2026-10-05,National,France,Persons injured: police and gendarmes (cumulative),715,,,715 policiers ou gendarmes,Ministère de l'Intérieur,SRC_NAT_00012,
+AGG_NAT_00014,2026-09-17,2026-10-05,National,France,IGPN investigations (cumulative),10,,,Dix enquêtes de l'IGPN,Ministère de l'Intérieur,SRC_NAT_00012,
+AGG_NAT_00015,2026-09-17,2026-10-07,National,France,IGPN investigations (cumulative),18,,,l'IGPN avait été saisie de 18 enquêtes,Ministre de l'Intérieur,SRC_NAT_00013,
+AGG_NAT_00016,2026-09-17,,National,France,IGPN investigations (cumulative),36,,,36 enquêtes ... dont quatre pour des « blessures mutilantes »,Ministre de l'Intérieur,SRC_NAT_00014,Date of statement not retrieved
+AGG_NAT_00017,2026-10-06,2026-10-06,National,France,Demonstrators,256000,,,Quelque 256.000 manifestants,Ministère de l'Intérieur,SRC_NAT_00009,
+AGG_NAT_00018,2026-10-06,2026-10-06,National,France,Demonstrators (range across sources),,266000,450000,entre 266.000 et 450.000 personnes selon les sources,Ministère / organisations,SRC_NAT_00010,"Lower bound differs from the 256,000 reported the same day"
+AGG_NAT_00019,2026-10-13,2026-10-13,National,France,Demonstrators (range across sources),,161500,480000,entre 161.500 et 480.000 manifestants,Ministère / organisations,SRC_NAT_00010,
+AGG_NAT_00020,2026-10-13,2026-10-13,National,France,Lycées closed,214,,,"214 fermetures d'établissements scolaires, contre ""800 mardi"" 6 octobre",Ministère de l'Éducation nationale,SRC_NAT_00011,"800 closures on 6 Oct, peak"
+AGG_NAT_00021,2026-10-13,2026-10-13,National,France,Higher-education establishments disrupted,,,,environ 35% des établissements,Gouvernement,SRC_NAT_00010,Union étudiante claimed 90% blocked or closed
+AGG_NAT_00022,2026-10-13,2026-10-13,National,France,Universities blocked or closed (claim),,,,"90% des universités étaient ""bloquées"" ou ""fermées""",Union étudiante,SRC_NAT_00016,
+AGG_NAT_00023,2026-10-26,2026-10-26,National,France,Higher-education establishments disrupted,,25,40,entre 25 et 40% d'établissements perturbés,Ministre de l'Enseignement supérieur,SRC_NAT_00017,
+AGG_NAT_00024,2026-10-17,2026-10-17,National,France,Demonstrators (range across sources),,550000,800000,entre 550 000 et 800 000 personnes selon la police et les organisateurs,Police / organisateurs,SRC_NAT_00020,
+AGG_NAT_00025,2026-10-31,2026-10-31,National,France,Demonstrators,320000,,,"320 000 personnes, dont 70 000 à Paris",Ministère de l'Intérieur,SRC_NAT_00022,
+AGG_NAT_00026,2026-11-03,2026-11-03,National,France,Lycées blockaded (claim),,500,,plus de 500 lycées et 50 campus ont été bloqués,Union syndicale lycéenne,SRC_NAT_00024,
+AGG_NAT_00027,2026-11-03,2026-11-03,National,France,Lycées blockaded (claim contesting official figures),500,,,500 établissements bloqués,Union syndicale lycéenne,SRC_NAT_00025,Official figures not in snippet
+AGG_NAT_00028,2026-11-05,2026-11-05,National,France,Demonstrators,575000,,,"575 000, dont 65 000 à Paris",Ministère de l'Intérieur,SRC_NAT_00023,CGT: 1.6 million
+AGG_NAT_00029,2026-11-05,2026-11-05,National,France,"Strike rate, second-degree staff",13.53,,,"Moyenne pondérée 2nd degré :13,53 %",Ministère de l'Éducation nationale,SRC_NAT_00028,
+AGG_NAT_00030,2026-11-07,2026-11-07,National,France,Demonstrators (range),,146000,250000,entre 146 000 et 250 000 manifestant·es,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00031,2026-11-10,2026-11-10,National,France,Lycées blocked; higher education,49,,,49 lycées et au moins 25 % des établissements du supérieur,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00032,2026-11-14,2026-11-14,National,France,Demonstrators (range),,106000,200000,entre 106 000 et 200 000 personnes,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00033,2026-11-21,2026-11-21,National,France,Demonstrators (range),,80000,150000,entre 80 000 et 150 000 personnes,Not specified (VoxPublic summary),SRC_NAT_00001,
+AGG_NAT_00034,2026-11-15,2026-11-25,National,France,Official count of blockaded lycées,,,,Aucun décompte officiel des lycées bloqués,Government (as reported),SRC_NAT_00029,Government speaks of a very limited number of establishments

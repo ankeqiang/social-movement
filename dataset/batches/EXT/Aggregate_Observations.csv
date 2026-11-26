@@ -1,0 +1,4 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_EXT_00001,2026-09-28,2026-09-28,National,France,Arrests near lycées,164,,,164 interpellations aux abords des lycées,Ministère de l'Intérieur,SRC_EXT_00011,
+AGG_EXT_00002,2026-09-17,2026-10-03,National,France,Establishments burnt or ransacked (cumulative),24,,,24 établissements scolaires ont été « incendiés ou saccagés »,Ministère de l'Éducation nationale,SRC_EXT_00013,
+AGG_EXT_00003,2026-11-03,2026-11-03,National,France,Disruptions (morning),,,,15 % des établissements supérieurs et environ 1 % des lycées,Not specified (Euronews),SRC_EXT_00012,Compare USL claim of 500 lycées the same day

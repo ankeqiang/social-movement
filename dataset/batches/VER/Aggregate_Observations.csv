@@ -1,0 +1,9 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_VER_00001,2026-09-25,2026-09-25,Department,Essonne,Lycées disrupted,3,,,trois lycées de l'Essonne (sur 62 du département),Rectorat de Versailles,SRC_VER_00013,
+AGG_VER_00002,2026-09-25,2026-09-25,Department,Hauts-de-Seine,Lycées mobilized,5,,,cinq des Hauts-de-Seine (sur 65),Rectorat de Versailles,SRC_VER_00013,
+AGG_VER_00003,2026-09-29,2026-09-29,Department,Yvelines,Lycées blocked; arrests,9,,,Neuf lycées des Yvelines ont été bloqués,Infos Yvelines,SRC_VER_00006,3 arrests
+AGG_VER_00004,2026-10-01,2026-10-01,Department,Yvelines,Lycées blocked (10:30),,,,une trentaine d'établissements étaient bloqués sur les 93,Journalists (Infos Yvelines),SRC_VER_00008,Incidents in about ten communes
+AGG_VER_00005,2026-09-22,2026-10-01,Department,Yvelines,Arrests (cumulative),82,,,82 interpellations ont été recensées,Préfecture des Yvelines,SRC_VER_00009,
+AGG_VER_00006,2026-10-01,2026-10-01,Department,Yvelines,Students injured by demonstrators' projectiles,2,,,Deux lycéens ont été blessés par des projectiles lancés par des manifestants,Préfecture des Yvelines,SRC_VER_00010,Several police lightly injured
+AGG_VER_00007,2026-10-02,2026-10-02,Department,Yvelines,Arrests,45,,,interpellant 45 personnes,Préfecture des Yvelines,SRC_VER_00011,
+AGG_VER_00008,2026-10-05,2026-10-05,Department,Yvelines,Lycées blocked,35,,,35 des 93 établissements du département étaient bloqués,Préfet des Yvelines,SRC_VER_00012,About twenty with disorder

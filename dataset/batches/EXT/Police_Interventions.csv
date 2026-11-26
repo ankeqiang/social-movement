@@ -1,0 +1,4 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_EXT_00001,EVT_EXT_00001,2026-10-01,,Police,Reported use of tear gas,,,Police fired tear gas towards students.,,,As reported,Reported by one identifiable source,Source SRC_EXT_00001
+INT_EXT_00002,EVT_EXT_00002,2026-10-01,,Police,Police deployment,,,Police guarded the school entrance.,,,As reported,Reported by one identifiable source,Source SRC_EXT_00002
+INT_EXT_00003,EVT_EXT_00006,2026-10-08,,Police,Forced dispersal and barricade removal,,,"Crowd pushed back, tear gas, barricade dismantled.",,,As reported,Reported by one identifiable source,Source SRC_EXT_00007

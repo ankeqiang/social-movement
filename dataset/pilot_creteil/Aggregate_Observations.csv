@@ -1,0 +1,25 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_CRE_00001,2026-09-21,2026-09-25,Academy (93 and 94),Créteil,Lycées with blockade actions,,,,une dizaine de lycées,Rectorat de Créteil,SRC_CRE_00001,Since start of week
+AGG_CRE_00002,2026-09-25,2026-09-25,Academy,Créteil,Lycées newly blockaded that day,,,,une grosse dizaine,Rectorat de Créteil,SRC_CRE_00008,
+AGG_CRE_00003,2026-09-25,2026-09-25,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Arrests,31,,,31 interpellations,Préfecture de police,SRC_CRE_00008,Bilan at 17:00. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00004,2026-09-28,2026-09-28,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Lycées temporarily blocked,28,,,28 lycées,Préfecture de police,SRC_CRE_00010,
+AGG_CRE_00005,2026-09-28,2026-09-28,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Police officers injured,9,,,Neuf policiers,Préfecture de police (as reported by AFP),SRC_CRE_00010,Same paragraph also reports one principal and one female student injured; locations not given
+AGG_CRE_00006,2026-09-28,2026-09-28,Academy,Créteil,Trend statement,,,,la mobilisation semble s'intensifier,Académie de Créteil,SRC_CRE_00011,"Notably 94 and 93, also 77"
+AGG_CRE_00007,2026-09-28,2026-09-28,National,France,Arrests,164,,,164 interpellations,Ministère de l'Intérieur,SRC_CRE_00018,
+AGG_CRE_00008,2026-09-28,2026-09-28,National,France,Establishments affected,180,,,180 établissements,Ministère de l'Intérieur,SRC_CRE_00018,
+AGG_CRE_00009,2026-09-28,2026-09-28,National,France,Persons injured: police and gendarmes,12,,,12 membres des forces de l'ordre,Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00010,2026-09-28,2026-09-28,National,France,Persons injured: teaching staff,8,,,8 personnels enseignants (dont 3 chefs d'établissement),Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00011,2026-09-28,2026-09-28,National,France,Persons injured: high school students,,,,une douzaine de lycéens,Ministère de l'Intérieur,SRC_CRE_00010,
+AGG_CRE_00012,2026-09-29,2026-09-29,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Actions,58,,,58 actions,Préfecture de police,SRC_CRE_00012,Few blockades. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00013,2026-09-29,2026-09-29,"Police zone (75, 92, 93, 94)",Agglomération parisienne,Arrests,70,,,70 interpellations,Préfecture de police,SRC_CRE_00012,Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00014,2026-09-29,2026-09-29,Region,Île-de-France,Establishments disrupted,75,,,75 établissements,Région Île-de-France,SRC_CRE_00012,"20 with clashes, violence or damage; 20 injured. Original_Expression reconstructed from the reading tool's summary; check wording."
+AGG_CRE_00015,2026-09-29,2026-09-29,National,France,Arrests,440,,,440 interpellations,Ministère de l'Intérieur,SRC_CRE_00012,Two-thirds placed in police custody. Original_Expression reconstructed from the reading tool's summary; check wording.
+AGG_CRE_00016,2026-09-29,2026-09-29,National,France,Establishments affected,416,,,416,Ministère de l'Éducation nationale,SRC_CRE_00012,"338 still affected, 45 blocked, 31 injured. Original_Expression reconstructed from the reading tool's summary; check wording."
+AGG_CRE_00017,2026-09-29,2026-09-29,National,France,Establishments blocked,400,,,400 établissements bloqués,Union syndicale lycéenne,SRC_CRE_00013,Claim; definitional difference with ministry figure
+AGG_CRE_00018,2026-09-29,2026-09-29,Department,Seine-et-Marne,Qualitative,,,,a dégénéré devant plusieurs lycées,Journalists (actu.fr),SRC_CRE_00030,Clashes with police; no lycée named in text read
+AGG_CRE_00019,2026-09-30,2026-09-30,National,France,Arrests,625,,,625 interpellations,Ministère de l'Intérieur,SRC_CRE_00016,
+AGG_CRE_00020,2026-09-30,2026-09-30,National,France,Persons injured: police and gendarmes,83,,,83,Ministère de l'Intérieur,SRC_CRE_00016,
+AGG_CRE_00021,2026-09-17,2026-09-30,National,France,Persons injured: students and staff (cumulative),119,,,119 élèves et personnels,Ministère de l'Éducation nationale,SRC_CRE_00016,Of whom 34 staff
+AGG_CRE_00022,2026-09-30,2026-09-30,Region,Île-de-France,Lycées disrupted,75,,,75 lycées perturbés,Région Île-de-France,SRC_CRE_00016,"36 with violence, clashes or damage"
+AGG_CRE_00023,2026-09-01,2026-09-25,Region,Île-de-France,Interventions of regional security brigades,120,,,120 fois,Région Île-de-France,SRC_CRE_00001,71 in same period of previous year
+AGG_CRE_00024,2026-09-17,2026-09-29,Region,Île-de-France,Material damage cost (cumulative),,,1000000,près d'un million d'euros,Région Île-de-France,SRC_CRE_00012,Original_Expression reconstructed from the reading tool's summary; check wording.

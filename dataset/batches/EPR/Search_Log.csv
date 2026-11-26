@@ -1,0 +1,2 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_EPR_00001,2026-11-26,Claude WebSearch,"EP_0001 (Europresse): Aix-en-Provence AND broader-movement terms AND action terms; exports a (50), b (43), c (204, full range)",13,Sept-Nov,,207,75,39,,"Europresse; 122 teasers and 85 full texts after merging; off-topic hits (Daillet trial, lifestyle, Medef) ignored; national roundups used for national figures"

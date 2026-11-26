@@ -1,0 +1,2 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_PAR_00001,EVT_PAR_00001,2026-09-29,,Police,Police deployment,,,A police contingent faced students outside the school.,,,As reported,Reported by one identifiable source,Source SRC_PAR_00001

@@ -1,0 +1,5 @@
+Coverage_ID,Region_Name,Department_Name,Academy_Name,Period_Start,Period_End,Searches_Conducted,Sources_Examined,Events_Identified,Coverage_Status,Outstanding_Gaps,Notes
+COV_CRE_00001,Île-de-France,Val-de-Marne,Créteil,2026-09-17,2026-09-30,7,14,6,Partial,Le Parisien 94 edition and actu.fr not searched or blocked; Créteil lycée visited by Mélenchon (28 Sept) unidentified; days 26-29 Sept at Budé undocumented,
+COV_CRE_00002,Île-de-France,Seine-Saint-Denis,Créteil,2026-09-17,2026-09-30,8,18,6,Partial,Body of Blaise-Cendrars communiqué not read; Saint-Denis march route and size; other 93 lycées implied by rectorat counts not named,
+COV_CRE_00003,Île-de-France,Seine-et-Marne,Créteil,2026-09-17,2026-09-30,4,1,0,Insufficient,Only a department-level statement for 29 Sept; actu.fr blocked; La Marne / Le Pays briard not searched,
+COV_CRE_00004,Île-de-France,"Universities in the academy (UPEC, Paris 8, Sorbonne Paris Nord, Gustave Eiffel)",Créteil,2026-09-17,2026-09-30,1,1,0,Insufficient,No university event found in window; Paris 8 first blockade found on 6 Oct; absence not established,

@@ -1,0 +1,13 @@
+Cluster_ID,Movement_ID,Cluster_Name,Municipality_ID,Start_Date,End_Date,Cluster_Description,Verification_Status,Notes
+CLU_PAR_00001,MOV_00001,Paris: Lycée polyvalent Léonard de Vinci,MUN_01286,2026-09-28,2026-09-28,,Provisionally documented,
+CLU_PAR_00002,MOV_00001,Paris: LP Gaston Bachelard,MUN_01284,2026-09-28,2026-09-28,,Provisionally documented,
+CLU_PAR_00003,MOV_00001,Paris 12e Arrondissement: Lycée Arago,MUN_01283,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_PAR_00004,MOV_00001,Paris: Lycée Alphonse de Lamartine,MUN_01280,2026-09-29,2026-09-29,,Provisionally documented,
+CLU_PAR_00005,MOV_00001,Paris: Lycée Voltaire,MUN_01282,2026-10-01,2026-10-14,,Provisionally documented,
+CLU_PAR_00006,MOV_00001,Paris 5e Arrondissement: Lycée Henri-IV,MUN_01276,2026-10-01,2026-10-01,,Provisionally documented,
+CLU_PAR_00007,MOV_00001,Paris: Lycée Hélène Boucher,MUN_01291,2026-10-02,2026-10-14,,Provisionally documented,
+CLU_PAR_00008,MOV_00001,Paris: Lycée des métiers Nicolas-Louis Vauquelin,MUN_01284,2026-10-05,2026-10-05,,Provisionally documented,
+CLU_PAR_00009,MOV_00001,Montreuil: Lycée général privé Henri Matisse,MUN_01645,2026-10-06,2026-10-06,,Provisionally documented,
+CLU_PAR_00010,MOV_00001,Paris: Lycée Condorcet,MUN_01280,2026-10-12,2026-10-12,,Provisionally documented,
+CLU_PAR_00011,MOV_00001,Paris: Lycée international de Paris Honoré de Balzac,MUN_01288,2026-10-14,2026-10-14,,Provisionally documented,
+CLU_PAR_00012,MOV_00001,Paris 5e Arrondissement: Lycée Louis Le Grand,MUN_01276,2026-11-03,2026-11-03,,Provisionally documented,

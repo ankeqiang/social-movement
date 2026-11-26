@@ -1,0 +1,10 @@
+Demand_ID,Demand_Category,Demand_Subcategory,Standardized_Description,Original_French_Expression,Notes
+DEM_00001,Staffing,Teachers,Replacement of absent teachers,profs absents non remplacés,
+DEM_00002,Staffing,Posts,Creation of missing teaching and administrative posts,postes manquants,
+DEM_00003,Conditions of study,Class size,Smaller classes,surcharge des classes,
+DEM_00004,Conditions of study,Timetables,Lighter timetables,emplois du temps trop surchargés,
+DEM_00005,Educational provision,Class closures,Reopening of closed terminale classes,fermeture de deux classes de terminale,
+DEM_00006,Staffing,Support staff,"More education assistants, nurses, social workers, management","manque d'assistants d'éducation, d'infirmières",
+DEM_00007,Buildings,Sanitary and thermal conditions,"Clean toilets, bearable temperatures",toilettes sales,
+DEM_00008,Orientation,Parcoursup,Less Parcoursup pressure,la pression de Parcoursup,
+DEM_00009,Resources,General,More resources for schools,manque de moyens,

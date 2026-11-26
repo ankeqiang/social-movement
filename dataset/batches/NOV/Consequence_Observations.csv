@@ -1,0 +1,2 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_NOV_00001,EVT_NOV_00004,,Judicial investigation,,,,,ouvrir une enquête pour « violences en réunion »,,,Parquet de Lille,SRC_NOV_00003,Reported by one identifiable source,

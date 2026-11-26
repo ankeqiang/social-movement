@@ -1,0 +1,5 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_REG_00001,2026-09-28,2026-09-28,Department,Alpes-Maritimes,Lycées disrupted,10,,,dix lycées ont vu leur fonctionnement perturbé,Préfecture des Alpes-Maritimes,SRC_REG_00006,"Mainly Nice, Grasse, Cagnes-sur-Mer, Menton; 'généralement dans le calme'"
+AGG_REG_00002,2026-10-01,2026-10-01,Multi-region,"Normandie, Clermont-Ferrand, Pas-de-Calais",Head teachers assaulted (qualitative),,,,Plusieurs proviseurs ont été agressés ou molestés,Journalists (AFP),SRC_REG_00001,
+AGG_REG_00003,2026-10-01,2026-10-01,Department,Marne,Police officers lightly injured,13,,,"Dans la Marne, 13 policiers nationaux ont été légèrement blessés",Préfecture de la Marne,SRC_REG_00001,
+AGG_REG_00004,2026-10-01,2026-10-01,Municipality,Perpignan,Lycées blocked,6,,,six lycées ont été bloqués,Journalists (AFP),SRC_REG_00001,

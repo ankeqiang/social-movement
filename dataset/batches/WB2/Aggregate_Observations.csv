@@ -1,0 +1,15 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_WB2_00001,2026-09-29,2026-09-29,National,France,Arrests,440,,,440 interpellations le 29 septembre,Ministère de l'Intérieur (relayed by Amnesty),SRC_WB2_00019,
+AGG_WB2_00002,2026-09-30,2026-09-30,National,France,Arrests,625,,,625 interpellations le 30 septembre,Ministère de l'Intérieur (relayed by Amnesty),SRC_WB2_00019,
+AGG_WB2_00003,2026-10-01,2026-10-01,National,France,Actions outside lycées,900,,,900 actions ont été dénombrées devant des lycées,Authorities,SRC_WB2_00017,"All departments affected; nearly 2,000 arrests"
+AGG_WB2_00004,2026-10-02,2026-10-02,National,France,Establishments disrupted,,500,,plus de 500 établissements ont fait l'objet de perturbations,Not specified (L'Etudiant),SRC_WB2_00020,
+AGG_WB2_00005,2026-10-01,2026-10-01,Municipality,Le Havre,Lycées closed,,,,Fermeture totale de l'ensemble des lycées de la ville du Havre,Municipality (reported),SRC_WB2_00016,Low-reliability aggregator; confirm with Paris-Normandie or the Rectorat de Normandie
+AGG_WB2_00006,2026-10-12,2026-10-12,Municipality,Grenoble,Lycées with preparatory classes blocked (qualitative),,,,quasiment la totalité à Grenoble,Student testimony (L'Etudiant),SRC_WB2_00015,Comparison: very few in Versailles. Grenoble lycées not yet coded individually
+AGG_WB2_00007,2026-10-17,2026-10-17,Municipality,Toulouse,Demonstrators,32000,,,32 000 à Toulouse,Ministère de l'Intérieur,SRC_WB2_00002,
+AGG_WB2_00008,2026-10-17,2026-10-17,Municipality,Lyon,Demonstrators,20000,,,20 000 à Lyon et à Nantes,Ministère de l'Intérieur,SRC_WB2_00002,
+AGG_WB2_00009,2026-10-17,2026-10-17,Municipality,Nantes,Demonstrators,20000,,,20 000 à Lyon et à Nantes,Ministère de l'Intérieur,SRC_WB2_00002,
+AGG_WB2_00010,2026-10-17,2026-10-17,Municipality,Bordeaux,Demonstrators,7000,,,7 000 à Bordeaux,Ministère de l'Intérieur,SRC_WB2_00002,
+AGG_WB2_00011,2026-10-17,2026-10-17,National,France,"Arrests (provisional, evening)",400,,,"Environ 400 personnes ont été interpellées, selon un bilan provisoire",Not specified,SRC_WB2_00005,"Later count: 1,200 (Prime Minister)"
+AGG_WB2_00012,2026-11-14,2026-11-14,National,France,Demonstrators,106000,,,"106 000 personnes ont défilé dans le pays, dont 24 000 à Paris",Ministère de l'Intérieur,SRC_WB2_00007,200 000 according to the youth intersyndicale (Noovo/AFP)
+AGG_WB2_00013,2026-11-14,2026-11-14,National,France,Demonstrators (youth intersyndicale),200000,,,De 106 000 à 200 000 personnes ont défilé dans le pays,Intersyndicale jeune,SRC_WB2_00008,
+AGG_WB2_00014,2026-11-17,2026-11-17,National,France,"Strike rate, state civil service",2.59,,,"un taux de grévistes de 2,59 % dans la fonction publique d'État",Ministère de l'Action et des Comptes publics,SRC_WB2_00013,About 10% on 5 November

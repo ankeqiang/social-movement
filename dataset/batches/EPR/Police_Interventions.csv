@@ -1,0 +1,8 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_EPR_00001,EVT_EPR_00001,2026-10-05,,Police (CRS),Evacuation of occupied building,,,CRS company removed students from the building.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_EPR_00002
+INT_EPR_00002,EVT_EPR_00002,2026-10-06,,Gendarmerie,Police deployment and arrest,,,Gendarmerie closed the entrance; one arrest.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00001
+INT_EPR_00003,EVT_EPR_00009,2026-10-24,,Police (CRS),Police deployment and preventive arrests,,,Heavy deployment; a young man arrested after a bag check at the top of the Canebière.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00008
+INT_EPR_00004,EVT_EPR_00011,2026-10-31,,Police,Blocking of route,,,Police blocked the march around 15:00 before the courthouse.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00015
+INT_EPR_00005,EVT_EPR_00020,2026-11-09,,Police,Evacuation of occupied building,,,Police ended the blockade and occupation.,,Occupation ended,As reported,Reported by one identifiable source,Source SRC_EPR_00032
+INT_EPR_00006,EVT_EPR_00024,2026-11-10,,Police,Reported use of tear gas,,,Tear gas in response to mortar fire.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00027
+INT_EPR_00007,EVT_EPR_00027,2026-11-10,,Police,Blocking of route,,,Police blocked the march 300 m from its end.,,,As reported,Reported by one identifiable source,Source SRC_EPR_00026

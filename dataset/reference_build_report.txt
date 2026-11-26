@@ -1,0 +1,59 @@
+Build date: 2026-11-25
+Municipalities: 1729
+Academies: 25 -> ['Aix-Marseille', 'Amiens', 'Besançon', 'Bordeaux', 'Clermont-Ferrand', 'Corse', 'Créteil', 'Dijon', 'Grenoble', 'Lille', 'Limoges', 'Lyon', 'Montpellier', 'Nancy-Metz', 'Nantes', 'Nice', 'Normandie', 'Orléans-Tours', 'Paris', 'Poitiers', 'Reims', 'Rennes', 'Strasbourg', 'Toulouse', 'Versailles']
+Institution records: 5659 (secondary 5424, higher 235)
+Secondary by type:
+Institution_Type
+Lycée            4473
+Lycée section     610
+Lycée annex       262
+EREA               79
+Secondary physical sites (Site_ID): 4669
+Main lycées (type Lycée, excluding sections and annexes): 4473
+Records sharing a UAI: 75
+Sections/annexes without a matched parent: 27
+Sections merged into parent site (<= 150 m): 554
+Records without coordinates: 9
+Geolocation precision:
+Geolocation_Precision
+address         4687
+street           606
+head office      235
+building          58
+municipality      35
+locality          28
+unknown            9
+parcel             1
+Higher education by type:
+Institution_Type
+École                  145
+Université              59
+Grand établissement     25
+Autre établissement      6
+Secondary records by academy:
+Academy_Name
+Versailles          398
+Créteil             360
+Nantes              335
+Toulouse            319
+Normandie           294
+Lyon                290
+Bordeaux            288
+Rennes              282
+Lille               280
+Aix-Marseille       251
+Paris               246
+Montpellier         243
+Grenoble            233
+Orléans-Tours       217
+Nancy-Metz          203
+Amiens              164
+Strasbourg          147
+Poitiers            142
+Nice                141
+Clermont-Ferrand    134
+Dijon               122
+Reims               117
+Besançon            115
+Limoges              77
+Corse                26

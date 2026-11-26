@@ -1,0 +1,5 @@
+Response_ID,Response_Date,Organization_ID,Speaker,Related_Event_ID,Content,Quotation,Source_ID
+RSP_LIL_00001,2026-10-01,ORG_00018,Préfecture du Nord,,Bans gatherings within 100 m of certain schools affected by incidents,interdisant les rassemblements dans un rayon de 100 mètres,SRC_LIL_00003
+RSP_LIL_00002,2026-10-02,,"Florence Delannoy, head of lycée Montebello",,School switched to distance teaching,,SRC_LIL_00011
+RSP_LIL_00003,2026-10-05,ORG_00023,"Étienne Thieffry, procureur de Béthune",EVT_LIL_00006,Cannot say whether the pupil picked up the grenade or it was thrown at him,Je ne suis pas en mesure de dire formellement,SRC_LIL_00005
+RSP_LIL_00004,2026-10-05,ORG_00018,"François-Xavier Lauch, préfet du Pas-de-Calais",EVT_LIL_00006,The pupil's life is not in danger,,SRC_LIL_00008

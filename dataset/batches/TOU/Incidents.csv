@@ -1,0 +1,3 @@
+Incident_ID,Event_ID,Incident_Date,Incident_Time,Location_Name,Incident_Type,Incident_Subtype,Incident_Description,Reported_Initiating_Actor_Category,Affected_Actor_Category,Attribution_Status,Disputed_Status,Verification_Status,Notes
+INC_TOU_00001,EVT_TOU_00002,2026-10-02,,,Material damage,Fire affecting refuse containers,Bins on fire.,Unknown,Public property,As reported,Not disputed in consulted sources,Reported by one identifiable source,Source SRC_TOU_00003
+INC_TOU_00002,EVT_TOU_00006,2026-11-05,,,Material damage,Fire affecting educational institution,Mortars fired inside the school; fire and damage.,Unidentified individuals,Educational institution,As reported,Not disputed in consulted sources,Reported by one identifiable source,Source SRC_TOU_00008

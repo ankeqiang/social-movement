@@ -1,0 +1,2 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_PAR_00001,EVT_PAR_00009,,Closure of school,,,,,fermé pour la journée,,,,SRC_PAR_00008,Reported by one identifiable source,

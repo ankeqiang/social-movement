@@ -1,0 +1,17 @@
+Event_ID,Source_ID,Source_Role
+EVT_PAR_00001,SRC_PAR_00001,Supports event record
+EVT_PAR_00001,SRC_PAR_00002,Supports event record
+EVT_PAR_00002,SRC_PAR_00001,Supports event record
+EVT_PAR_00003,SRC_PAR_00003,Supports event record
+EVT_PAR_00004,SRC_PAR_00005,Supports event record
+EVT_PAR_00005,SRC_PAR_00004,Supports event record
+EVT_PAR_00006,SRC_PAR_00006,Supports event record
+EVT_PAR_00007,SRC_PAR_00009,Supports event record
+EVT_PAR_00008,SRC_PAR_00009,Supports event record
+EVT_PAR_00009,SRC_PAR_00008,Supports event record
+EVT_PAR_00010,SRC_PAR_00011,Supports event record
+EVT_PAR_00011,SRC_PAR_00010,Supports event record
+EVT_PAR_00012,SRC_PAR_00010,Supports event record
+EVT_PAR_00013,SRC_PAR_00010,Supports event record
+EVT_PAR_00014,SRC_PAR_00012,Supports event record
+EVT_PAR_00015,SRC_PAR_00013,Supports event record

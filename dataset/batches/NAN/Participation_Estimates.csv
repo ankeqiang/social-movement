@@ -1,0 +1,2 @@
+Estimate_ID,Event_ID,Population_Category,Estimate_Value,Estimate_Minimum,Estimate_Maximum,Estimate_Qualifier,Original_Expression,Estimating_Authority,Source_ID,Estimate_Date,Verification_Status,Notes
+EST_NAN_00001,EVT_NAN_00005,Total participants,,,,qualitative,Des milliers de personnes,Journalists (AFP),SRC_NAN_00011,,Reported by one identifiable source,

@@ -1,0 +1,9 @@
+Event_ID,Source_ID,Source_Role
+EVT_TOU_00001,SRC_TOU_00001,Supports event record
+EVT_TOU_00002,SRC_TOU_00002,Supports event record
+EVT_TOU_00002,SRC_TOU_00003,Supports event record
+EVT_TOU_00003,SRC_TOU_00004,Supports event record
+EVT_TOU_00004,SRC_TOU_00005,Supports event record
+EVT_TOU_00005,SRC_TOU_00007,Supports event record
+EVT_TOU_00006,SRC_TOU_00008,Supports event record
+EVT_TOU_00007,SRC_TOU_00009,Supports event record

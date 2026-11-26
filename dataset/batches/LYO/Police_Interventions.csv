@@ -1,0 +1,4 @@
+Intervention_ID,Event_ID,Intervention_Date,Intervention_Time,Law_Enforcement_Category,Intervention_Type,Reported_Reason,Preceding_Circumstances,Intervention_Description,Immediate_Response,Immediate_Outcome,Attribution_Status,Verification_Status,Notes
+INT_LYO_00001,EVT_LYO_00001,2026-09-28,,Police,Reported use of tear gas,,,Tear gas used; an asthmatic student needed emergency care.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00001
+INT_LYO_00002,EVT_LYO_00007,2026-10-02,,Police (CRS),Police deployment,,,CRS massed outside the school.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00008
+INT_LYO_00003,EVT_LYO_00018,2026-11-05,,Police,Arrests and detentions,,,Riot police arrested demonstrators.,,,As reported,Reported by one identifiable source,Source SRC_LYO_00013

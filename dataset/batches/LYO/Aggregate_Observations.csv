@@ -1,0 +1,8 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_LYO_00001,2026-09-28,2026-09-28,Metropolis,Métropole de Lyon,Lycées with attempted blockades,4,,,Quatre lycées de la métropole de Lyon,Journalists (LyonMag),SRC_LYO_00001,
+AGG_LYO_00002,2026-09-29,2026-09-29,Department,Rhône,Arrests,44,,,Les forces de l'ordre ont procédé à 44 interpellations,Préfecture du Rhône,SRC_LYO_00002,
+AGG_LYO_00003,2026-09-30,2026-09-30,Metropolis,Lyon,Arrests (mid-day),14,,,la police a procédé à 14 interpellations,Police via AFP,SRC_LYO_00004,
+AGG_LYO_00004,2026-10-01,2026-10-01,Department,Rhône,Establishments affected; arrests; injured,41,,,"41 établissements touchés, 38 interpellations et 15 blessés",Préfecture du Rhône,SRC_LYO_00006,
+AGG_LYO_00005,2026-10-02,2026-10-02,Department,Rhône,Establishments closed,44,,,44 établissement fermés ce vendredi,Préfecture / Lyon Capitale,SRC_LYO_00008,
+AGG_LYO_00006,2026-10-12,2026-10-12,Department,Rhône,Establishments impacted; arrests,27,,,27 établissements impactés ... 13 interpellations,Préfecture du Rhône,SRC_LYO_00010,"19 lycées, 6 universities, 2 collèges"
+AGG_LYO_00007,2026-11-03,2026-11-03,Department,Rhône,Lycées with gatherings (9:30),23,,,des attroupements étaient recensés devant 23 lycées,Préfecture du Rhône,SRC_LYO_00012,15 the day before; six arrests

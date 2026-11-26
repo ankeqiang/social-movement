@@ -1,0 +1,20 @@
+Search_ID,Search_Date,Search_Engine_or_Database,Search_Query,Geographical_Scope,Temporal_Scope,Institutions_Searched,Results_Examined,Relevant_Results,New_Events_Identified,Access_Limitations,Notes
+SCH_CRE_00001,2026-11-25,Claude WebSearch,mobilisation lycéenne 17 septembre 2026,National,17 Sept,,18,12,0,,Preliminary national chronology (earlier session step)
+SCH_CRE_00002,2026-11-25,Claude WebSearch,blocus lycées police septembre 2026 vie chère,National,Sept-Nov,,15,10,0,,
+SCH_CRE_00003,2026-11-25,Claude WebSearch,lycée Saint-Exupéry Créteil blocus septembre 2026 professeurs absents,Créteil,17-30 Sept,Saint-Exupéry,9,5,3,,Extended search
+SCH_CRE_00004,2026-11-25,Claude WebSearch,Seine-Saint-Denis lycées bloqués septembre 2026,93,17-30 Sept,,19,9,2,,
+SCH_CRE_00005,2026-11-25,Claude WebSearch,Val-de-Marne blocus lycée police interpellations septembre 2026,94,17-30 Sept,,20,8,1,,
+SCH_CRE_00006,2026-11-25,Claude WebSearch,Seine-et-Marne blocus lycée Meaux Melun septembre 2026,77,17-30 Sept,,18,2,0,,No 77 lycée named
+SCH_CRE_00007,2026-11-25,Claude WebSearch,Sevran lycée blocus lycéen blessé IGPN septembre 2026,93,28 Sept-1 Oct,Blaise-Cendrars,18,6,1,,
+SCH_CRE_00008,2026-11-25,Claude WebSearch,lycée Paul-Éluard Saint-Denis blocus interpellation 29 septembre 2026,93,28-30 Sept,Paul-Éluard,17,10,3,,
+SCH_CRE_00009,2026-11-25,Claude WebSearch,Saint-Exupéry Créteil grève élèves 18 septembre 21 septembre blocus rectorat postes,94,17-21 Sept,Saint-Exupéry,19,9,0,,"Confirms 2025 false positives (18 Sept 2025 strike, Lyon Saint-Exupéry)"
+SCH_CRE_00010,2026-11-25,Claude WebSearch,actu.fr blocus lycée Seine-et-Marne 29 septembre 2026,77,29 Sept,,18,3,0,,actu.fr original blocked; Ozoir-la-Ferrière slug as lead
+SCH_CRE_00011,2026-11-25,Claude WebSearch,Sevran lycée blocus lycéen blessé policier septembre 2026 Blaise-Cendrars,93,17-30 Sept,Blaise-Cendrars,7,5,0,,Extended search
+SCH_CRE_00012,2026-11-25,Claude WebSearch,Mélenchon lycée Créteil 28 septembre 2026 blocus,94,28 Sept,,15,4,0,,Unnamed Créteil lycée visited: lead
+SCH_CRE_00013,2026-11-25,Claude WebSearch,Montreuil Bobigny Aubervilliers lycée blocus septembre 2026 poubelles police,93,Sept,,17,3,0,,Aubervilliers results dated 1 Oct (outside window)
+SCH_CRE_00014,2026-11-25,Claude WebSearch,Paris 8 Saint-Denis université blocage étudiants septembre 2026 lycéens,93,Sept,Université Paris 8,17,3,0,,First Paris 8 blockade found: 6 Oct
+SCH_CRE_00015,2026-11-25,Claude WebSearch,la-marne actu.fr lycée bloqué Chelles Meaux Pontault septembre 2026,77,Sept,,9,1,0,,Extended search; no event
+SCH_CRE_00016,2026-11-25,Claude WebSearch,lycéenne blessée acide chlorhydrique blocus 28 septembre 2026 lycée,Île-de-France,28 Sept,,16,2,0,,Location of acid incident not found
+SCH_CRE_00017,2026-11-25,Claude WebSearch,Val-de-Marne lycées bloqués 29 septembre 2026 Vitry Ivry Champigny Créteil,94,29 Sept,,19,5,1,,
+SCH_CRE_00018,2026-11-25,Claude WebSearch,leparisien blocus lycée Seine-et-Marne Torcy Noisiel Lognes septembre 2026,77,Sept,,18,0,0,,No Le Parisien result returned
+SCH_CRE_00019,2026-11-25,Claude WebSearch,"""Blaise-Cendrars"" Sevran police cheval lycéens gazés",93,Sept,Blaise-Cendrars,18,0,0,,Only pre-2026 results

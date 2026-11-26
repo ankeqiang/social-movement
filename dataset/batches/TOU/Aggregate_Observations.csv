@@ -1,0 +1,2 @@
+Aggregate_ID,Period_Start,Period_End,Scope_Type,Scope_Name,Measure,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Reporting_Authority,Source_ID,Notes
+AGG_TOU_00001,2026-11-02,2026-11-02,Municipality,Toulouse,Establishments blocked,,7,,"au moins sept établissements étaient bloqués, a constaté l'AFP",Journalists (AFP),SRC_TOU_00006,

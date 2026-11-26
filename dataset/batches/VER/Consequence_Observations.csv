@@ -1,0 +1,5 @@
+Observation_ID,Event_ID,Incident_ID,Consequence_Category,Affected_Population,Exact_Value,Minimum_Value,Maximum_Value,Original_Expression,Unit,Severity,Reporting_Authority,Source_ID,Verification_Status,Notes
+CON_VER_00001,EVT_VER_00001,,Injury,High school students,1,,,double fracture de la mâchoire et de nombreuses dents cassées,,"Double jaw fracture, teeth lost",Lawyer Elsa Marcel,SRC_VER_00001,Reported by one identifiable source,
+CON_VER_00002,EVT_VER_00001,,Investigation by independent authority,,,,,Le Défenseur des droits s'est saisi de l'affaire le 1er octobre,,,,SRC_VER_00001,Reported by one identifiable source,
+CON_VER_00003,EVT_VER_00001,,Judicial proceedings,Police,1,,,a été mis en examen mardi pour violences,,,,SRC_VER_00003,Reported by one identifiable source,Prosecutor: conditions of self-defence not met for lack of proportionality
+CON_VER_00004,EVT_VER_00001,,Administrative sanctions,Police,1,,,Suspendu de ses fonctions et privé de son arme,,,,SRC_VER_00004,Reported by one identifiable source,

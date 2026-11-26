@@ -1,0 +1,5 @@
+Call_ID,Call_Date,Organization_ID,Speaker,Channel,Target_Date,Content,Quotation,Source_ID
+CAL_CRE_00001,2026-09-25,ORG_00002,"Louis Boyard (LFI deputy, Val-de-Marne)",Social media (X),,Calls for the lycée movement to spread,Le mouvement lycéen doit s'étendre,SRC_CRE_00008
+CAL_CRE_00002,2026-09-26,ORG_00001,Union syndicale lycéenne,Communiqué,2026-09-29,Calls for lycée blockades on Tuesday 29 Sept,nous appelons au blocage des lycées ce mardi 29 septembre,SRC_CRE_00018
+CAL_CRE_00003,2026-09-28,ORG_00002,Jean-Luc Mélenchon,Public statement,,Asks LFI members to place themselves between students and police,s'interposer,SRC_CRE_00017
+CAL_CRE_00004,2026-09-29,ORG_00001,Union syndicale lycéenne,Public statement,2026-10-01,Calls for blockades to continue on Thursday,,SRC_CRE_00012

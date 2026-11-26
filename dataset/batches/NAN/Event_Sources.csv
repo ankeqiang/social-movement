@@ -1,0 +1,8 @@
+Event_ID,Source_ID,Source_Role
+EVT_NAN_00001,SRC_NAN_00001,Supports event record
+EVT_NAN_00002,SRC_NAN_00002,Supports event record
+EVT_NAN_00003,SRC_NAN_00004,Supports event record
+EVT_NAN_00003,SRC_NAN_00005,Supports event record
+EVT_NAN_00004,SRC_NAN_00010,Supports event record
+EVT_NAN_00005,SRC_NAN_00011,Supports event record
+EVT_NAN_00006,SRC_NAN_00012,Supports event record

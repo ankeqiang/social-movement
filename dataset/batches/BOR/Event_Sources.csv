@@ -1,0 +1,10 @@
+Event_ID,Source_ID,Source_Role
+EVT_BOR_00001,SRC_BOR_00001,Supports event record
+EVT_BOR_00002,SRC_BOR_00002,Supports event record
+EVT_BOR_00002,SRC_BOR_00003,Supports event record
+EVT_BOR_00003,SRC_BOR_00004,Supports event record
+EVT_BOR_00003,SRC_BOR_00005,Supports event record
+EVT_BOR_00004,SRC_BOR_00007,Supports event record
+EVT_BOR_00005,SRC_BOR_00008,Supports event record
+EVT_BOR_00006,SRC_BOR_00008,Supports event record
+EVT_BOR_00007,SRC_BOR_00009,Supports event record
