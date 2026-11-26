@@ -52,6 +52,13 @@ Requirements: Python 3.10 or later and pandas (`pymupdf` only for parsing Europr
 
 The build report lists events by academy and by week, possible duplicates and any validation problems.
 
+## Licence
+
+- Code (`scripts/`, `batches/`): MIT License, see `LICENSE`.
+- Data and documentation (`dataset/`, `europresse/epr_sources.csv`, the query files, README, codebook and reports): CC BY 4.0, see `LICENSE-DATA`.
+
+Please cite as: Henriot, Christian. 2026. Social movement: French lycée and university mobilizations, autumn 2026 (dataset). https://github.com/ankeqiang/social-movement
+
 ## Sources and quotations
 
 Sources are press articles, agency dispatches, regional television websites, official statements and court decisions. Quotations are limited to short excerpts needed to document each coded fact; full texts are not reproduced. URLs point to the original publications.

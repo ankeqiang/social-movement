@@ -1,0 +1,24 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Christian Henriot, Aix-Marseille University (IrAsia, UMR 7306)
+
+The dataset in this repository (the tables in dataset/, the extract europresse/epr_sources.csv,
+the query files in europresse/) and the documentation (README.md, CODEBOOK.md and the reports)
+are licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to share (copy and redistribute the material in any medium or format) and to adapt
+(remix, transform and build upon the material) for any purpose, including commercially, provided
+you give appropriate credit, provide a link to the licence and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested citation:
+Henriot, Christian. 2026. Social movement: French lycée and university mobilizations, autumn 2026
+(dataset). https://github.com/ankeqiang/social-movement
+
+Exclusions. The licence covers the coding, structure and compilation produced for this project.
+It does not cover third-party material: the short quotations in Evidence and related tables
+remain the property of their publishers and are reproduced as quotations for documentation;
+article titles and URLs are bibliographic references. The reference tables are derived from
+French open data (Annuaire de l'éducation; Principaux établissements d'enseignement supérieur)
+published under the Licence Ouverte / Etalab 2.0.
