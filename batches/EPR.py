@@ -1,14 +1,21 @@
 # Europresse batch 1: query EP_0001 (Aix-en-Provence, broader movements), exports EP_0001_a/b/c.
-# Sources are defined from europresse/articles.csv (built by scripts/parse_europresse.py), so that
+# Sources are defined from europresse/articles.csv (built by scripts/parse_europresse.py, kept local), so that
 # each source carries its Europresse document ID, geographic coverage and access type (full text or teaser).
+# When articles.csv is present the batch refreshes europresse/epr_sources.csv, a metadata-only extract of the
+# articles used here; on a public clone, where articles.csv is absent, the batch reads that extract instead.
 BATCH = "EPR"
 
 import csv as _csv
 import os as _os
 import re as _re
 
-_ART = list(_csv.DictReader(open(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))),
-                                               "europresse", "articles.csv"), encoding="utf-8")))
+_EPDIR = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "europresse")
+_FULL = _os.path.join(_EPDIR, "articles.csv")          # local only (licensed material, not published)
+_SNAP = _os.path.join(_EPDIR, "epr_sources.csv")       # published: bibliographic metadata of the sources used here
+_SNAP_COLS = ["Doc_ID", "Query_IDs", "Source", "Source_Type", "Coverage", "Date", "Title", "Access", "URL", "Duplicate_Of"]
+_HAVE_FULL = _os.path.exists(_FULL)
+_ART = list(_csv.DictReader(open(_FULL if _HAVE_FULL else _SNAP, encoding="utf-8")))
+_USED = []
 
 
 def EPS(key, title_fragment, date=None):
@@ -18,6 +25,7 @@ def EPS(key, title_fragment, date=None):
     if not m:
         raise ValueError(f"EPS: no Europresse article for {title_fragment!r}")
     r = m[0]
+    _USED.append(r)
     url = r["URL"] if r["URL"].startswith("http") else "europresse:" + r["Doc_ID"]
     S(key, r["Source"], r["Title"], r["Date"], url, access="Europresse " + ("full text" if r["Access"] == "Full text" else "teaser"),
       stype=(r["Source_Type"] or "Press").replace("Presse • ", ""), coverage=r["Coverage"],
@@ -263,3 +271,15 @@ SEARCH("EP_0001 (Europresse): Aix-en-Provence AND broader-movement terms AND act
        notes="Europresse; 122 teasers and 85 full texts after merging; off-topic hits (Daillet trial, lifestyle, Medef) ignored; national roundups used for national figures")
 COVER("Provence-Alpes-Côte d'Azur", "Bouches-du-Rhône (Aix, Marseille, Salon) and Vaucluse", "Aix-Marseille", 1, 75, 39, "Partial",
       "Europresse query EP_0001 only; Marseille school-level queries (EP_0004 to EP_0006) not yet run")
+
+
+# ---------------- refresh the published metadata extract ----------------
+if _HAVE_FULL:
+    _seen = set()
+    with open(_SNAP, "w", encoding="utf-8", newline="") as _fh:
+        _w = _csv.DictWriter(_fh, fieldnames=_SNAP_COLS, extrasaction="ignore")
+        _w.writeheader()
+        for _r in sorted(_USED, key=lambda r: r["Doc_ID"]):
+            if _r["Doc_ID"] not in _seen:
+                _seen.add(_r["Doc_ID"])
+                _w.writerow(_r)
